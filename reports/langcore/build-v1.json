@@ -1,8 +1,8 @@
 {
   "protocol": "langcore-build-v1",
-  "generated_at": "2026-12-06T02:18:35+00:00",
-  "out": "C:\\Users\\jouly\\Ai\\rogue-products\\valhalla-unified-core\\fixtures\\langcore\\langcore-v1.json",
-  "cache": "C:\\Users\\jouly\\Ai\\rogue-products\\valhalla-unified-core\\langcore\\.cache",
+  "generated_at": "2026-12-06T02:30:27+00:00",
+  "out": "C:\\Users\\jouly\\Ai\\rogue-products\\universal-language-core\\fixtures\\langcore\\langcore-v1.json",
+  "cache": "C:\\Users\\jouly\\Ai\\rogue-products\\universal-language-core\\.cache\\langcore",
   "offline": true,
   "languages": [
     "en",
@@ -23,7 +23,7 @@
   ],
   "sources": {
     "seed": {
-      "path": "C:\\Users\\jouly\\Ai\\Valhalla\\manifestsys\\hub\\data\\languages\\vocabulary\\common_words.json",
+      "path": "C:\\Users\\jouly\\Ai\\rogue-products\\universal-language-core\\fixtures\\langcore\\seed_common_words.json",
       "kind": "local positional vocabulary",
       "families": [
         "numbers",
@@ -167,14 +167,14 @@
       "requested": 69
     },
     "build": {
-      "generated_at": "2026-12-06T02:18:35+00:00",
+      "generated_at": "2026-12-06T02:30:27+00:00",
       "unresolved": [],
       "warnings": []
     }
   },
   "stats": {
     "protocol": "langcore-v1",
-    "built_at": "2026-12-06T02:18:35+00:00",
+    "built_at": "2026-12-06T02:30:27+00:00",
     "languages": [
       "en",
       "zh",

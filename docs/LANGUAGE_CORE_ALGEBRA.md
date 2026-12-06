@@ -271,10 +271,10 @@ Every request is one object with an `op`. Response is
 
 ```bash
 # one-shot: read a UTF-8 request file, print a UTF-8 JSON response
-python -m langcore.adapters.protocol --request req.json
+python -m universal_language_core.adapters.protocol --request req.json
 
 # local read-only sidecar (no authority to emit)
-python -m langcore.adapters.protocol --serve --port 8790
+python -m universal_language_core.adapters.protocol --serve --port 8790
 #   GET  /health
 #   POST /langcore   {"op":"resolve","lang":"zh","surface":"蓝色"}
 ```
@@ -287,7 +287,7 @@ decision authority.
 
 ## 9. Boost integration (proposal, not yet applied)
 
-The adapter (`langcore/adapters/boost.py`) is deliberately thin and additive.
+The adapter (`universal_language_core/adapters/boost.py`) is deliberately thin and additive.
 It exposes only bounded questions:
 
 * `resolve_query(lang, text) -> QueryResolution`
@@ -316,7 +316,7 @@ API-only vs retrieval-time use). This document proposes; it does not decide.
 ## 10. Layout
 
 ```
-langcore/
+universal_language_core/
   __init__.py          public exports
   identity.py          canonical ids, normalize_surface, surface_units, is_lossless
   witnesses.py         Witness + WitnessTable (only place text lives)
@@ -333,7 +333,8 @@ langcore/
   adapters/
     boost.py           thin Boost-facing adapter
     protocol.py        langcore-v1 JSON + optional sidecar
-  tests/test_langcore.py
+  tests/test_core.py
+langcore/            compatibility shim (re-exports universal_language_core)
 fixtures/langcore/langcore-v1.json
 fixtures/langcore/seed_common_words.json
 reports/langcore/build-v1.json
@@ -344,13 +345,13 @@ reports/langcore/surface-audit-v1.json
 ## 11. Reproduce
 
 ```bash
-python -m langcore.build                 # seed + CLDR + Wikidata (cached)
-python -m langcore.build --no-wikidata    # seed + CLDR only
-python -m langcore.build --offline        # cache only, no network
+python -m universal_language_core.build                 # seed + CLDR + Wikidata (cached)
+python -m universal_language_core.build --no-wikidata    # seed + CLDR only
+python -m universal_language_core.build --offline        # cache only, no network
 
-python -m langcore.sources.ud             # UD surface audit (cached)
-python -m langcore.selftest               # invariance self-test
-python -m unittest langcore.tests.test_langcore
+python -m universal_language_core.sources.ud             # UD surface audit (cached)
+python -m universal_language_core.selftest               # invariance self-test
+python -m unittest universal_language_core.tests.test_core
 ```
 
 All output is additive: fixture + reports only. Nothing is written into the
@@ -362,7 +363,7 @@ Valhalla core, Boost, or `hub-f64`.
 * `hub-f64` (Rust) port not started — this is the reference implementation.
 * Wikidata requests are rate-limited; the builder caches aggressively and
   treats a 429 as a reason to wait, not to fabricate. Cache lives in
-  `langcore/.cache/` (gitignored).
+  `.cache/` (gitignored).
 * UD provides surface coverage, not concept parallelism. It cannot validate
   meaning, only addressability and script losslessness.
 * The `wd:Q11748378` (cow) missing labels and the `pt/it/nl/pl/tr` number gap

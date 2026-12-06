@@ -7,9 +7,8 @@ venv/
 build/
 dist/
 
-# langcore cache (network fetch cache; never commit)
+# network fetch cache (never commit)
 .cache/
-langcore/.cache/
 
 # editor / OS
 .DS_Store

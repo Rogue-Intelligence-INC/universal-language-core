@@ -1,7 +1,7 @@
 # Universal Language Core
 
 A small, testable **language-invariant concept algebra** with per-language
-surface witnesses. The reference implementation is the `langcore` Python
+surface witnesses. The reference implementation is the `universal_language_core` Python
 package. Extracted as a standalone module from the Valhalla unified-core
 incubation.
 
@@ -22,14 +22,19 @@ replaceable projection step.
 
 | Piece | Purpose |
 | --- | --- |
-| `langcore/identity.py` | canonical ids, lookup normalisation (NFC + casefold), lossless `surface_units` |
-| `langcore/witnesses.py` | `Witness` / `WitnessTable` — the only place text lives |
-| `langcore/algebra.py` | `ConceptSet` — union / intersection / difference / symmetric difference |
-| `langcore/core.py` | `LanguageCore` — resolve / project / successor / count / delete / scan / audit / verify |
-| `langcore/sources/` | seed, CLDR, Wikidata builders + UD surface audit |
-| `langcore/adapters/` | thin Boost-facing adapter + `langcore-v1` JSON protocol / sidecar |
+| `universal_language_core/identity.py` | canonical ids, lookup normalisation (NFC + casefold), lossless `surface_units` |
+| `universal_language_core/witnesses.py` | `Witness` / `WitnessTable` — the only place text lives |
+| `universal_language_core/algebra.py` | `ConceptSet` — union / intersection / difference / symmetric difference |
+| `universal_language_core/core.py` | `LanguageCore` — resolve / project / successor / count / delete / scan / audit / verify |
+| `universal_language_core/sources/` | seed, CLDR, Wikidata builders + UD surface audit |
+| `universal_language_core/adapters/` | thin Boost-facing adapter + `langcore-v1` JSON protocol / sidecar |
 | `fixtures/langcore/` | built fixture + vendored seed |
 | `reports/langcore/` | generated build / selftest / surface-audit evidence |
+
+`universal_language_core` is the canonical package. A thin `langcore/` shim
+re-exports the old import path, and the `langcore-v1` protocol id plus the
+`fixtures/langcore/` artifact path are intentionally unchanged for
+compatibility.
 
 15 languages: `en zh ja de fr es ru ar ko hi pt it nl pl tr`.
 
@@ -41,23 +46,23 @@ Python 3.10+ only, standard library, no third-party dependencies.
 
 ```bash
 # rebuild the fixture (seed + CLDR + Wikidata, cached)
-python -m langcore.build
+python -m universal_language_core.build
 
 # offline rebuild from cache only
-python -m langcore.build --offline
+python -m universal_language_core.build --offline
 
 # run the invariance / boundary self-test
-python -m langcore.selftest
+python -m universal_language_core.selftest
 
 # unit tests
-python -m unittest discover -s langcore/tests -t .
+python -m unittest discover -s universal_language_core/tests -t .
 ```
 
 Use it in code:
 
 ```python
 import json
-from langcore import LanguageCore
+from universal_language_core import LanguageCore
 
 doc = json.load(open("fixtures/langcore/langcore-v1.json", encoding="utf-8"))
 core = LanguageCore.from_dict(doc)
@@ -72,8 +77,8 @@ core.successor("seed:number:10")       # None            (terminal)
 JSON protocol / local read-only sidecar:
 
 ```bash
-python -m langcore.adapters.protocol --request req.json
-python -m langcore.adapters.protocol --serve --port 8790
+python -m universal_language_core.adapters.protocol --request req.json
+python -m universal_language_core.adapters.protocol --serve --port 8790
 #   GET  /health
 #   POST /langcore   {"op":"resolve","lang":"zh","surface":"蓝色"}
 ```

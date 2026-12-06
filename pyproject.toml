@@ -20,10 +20,10 @@ classifiers = [
 dev = []
 
 [tool.setuptools.packages.find]
-include = ["langcore*"]
+include = ["universal_language_core*", "langcore*"]
 
 [tool.setuptools]
 include-package-data = true
 
 [tool.pytest.ini_options]
-testpaths = ["langcore/tests"]
+testpaths = ["universal_language_core/tests"]

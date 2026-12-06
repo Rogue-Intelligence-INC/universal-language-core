@@ -1,7 +1,7 @@
 {
   "protocol": "langcore-selftest-v1",
-  "generated_at": "2026-12-06T02:22:12+00:00",
-  "fixture": "C:\\Users\\jouly\\Ai\\rogue-products\\langcore\\fixtures\\langcore\\langcore-v1.json",
+  "generated_at": "2026-12-06T02:30:27+00:00",
+  "fixture": "C:\\Users\\jouly\\Ai\\rogue-products\\universal-language-core\\fixtures\\langcore\\langcore-v1.json",
   "core": {
     "concepts": 159,
     "witnesses": 2716,

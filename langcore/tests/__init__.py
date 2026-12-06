@@ -1,1 +1,1 @@
-"""Language core tests."""
+"""Compatibility shim package."""
