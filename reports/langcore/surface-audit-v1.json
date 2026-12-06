@@ -1,0 +1,1204 @@
+{
+  "protocol": "langcore-surface-audit-v1",
+  "generated_at": "2026-12-06T02:16:49+00:00",
+  "source": "Universal Dependencies dev split",
+  "license": "CC BY-SA 4.0 / per-treebank",
+  "languages": [
+    "en",
+    "zh",
+    "ja",
+    "de",
+    "fr",
+    "es",
+    "ru",
+    "ar",
+    "ko",
+    "hi",
+    "pt",
+    "it",
+    "nl",
+    "pl",
+    "tr"
+  ],
+  "summary": {
+    "languages_ok": 15,
+    "languages_total": 15,
+    "tokens": 325314,
+    "surface_lossless_ratio": 1.0,
+    "ascii_exact_ratio": 0.4752,
+    "ascii_partial_ratio": 0.57
+  },
+  "per_language": [
+    {
+      "language": "en",
+      "status": "ok",
+      "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_English-EWT/master/en_ewt-ud-dev.conllu",
+      "tokens": 25148,
+      "unique_forms": 5493,
+      "surface_lossless": 25148,
+      "surface_lossless_ratio": 1.0,
+      "ascii_exact_ratio": 0.8493,
+      "ascii_partial_ratio": 0.8737,
+      "combining_marks": 0,
+      "scripts": {
+        "latin": 97252,
+        "other": 6505
+      },
+      "upos": {
+        "NOUN": 4210,
+        "PUNCT": 3075,
+        "VERB": 2707,
+        "PRON": 2225,
+        "ADP": 2038,
+        "DET": 1900,
+        "PROPN": 1867,
+        "ADJ": 1865,
+        "AUX": 1567,
+        "ADV": 1232,
+        "CCONJ": 780,
+        "PART": 647,
+        "SCONJ": 397,
+        "NUM": 383,
+        "INTJ": 115,
+        "SYM": 81,
+        "X": 59
+      },
+      "lossy_examples": [],
+      "no_ascii_examples": [
+        {
+          "form": ":",
+          "upos": "PUNCT"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT"
+        },
+        {
+          "form": "-",
+          "upos": "PUNCT"
+        },
+        {
+          "form": ",",
+          "upos": "PUNCT"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT"
+        },
+        {
+          "form": "***",
+          "upos": "PUNCT"
+        },
+        {
+          "form": "-",
+          "upos": "PUNCT"
+        },
+        {
+          "form": ",",
+          "upos": "PUNCT"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT"
+        },
+        {
+          "form": "-",
+          "upos": "PUNCT"
+        }
+      ]
+    },
+    {
+      "language": "zh",
+      "status": "ok",
+      "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Chinese-GSD/master/zh_gsd-ud-dev.conllu",
+      "tokens": 12665,
+      "unique_forms": 4323,
+      "surface_lossless": 12665,
+      "surface_lossless_ratio": 1.0,
+      "ascii_exact_ratio": 0.0318,
+      "ascii_partial_ratio": 0.037,
+      "combining_marks": 0,
+      "scripts": {
+        "han": 16729,
+        "other": 2891,
+        "latin": 380
+      },
+      "upos": {
+        "NOUN": 3637,
+        "VERB": 1851,
+        "PUNCT": 1764,
+        "PROPN": 1056,
+        "PART": 1042,
+        "NUM": 654,
+        "SCONJ": 559,
+        "ADP": 556,
+        "AUX": 365,
+        "ADV": 323,
+        "ADJ": 313,
+        "PRON": 174,
+        "CCONJ": 164,
+        "DET": 119,
+        "X": 79,
+        "SYM": 9
+      },
+      "lossy_examples": [],
+      "no_ascii_examples": [
+        {
+          "form": "同樣",
+          "upos": "ADV"
+        },
+        {
+          "form": "，",
+          "upos": "PUNCT"
+        },
+        {
+          "form": "施力",
+          "upos": "VERB"
+        },
+        {
+          "form": "的",
+          "upos": "SCONJ"
+        },
+        {
+          "form": "大小",
+          "upos": "NOUN"
+        },
+        {
+          "form": "不同",
+          "upos": "ADJ"
+        },
+        {
+          "form": "，",
+          "upos": "PUNCT"
+        },
+        {
+          "form": "引起",
+          "upos": "VERB"
+        },
+        {
+          "form": "的",
+          "upos": "SCONJ"
+        },
+        {
+          "form": "加速",
+          "upos": "VERB"
+        }
+      ]
+    },
+    {
+      "language": "ja",
+      "status": "ok",
+      "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Japanese-GSD/master/ja_gsd-ud-dev.conllu",
+      "tokens": 12287,
+      "unique_forms": 3580,
+      "surface_lossless": 12287,
+      "surface_lossless_ratio": 1.0,
+      "ascii_exact_ratio": 0.0308,
+      "ascii_partial_ratio": 0.0311,
+      "combining_marks": 0,
+      "scripts": {
+        "kana": 10990,
+        "han": 7072,
+        "other": 1762,
+        "latin": 305,
+        "arabic": 3
+      },
+      "upos": {
+        "NOUN": 3765,
+        "ADP": 2669,
+        "AUX": 1349,
+        "VERB": 1319,
+        "PUNCT": 1166,
+        "SCONJ": 507,
+        "PROPN": 477,
+        "NUM": 305,
+        "ADJ": 264,
+        "ADV": 142,
+        "SYM": 78,
+        "PRON": 75,
+        "PART": 70,
+        "DET": 53,
+        "CCONJ": 48
+      },
+      "lossy_examples": [],
+      "no_ascii_examples": [
+        {
+          "form": "ただし",
+          "upos": "CCONJ"
+        },
+        {
+          "form": "、",
+          "upos": "PUNCT"
+        },
+        {
+          "form": "周年",
+          "upos": "NOUN"
+        },
+        {
+          "form": "ソング",
+          "upos": "NOUN"
+        },
+        {
+          "form": "に",
+          "upos": "ADP"
+        },
+        {
+          "form": "変更",
+          "upos": "NOUN"
+        },
+        {
+          "form": "後",
+          "upos": "NOUN"
+        },
+        {
+          "form": "は",
+          "upos": "ADP"
+        },
+        {
+          "form": "、",
+          "upos": "PUNCT"
+        },
+        {
+          "form": "も",
+          "upos": "ADP"
+        }
+      ]
+    },
+    {
+      "language": "de",
+      "status": "ok",
+      "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_German-GSD/master/de_gsd-ud-dev.conllu",
+      "tokens": 12480,
+      "unique_forms": 4011,
+      "surface_lossless": 12480,
+      "surface_lossless_ratio": 1.0,
+      "ascii_exact_ratio": 0.7812,
+      "ascii_partial_ratio": 0.8652,
+      "combining_marks": 0,
+      "scripts": {
+        "latin": 60368,
+        "other": 2157
+      },
+      "upos": {
+        "NOUN": 2244,
+        "PUNCT": 1672,
+        "DET": 1639,
+        "ADP": 1125,
+        "VERB": 1081,
+        "ADJ": 1001,
+        "ADV": 920,
+        "PRON": 707,
+        "AUX": 641,
+        "PROPN": 568,
+        "CCONJ": 415,
+        "NUM": 175,
+        "PART": 150,
+        "SCONJ": 119,
+        "X": 19,
+        "SYM": 3,
+        "INTJ": 1
+      },
+      "lossy_examples": [],
+      "no_ascii_examples": [
+        {
+          "form": ".",
+          "upos": "PUNCT"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT"
+        },
+        {
+          "form": ",",
+          "upos": "PUNCT"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT"
+        },
+        {
+          "form": "!",
+          "upos": "PUNCT"
+        },
+        {
+          "form": ",",
+          "upos": "PUNCT"
+        }
+      ]
+    },
+    {
+      "language": "fr",
+      "status": "ok",
+      "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_French-GSD/master/fr_gsd-ud-dev.conllu",
+      "tokens": 35706,
+      "unique_forms": 9277,
+      "surface_lossless": 35706,
+      "surface_lossless_ratio": 1.0,
+      "ascii_exact_ratio": 0.6954,
+      "ascii_partial_ratio": 0.8646,
+      "combining_marks": 0,
+      "scripts": {
+        "latin": 146745,
+        "other": 8321,
+        "cyrillic": 34,
+        "kana": 9
+      },
+      "upos": {
+        "NOUN": 6792,
+        "ADP": 5728,
+        "DET": 5490,
+        "PUNCT": 3802,
+        "VERB": 2763,
+        "PROPN": 2550,
+        "ADJ": 2211,
+        "PRON": 1537,
+        "ADV": 1250,
+        "AUX": 1137,
+        "NUM": 961,
+        "CCONJ": 946,
+        "SCONJ": 253,
+        "X": 218,
+        "SYM": 62,
+        "INTJ": 6
+      },
+      "lossy_examples": [],
+      "no_ascii_examples": [
+        {
+          "form": ",",
+          "upos": "PUNCT"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT"
+        },
+        {
+          "form": "?",
+          "upos": "PUNCT"
+        },
+        {
+          "form": "«",
+          "upos": "PUNCT"
+        },
+        {
+          "form": "»",
+          "upos": "PUNCT"
+        },
+        {
+          "form": ",",
+          "upos": "PUNCT"
+        },
+        {
+          "form": ",",
+          "upos": "PUNCT"
+        },
+        {
+          "form": ":",
+          "upos": "PUNCT"
+        },
+        {
+          "form": ",",
+          "upos": "PUNCT"
+        }
+      ]
+    },
+    {
+      "language": "es",
+      "status": "ok",
+      "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Spanish-GSD/master/es_gsd-ud-dev.conllu",
+      "tokens": 37166,
+      "unique_forms": 9801,
+      "surface_lossless": 37166,
+      "surface_lossless_ratio": 1.0,
+      "ascii_exact_ratio": 0.7871,
+      "ascii_partial_ratio": 0.8868,
+      "combining_marks": 0,
+      "scripts": {
+        "latin": 153713,
+        "other": 6937,
+        "cyrillic": 24,
+        "kana": 1
+      },
+      "upos": {
+        "NOUN": 6724,
+        "ADP": 6054,
+        "DET": 5241,
+        "PUNCT": 4035,
+        "PROPN": 3368,
+        "VERB": 3077,
+        "ADJ": 2198,
+        "PRON": 1460,
+        "CCONJ": 1090,
+        "ADV": 1063,
+        "NUM": 979,
+        "AUX": 936,
+        "SCONJ": 616,
+        "SYM": 177,
+        "X": 145,
+        "PART": 2,
+        "INTJ": 1
+      },
+      "lossy_examples": [],
+      "no_ascii_examples": [
+        {
+          "form": ".",
+          "upos": "PUNCT"
+        },
+        {
+          "form": ",",
+          "upos": "PUNCT"
+        },
+        {
+          "form": "+",
+          "upos": "SYM"
+        },
+        {
+          "form": ";",
+          "upos": "PUNCT"
+        },
+        {
+          "form": ",",
+          "upos": "PUNCT"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT"
+        },
+        {
+          "form": ",",
+          "upos": "PUNCT"
+        },
+        {
+          "form": ",",
+          "upos": "PUNCT"
+        },
+        {
+          "form": ",",
+          "upos": "PUNCT"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT"
+        }
+      ]
+    },
+    {
+      "language": "ru",
+      "status": "ok",
+      "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Russian-GSD/master/ru_gsd-ud-dev.conllu",
+      "tokens": 11709,
+      "unique_forms": 5780,
+      "surface_lossless": 11709,
+      "surface_lossless_ratio": 1.0,
+      "ascii_exact_ratio": 0.0483,
+      "ascii_partial_ratio": 0.067,
+      "combining_marks": 24,
+      "scripts": {
+        "cyrillic": 55373,
+        "other": 4987,
+        "latin": 1360
+      },
+      "upos": {
+        "NOUN": 3186,
+        "PUNCT": 2240,
+        "ADJ": 1439,
+        "ADP": 1201,
+        "VERB": 990,
+        "PROPN": 868,
+        "CCONJ": 361,
+        "ADV": 266,
+        "NUM": 229,
+        "X": 217,
+        "PRON": 215,
+        "DET": 181,
+        "PART": 141,
+        "AUX": 92,
+        "SCONJ": 66,
+        "SYM": 17
+      },
+      "lossy_examples": [],
+      "no_ascii_examples": [
+        {
+          "form": "Начальный",
+          "upos": "ADJ"
+        },
+        {
+          "form": "ролик",
+          "upos": "NOUN"
+        },
+        {
+          "form": ",",
+          "upos": "PUNCT"
+        },
+        {
+          "form": "или",
+          "upos": "CCONJ"
+        },
+        {
+          "form": "опенинг",
+          "upos": "NOUN"
+        },
+        {
+          "form": "(",
+          "upos": "PUNCT"
+        },
+        {
+          "form": "от",
+          "upos": "ADP"
+        },
+        {
+          "form": ",",
+          "upos": "PUNCT"
+        },
+        {
+          "form": "сокр.",
+          "upos": "ADV"
+        },
+        {
+          "form": ":",
+          "upos": "PUNCT"
+        }
+      ]
+    },
+    {
+      "language": "ar",
+      "status": "ok",
+      "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Arabic-PADT/master/ar_padt-ud-dev.conllu",
+      "tokens": 30239,
+      "unique_forms": 6834,
+      "surface_lossless": 30239,
+      "surface_lossless_ratio": 1.0,
+      "ascii_exact_ratio": 0.0238,
+      "ascii_partial_ratio": 0.0251,
+      "combining_marks": 212,
+      "scripts": {
+        "arabic": 109787,
+        "other": 3928,
+        "latin": 8
+      },
+      "upos": {
+        "NOUN": 9612,
+        "ADP": 4410,
+        "ADJ": 2916,
+        "PUNCT": 2882,
+        "VERB": 2318,
+        "X": 2041,
+        "CCONJ": 2013,
+        "PRON": 1211,
+        "NUM": 969,
+        "DET": 625,
+        "SCONJ": 560,
+        "PART": 275,
+        "AUX": 253,
+        "ADV": 108,
+        "PROPN": 27,
+        "SYM": 18,
+        "INTJ": 1
+      },
+      "lossy_examples": [],
+      "no_ascii_examples": [
+        {
+          "form": "ميراث",
+          "upos": "NOUN"
+        },
+        {
+          "form": "ب",
+          "upos": "ADP"
+        },
+        {
+          "form": "الف",
+          "upos": "NUM"
+        },
+        {
+          "form": "دولار",
+          "upos": "NOUN"
+        },
+        {
+          "form": "يقلب",
+          "upos": "VERB"
+        },
+        {
+          "form": "حياة",
+          "upos": "NOUN"
+        },
+        {
+          "form": "متشرد",
+          "upos": "ADJ"
+        },
+        {
+          "form": "اميركي",
+          "upos": "ADJ"
+        },
+        {
+          "form": "لونغ",
+          "upos": "X"
+        },
+        {
+          "form": "بيتش",
+          "upos": "X"
+        }
+      ]
+    },
+    {
+      "language": "ko",
+      "status": "ok",
+      "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Korean-GSD/master/ko_gsd-ud-dev.conllu",
+      "tokens": 11958,
+      "unique_forms": 7523,
+      "surface_lossless": 11958,
+      "surface_lossless_ratio": 1.0,
+      "ascii_exact_ratio": 0.0125,
+      "ascii_partial_ratio": 0.0598,
+      "combining_marks": 0,
+      "scripts": {
+        "hangul": 30485,
+        "other": 2982,
+        "latin": 723,
+        "han": 74
+      },
+      "upos": {
+        "NOUN": 4811,
+        "VERB": 2720,
+        "ADV": 1729,
+        "PUNCT": 1583,
+        "ADJ": 405,
+        "ADP": 253,
+        "NUM": 123,
+        "DET": 88,
+        "PRON": 88,
+        "PROPN": 72,
+        "SYM": 38,
+        "CCONJ": 24,
+        "AUX": 20,
+        "X": 3,
+        "PART": 1
+      },
+      "lossy_examples": [],
+      "no_ascii_examples": [
+        {
+          "form": "제일",
+          "upos": "ADV"
+        },
+        {
+          "form": "가까운",
+          "upos": "ADJ"
+        },
+        {
+          "form": "스타벅스가",
+          "upos": "NOUN"
+        },
+        {
+          "form": "어디",
+          "upos": "ADV"
+        },
+        {
+          "form": "있지",
+          "upos": "ADJ"
+        },
+        {
+          "form": "이",
+          "upos": "DET"
+        },
+        {
+          "form": "행사는",
+          "upos": "NOUN"
+        },
+        {
+          "form": "도가",
+          "upos": "NOUN"
+        },
+        {
+          "form": "주관하고",
+          "upos": "VERB"
+        },
+        {
+          "form": "경기관광공사와",
+          "upos": "NOUN"
+        }
+      ]
+    },
+    {
+      "language": "hi",
+      "status": "ok",
+      "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Hindi-HDTB/master/hi_hdtb-ud-dev.conllu",
+      "tokens": 35217,
+      "unique_forms": 5339,
+      "surface_lossless": 35217,
+      "surface_lossless_ratio": 1.0,
+      "ascii_exact_ratio": 0.0022,
+      "ascii_partial_ratio": 0.0027,
+      "combining_marks": 51274,
+      "scripts": {
+        "devanagari": 134155,
+        "other": 1213
+      },
+      "upos": {
+        "NOUN": 7928,
+        "ADP": 7288,
+        "PROPN": 4214,
+        "VERB": 3490,
+        "AUX": 2417,
+        "PUNCT": 2367,
+        "ADJ": 2246,
+        "PRON": 1473,
+        "PART": 722,
+        "NUM": 715,
+        "DET": 697,
+        "CCONJ": 682,
+        "SCONJ": 682,
+        "ADV": 292,
+        "X": 4
+      },
+      "lossy_examples": [],
+      "no_ascii_examples": [
+        {
+          "form": "रामायण",
+          "upos": "PROPN"
+        },
+        {
+          "form": "काल",
+          "upos": "PROPN"
+        },
+        {
+          "form": "में",
+          "upos": "ADP"
+        },
+        {
+          "form": "भगवान",
+          "upos": "NOUN"
+        },
+        {
+          "form": "राम",
+          "upos": "PROPN"
+        },
+        {
+          "form": "के",
+          "upos": "ADP"
+        },
+        {
+          "form": "पुत्र",
+          "upos": "NOUN"
+        },
+        {
+          "form": "कुश",
+          "upos": "PROPN"
+        },
+        {
+          "form": "की",
+          "upos": "ADP"
+        },
+        {
+          "form": "राजधानी",
+          "upos": "NOUN"
+        }
+      ]
+    },
+    {
+      "language": "pt",
+      "status": "ok",
+      "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Portuguese-GSD/master/pt_gsd-ud-dev.conllu",
+      "tokens": 32073,
+      "unique_forms": 7927,
+      "surface_lossless": 32073,
+      "surface_lossless_ratio": 1.0,
+      "ascii_exact_ratio": 0.7517,
+      "ascii_partial_ratio": 0.8628,
+      "combining_marks": 0,
+      "scripts": {
+        "latin": 125613,
+        "other": 6212,
+        "cyrillic": 11,
+        "hangul": 2
+      },
+      "upos": {
+        "NOUN": 5769,
+        "ADP": 5201,
+        "DET": 4907,
+        "PUNCT": 4114,
+        "PROPN": 3143,
+        "VERB": 2812,
+        "ADJ": 1486,
+        "CCONJ": 1086,
+        "ADV": 985,
+        "NUM": 832,
+        "PRON": 763,
+        "AUX": 687,
+        "SYM": 98,
+        "SCONJ": 90,
+        "PART": 60,
+        "X": 40
+      },
+      "lossy_examples": [],
+      "no_ascii_examples": [
+        {
+          "form": "(",
+          "upos": "PUNCT"
+        },
+        {
+          "form": ",",
+          "upos": "PUNCT"
+        },
+        {
+          "form": ")",
+          "upos": "PUNCT"
+        },
+        {
+          "form": ":",
+          "upos": "PUNCT"
+        },
+        {
+          "form": ",",
+          "upos": "PUNCT"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT"
+        },
+        {
+          "form": "é",
+          "upos": "AUX"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT"
+        },
+        {
+          "form": "É",
+          "upos": "AUX"
+        }
+      ]
+    },
+    {
+      "language": "it",
+      "status": "ok",
+      "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Italian-ISDT/master/it_isdt-ud-dev.conllu",
+      "tokens": 11907,
+      "unique_forms": 3922,
+      "surface_lossless": 11907,
+      "surface_lossless_ratio": 1.0,
+      "ascii_exact_ratio": 0.8259,
+      "ascii_partial_ratio": 0.8704,
+      "combining_marks": 0,
+      "scripts": {
+        "latin": 48825,
+        "other": 2190,
+        "han": 3
+      },
+      "upos": {
+        "NOUN": 2390,
+        "DET": 1895,
+        "ADP": 1776,
+        "PUNCT": 1413,
+        "VERB": 1021,
+        "ADJ": 778,
+        "PROPN": 595,
+        "ADV": 482,
+        "PRON": 456,
+        "AUX": 422,
+        "CCONJ": 323,
+        "NUM": 226,
+        "SCONJ": 115,
+        "X": 6,
+        "SYM": 4,
+        "INTJ": 3,
+        "PART": 2
+      },
+      "lossy_examples": [],
+      "no_ascii_examples": [
+        {
+          "form": ".",
+          "upos": "PUNCT"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT"
+        },
+        {
+          "form": ",",
+          "upos": "PUNCT"
+        },
+        {
+          "form": ",",
+          "upos": "PUNCT"
+        },
+        {
+          "form": ",",
+          "upos": "PUNCT"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT"
+        },
+        {
+          "form": "È",
+          "upos": "AUX"
+        },
+        {
+          "form": ",",
+          "upos": "PUNCT"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT"
+        }
+      ]
+    },
+    {
+      "language": "nl",
+      "status": "ok",
+      "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Dutch-Alpino/master/nl_alpino-ud-dev.conllu",
+      "tokens": 11541,
+      "unique_forms": 3476,
+      "surface_lossless": 11541,
+      "surface_lossless_ratio": 1.0,
+      "ascii_exact_ratio": 0.8581,
+      "ascii_partial_ratio": 0.8774,
+      "combining_marks": 0,
+      "scripts": {
+        "latin": 51550,
+        "other": 2131
+      },
+      "upos": {
+        "NOUN": 1809,
+        "ADP": 1520,
+        "PUNCT": 1382,
+        "DET": 1304,
+        "VERB": 1152,
+        "PROPN": 1119,
+        "ADJ": 767,
+        "PRON": 640,
+        "ADV": 636,
+        "AUX": 408,
+        "NUM": 289,
+        "CCONJ": 249,
+        "SCONJ": 163,
+        "X": 59,
+        "SYM": 35,
+        "INTJ": 9
+      },
+      "lossy_examples": [],
+      "no_ascii_examples": [
+        {
+          "form": ",,",
+          "upos": "PUNCT"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT"
+        },
+        {
+          "form": "''",
+          "upos": "PUNCT"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT"
+        },
+        {
+          "form": ",,",
+          "upos": "PUNCT"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT"
+        },
+        {
+          "form": "''",
+          "upos": "PUNCT"
+        }
+      ]
+    },
+    {
+      "language": "pl",
+      "status": "ok",
+      "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Polish-PDB/master/pl_pdb-ud-dev.conllu",
+      "tokens": 34677,
+      "unique_forms": 13012,
+      "surface_lossless": 34677,
+      "surface_lossless_ratio": 1.0,
+      "ascii_exact_ratio": 0.5437,
+      "ascii_partial_ratio": 0.8336,
+      "combining_marks": 0,
+      "scripts": {
+        "latin": 168018,
+        "other": 6635
+      },
+      "upos": {
+        "NOUN": 8819,
+        "PUNCT": 5748,
+        "VERB": 3922,
+        "ADP": 3748,
+        "ADJ": 3546,
+        "PRON": 1618,
+        "PROPN": 1204,
+        "ADV": 1159,
+        "CCONJ": 1025,
+        "PART": 1024,
+        "DET": 920,
+        "AUX": 820,
+        "SCONJ": 706,
+        "NUM": 262,
+        "X": 130,
+        "INTJ": 23,
+        "SYM": 3
+      },
+      "lossy_examples": [],
+      "no_ascii_examples": [
+        {
+          "form": ".",
+          "upos": "PUNCT"
+        },
+        {
+          "form": ",",
+          "upos": "PUNCT"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT"
+        },
+        {
+          "form": ",",
+          "upos": "PUNCT"
+        },
+        {
+          "form": ",",
+          "upos": "PUNCT"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT"
+        },
+        {
+          "form": ",",
+          "upos": "PUNCT"
+        },
+        {
+          "form": ",",
+          "upos": "PUNCT"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT"
+        },
+        {
+          "form": ",",
+          "upos": "PUNCT"
+        }
+      ]
+    },
+    {
+      "language": "tr",
+      "status": "ok",
+      "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Turkish-IMST/master/tr_imst-ud-dev.conllu",
+      "tokens": 10541,
+      "unique_forms": 4983,
+      "surface_lossless": 10541,
+      "surface_lossless_ratio": 1.0,
+      "ascii_exact_ratio": 0.4176,
+      "ascii_partial_ratio": 0.8108,
+      "combining_marks": 0,
+      "scripts": {
+        "latin": 53420,
+        "other": 2336
+      },
+      "upos": {
+        "NOUN": 2840,
+        "VERB": 2049,
+        "PUNCT": 1978,
+        "ADJ": 1060,
+        "ADV": 428,
+        "ADP": 417,
+        "PROPN": 414,
+        "DET": 338,
+        "PRON": 327,
+        "CCONJ": 304,
+        "NUM": 180,
+        "AUX": 179,
+        "INTJ": 18,
+        "X": 9
+      },
+      "lossy_examples": [],
+      "no_ascii_examples": [
+        {
+          "form": ".",
+          "upos": "PUNCT"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT"
+        },
+        {
+          "form": ".",
+          "upos": "PUNCT"
+        },
+        {
+          "form": "...",
+          "upos": "PUNCT"
+        },
+        {
+          "form": "..",
+          "upos": "PUNCT"
+        },
+        {
+          "form": "..",
+          "upos": "PUNCT"
+        },
+        {
+          "form": "...",
+          "upos": "PUNCT"
+        }
+      ]
+    }
+  ]
+}

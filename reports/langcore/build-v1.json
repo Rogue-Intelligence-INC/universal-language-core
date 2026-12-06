@@ -1,0 +1,971 @@
+{
+  "protocol": "langcore-build-v1",
+  "generated_at": "2026-12-06T02:18:35+00:00",
+  "out": "C:\\Users\\jouly\\Ai\\rogue-products\\valhalla-unified-core\\fixtures\\langcore\\langcore-v1.json",
+  "cache": "C:\\Users\\jouly\\Ai\\rogue-products\\valhalla-unified-core\\langcore\\.cache",
+  "offline": true,
+  "languages": [
+    "en",
+    "zh",
+    "ja",
+    "de",
+    "fr",
+    "es",
+    "ru",
+    "ar",
+    "ko",
+    "hi",
+    "pt",
+    "it",
+    "nl",
+    "pl",
+    "tr"
+  ],
+  "sources": {
+    "seed": {
+      "path": "C:\\Users\\jouly\\Ai\\Valhalla\\manifestsys\\hub\\data\\languages\\vocabulary\\common_words.json",
+      "kind": "local positional vocabulary",
+      "families": [
+        "numbers",
+        "colors"
+      ],
+      "non_parallel": [
+        "greetings",
+        "common_verbs",
+        "common_nouns"
+      ]
+    },
+    "cldr": {
+      "base": "https://raw.githubusercontent.com/unicode-org/cldr-json/main/cldr-json",
+      "license": "Unicode License v3",
+      "families": [
+        "months",
+        "weekdays",
+        "territories",
+        "languages",
+        "units"
+      ]
+    },
+    "wikidata": {
+      "api": "https://www.wikidata.org/w/api.php",
+      "license": "CC0 1.0",
+      "method": "wbgetentities by enwiki title; exact title/label match",
+      "titles": [
+        "January",
+        "February",
+        "March",
+        "April",
+        "May",
+        "June",
+        "July",
+        "August",
+        "September",
+        "October",
+        "November",
+        "December",
+        "Sunday",
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Red",
+        "Blue",
+        "Green",
+        "Yellow",
+        "Black",
+        "White",
+        "Orange (colour)",
+        "Purple",
+        "Pink",
+        "Brown",
+        "Water",
+        "Fire",
+        "Dog",
+        "Cat",
+        "Apple",
+        "Bread",
+        "Sun",
+        "Moon",
+        "Tree",
+        "River",
+        "Mountain",
+        "Human",
+        "Stone",
+        "Gold",
+        "Silver",
+        "Iron",
+        "Salt",
+        "Milk",
+        "Rice",
+        "Wheat",
+        "Fish",
+        "Bird",
+        "Horse",
+        "Cow",
+        "Sheep",
+        "Rain",
+        "Snow",
+        "Wind",
+        "Cloud",
+        "Star",
+        "Earth",
+        "Sea",
+        "Forest",
+        "Flower",
+        "Leaf",
+        "Seed",
+        "Honey",
+        "Tea",
+        "Coffee",
+        "Wine"
+      ],
+      "descriptions": {
+        "wd:Q283": "chemical compound whose molecules are formed by two hydrogen atoms and one oxygen atom",
+        "wd:Q3196": "rapid oxidation of a material; phenomenon that emits light and heat",
+        "wd:Q144": "domesticated mammal of the family Canidae",
+        "wd:Q146": "small domesticated carnivorous mammal",
+        "wd:Q89": "edible fruit of the apple tree",
+        "wd:Q7802": "baked food made of flour, water and other ingredients",
+        "wd:Q525": "star at the centre of the Solar System",
+        "wd:Q405": "Earth's only natural satellite",
+        "wd:Q10884": "perennial woody plant",
+        "wd:Q4022": "larger natural watercourse",
+        "wd:Q8502": "large natural elevation of the Earth's surface",
+        "wd:Q5": "any single member of Homo sapiens, unique extant species of the genus Homo",
+        "wd:Q22731": "rock; building material",
+        "wd:Q897": "chemical element with symbol Au and atomic number 79; a dense, malleable, and corrosion-resistant precious metal widely used as currency, in jewelry, electronics, and as a financial reserve asset",
+        "wd:Q1090": "chemical element with symbol Ag and atomic number 47",
+        "wd:Q677": "chemical element with symbol Fe and atomic number 26",
+        "wd:Q11254": "mineral used as food ingredient, composed primarily of sodium chloride",
+        "wd:Q8495": "white liquid produced by the mammary glands of mammals",
+        "wd:Q5090": "cereal grain and staple food",
+        "wd:Q15645384": "widely cultivated cereal grain",
+        "wd:Q152": "vertebrate animal that lives in water and (typically) has gills",
+        "wd:Q5113": "class of vertebrates characterized by wings, a feather-covered body and a beak",
+        "wd:Q726": "domesticated four-footed mammal from the equine family",
+        "wd:Q11748378": "adult female cattle of the species Bos taurus, domestic ruminant mammal",
+        "wd:Q7368": "domesticated ruminant bred for meat, wool, and milk",
+        "wd:Q7925": "liquid water in the form of droplets that have condensed from atmospheric water vapor and then precipitated",
+        "wd:Q7561": "precipitation in the form of ice crystal flakes",
+        "wd:Q8094": "flow of gases or air on a large scale",
+        "wd:Q8074": "visible mass of liquid droplets or frozen crystals suspended in the atmosphere",
+        "wd:Q523": "astronomical object consisting of a luminous spheroid of plasma held together by its own gravity",
+        "wd:Q2": "third planet from the Sun in the Solar System",
+        "wd:Q165": "large body of saline water",
+        "wd:Q4421": "subjective characterization of an area with trees",
+        "wd:Q506": "sexual reproductive structure found on flowering plants",
+        "wd:Q33971": "main organ of photosynthesis and transpiration in higher plants, usually consisting of a flat green blade attached to the stem directly or by a stalk",
+        "wd:Q40763": "embryonic plant enclosed in a protective outer covering (seed coat)",
+        "wd:Q10987": "sweet food made by bees mostly using nectar from flowers",
+        "wd:Q6097": "brewed drink made from tea leaves",
+        "wd:Q8486": "brewed beverage made from seeds of Coffea genus",
+        "wd:Q282": "alcoholic drink typically made from grapes through the fermentation process"
+      },
+      "resolved": 69,
+      "requested": 69
+    },
+    "build": {
+      "generated_at": "2026-12-06T02:18:35+00:00",
+      "unresolved": [],
+      "warnings": []
+    }
+  },
+  "stats": {
+    "protocol": "langcore-v1",
+    "built_at": "2026-12-06T02:18:35+00:00",
+    "languages": [
+      "en",
+      "zh",
+      "ja",
+      "de",
+      "fr",
+      "es",
+      "ru",
+      "ar",
+      "ko",
+      "hi",
+      "pt",
+      "it",
+      "nl",
+      "pl",
+      "tr"
+    ],
+    "concepts": 159,
+    "witnesses": 2716,
+    "sources": [
+      "cldr",
+      "seed",
+      "wikidata"
+    ],
+    "families": {
+      "basic": {
+        "concepts": 40,
+        "ordered": false,
+        "cyclic": false,
+        "languages": 15,
+        "witnesses": 597
+      },
+      "colors": {
+        "concepts": 10,
+        "ordered": false,
+        "cyclic": false,
+        "languages": 15,
+        "witnesses": 249
+      },
+      "languages": {
+        "concepts": 30,
+        "ordered": false,
+        "cyclic": false,
+        "languages": 15,
+        "witnesses": 450
+      },
+      "months": {
+        "concepts": 12,
+        "ordered": true,
+        "cyclic": true,
+        "languages": 15,
+        "witnesses": 360
+      },
+      "numbers": {
+        "concepts": 10,
+        "ordered": true,
+        "cyclic": false,
+        "languages": 10,
+        "witnesses": 100
+      },
+      "territories": {
+        "concepts": 30,
+        "ordered": false,
+        "cyclic": false,
+        "languages": 15,
+        "witnesses": 450
+      },
+      "units": {
+        "concepts": 20,
+        "ordered": false,
+        "cyclic": false,
+        "languages": 15,
+        "witnesses": 300
+      },
+      "weekdays": {
+        "concepts": 7,
+        "ordered": true,
+        "cyclic": true,
+        "languages": 15,
+        "witnesses": 210
+      }
+    },
+    "coverage": {
+      "en": {
+        "covered": 159,
+        "total": 159,
+        "ratio": 1.0,
+        "families": {
+          "basic": {
+            "covered": 40,
+            "total": 40,
+            "ratio": 1.0
+          },
+          "colors": {
+            "covered": 10,
+            "total": 10,
+            "ratio": 1.0
+          },
+          "languages": {
+            "covered": 30,
+            "total": 30,
+            "ratio": 1.0
+          },
+          "months": {
+            "covered": 12,
+            "total": 12,
+            "ratio": 1.0
+          },
+          "numbers": {
+            "covered": 10,
+            "total": 10,
+            "ratio": 1.0
+          },
+          "territories": {
+            "covered": 30,
+            "total": 30,
+            "ratio": 1.0
+          },
+          "units": {
+            "covered": 20,
+            "total": 20,
+            "ratio": 1.0
+          },
+          "weekdays": {
+            "covered": 7,
+            "total": 7,
+            "ratio": 1.0
+          }
+        }
+      },
+      "zh": {
+        "covered": 158,
+        "total": 159,
+        "ratio": 0.9937,
+        "families": {
+          "basic": {
+            "covered": 39,
+            "total": 40,
+            "ratio": 0.975
+          },
+          "colors": {
+            "covered": 10,
+            "total": 10,
+            "ratio": 1.0
+          },
+          "languages": {
+            "covered": 30,
+            "total": 30,
+            "ratio": 1.0
+          },
+          "months": {
+            "covered": 12,
+            "total": 12,
+            "ratio": 1.0
+          },
+          "numbers": {
+            "covered": 10,
+            "total": 10,
+            "ratio": 1.0
+          },
+          "territories": {
+            "covered": 30,
+            "total": 30,
+            "ratio": 1.0
+          },
+          "units": {
+            "covered": 20,
+            "total": 20,
+            "ratio": 1.0
+          },
+          "weekdays": {
+            "covered": 7,
+            "total": 7,
+            "ratio": 1.0
+          }
+        }
+      },
+      "ja": {
+        "covered": 159,
+        "total": 159,
+        "ratio": 1.0,
+        "families": {
+          "basic": {
+            "covered": 40,
+            "total": 40,
+            "ratio": 1.0
+          },
+          "colors": {
+            "covered": 10,
+            "total": 10,
+            "ratio": 1.0
+          },
+          "languages": {
+            "covered": 30,
+            "total": 30,
+            "ratio": 1.0
+          },
+          "months": {
+            "covered": 12,
+            "total": 12,
+            "ratio": 1.0
+          },
+          "numbers": {
+            "covered": 10,
+            "total": 10,
+            "ratio": 1.0
+          },
+          "territories": {
+            "covered": 30,
+            "total": 30,
+            "ratio": 1.0
+          },
+          "units": {
+            "covered": 20,
+            "total": 20,
+            "ratio": 1.0
+          },
+          "weekdays": {
+            "covered": 7,
+            "total": 7,
+            "ratio": 1.0
+          }
+        }
+      },
+      "de": {
+        "covered": 159,
+        "total": 159,
+        "ratio": 1.0,
+        "families": {
+          "basic": {
+            "covered": 40,
+            "total": 40,
+            "ratio": 1.0
+          },
+          "colors": {
+            "covered": 10,
+            "total": 10,
+            "ratio": 1.0
+          },
+          "languages": {
+            "covered": 30,
+            "total": 30,
+            "ratio": 1.0
+          },
+          "months": {
+            "covered": 12,
+            "total": 12,
+            "ratio": 1.0
+          },
+          "numbers": {
+            "covered": 10,
+            "total": 10,
+            "ratio": 1.0
+          },
+          "territories": {
+            "covered": 30,
+            "total": 30,
+            "ratio": 1.0
+          },
+          "units": {
+            "covered": 20,
+            "total": 20,
+            "ratio": 1.0
+          },
+          "weekdays": {
+            "covered": 7,
+            "total": 7,
+            "ratio": 1.0
+          }
+        }
+      },
+      "fr": {
+        "covered": 159,
+        "total": 159,
+        "ratio": 1.0,
+        "families": {
+          "basic": {
+            "covered": 40,
+            "total": 40,
+            "ratio": 1.0
+          },
+          "colors": {
+            "covered": 10,
+            "total": 10,
+            "ratio": 1.0
+          },
+          "languages": {
+            "covered": 30,
+            "total": 30,
+            "ratio": 1.0
+          },
+          "months": {
+            "covered": 12,
+            "total": 12,
+            "ratio": 1.0
+          },
+          "numbers": {
+            "covered": 10,
+            "total": 10,
+            "ratio": 1.0
+          },
+          "territories": {
+            "covered": 30,
+            "total": 30,
+            "ratio": 1.0
+          },
+          "units": {
+            "covered": 20,
+            "total": 20,
+            "ratio": 1.0
+          },
+          "weekdays": {
+            "covered": 7,
+            "total": 7,
+            "ratio": 1.0
+          }
+        }
+      },
+      "es": {
+        "covered": 159,
+        "total": 159,
+        "ratio": 1.0,
+        "families": {
+          "basic": {
+            "covered": 40,
+            "total": 40,
+            "ratio": 1.0
+          },
+          "colors": {
+            "covered": 10,
+            "total": 10,
+            "ratio": 1.0
+          },
+          "languages": {
+            "covered": 30,
+            "total": 30,
+            "ratio": 1.0
+          },
+          "months": {
+            "covered": 12,
+            "total": 12,
+            "ratio": 1.0
+          },
+          "numbers": {
+            "covered": 10,
+            "total": 10,
+            "ratio": 1.0
+          },
+          "territories": {
+            "covered": 30,
+            "total": 30,
+            "ratio": 1.0
+          },
+          "units": {
+            "covered": 20,
+            "total": 20,
+            "ratio": 1.0
+          },
+          "weekdays": {
+            "covered": 7,
+            "total": 7,
+            "ratio": 1.0
+          }
+        }
+      },
+      "ru": {
+        "covered": 159,
+        "total": 159,
+        "ratio": 1.0,
+        "families": {
+          "basic": {
+            "covered": 40,
+            "total": 40,
+            "ratio": 1.0
+          },
+          "colors": {
+            "covered": 10,
+            "total": 10,
+            "ratio": 1.0
+          },
+          "languages": {
+            "covered": 30,
+            "total": 30,
+            "ratio": 1.0
+          },
+          "months": {
+            "covered": 12,
+            "total": 12,
+            "ratio": 1.0
+          },
+          "numbers": {
+            "covered": 10,
+            "total": 10,
+            "ratio": 1.0
+          },
+          "territories": {
+            "covered": 30,
+            "total": 30,
+            "ratio": 1.0
+          },
+          "units": {
+            "covered": 20,
+            "total": 20,
+            "ratio": 1.0
+          },
+          "weekdays": {
+            "covered": 7,
+            "total": 7,
+            "ratio": 1.0
+          }
+        }
+      },
+      "ar": {
+        "covered": 159,
+        "total": 159,
+        "ratio": 1.0,
+        "families": {
+          "basic": {
+            "covered": 40,
+            "total": 40,
+            "ratio": 1.0
+          },
+          "colors": {
+            "covered": 10,
+            "total": 10,
+            "ratio": 1.0
+          },
+          "languages": {
+            "covered": 30,
+            "total": 30,
+            "ratio": 1.0
+          },
+          "months": {
+            "covered": 12,
+            "total": 12,
+            "ratio": 1.0
+          },
+          "numbers": {
+            "covered": 10,
+            "total": 10,
+            "ratio": 1.0
+          },
+          "territories": {
+            "covered": 30,
+            "total": 30,
+            "ratio": 1.0
+          },
+          "units": {
+            "covered": 20,
+            "total": 20,
+            "ratio": 1.0
+          },
+          "weekdays": {
+            "covered": 7,
+            "total": 7,
+            "ratio": 1.0
+          }
+        }
+      },
+      "ko": {
+        "covered": 158,
+        "total": 159,
+        "ratio": 0.9937,
+        "families": {
+          "basic": {
+            "covered": 39,
+            "total": 40,
+            "ratio": 0.975
+          },
+          "colors": {
+            "covered": 10,
+            "total": 10,
+            "ratio": 1.0
+          },
+          "languages": {
+            "covered": 30,
+            "total": 30,
+            "ratio": 1.0
+          },
+          "months": {
+            "covered": 12,
+            "total": 12,
+            "ratio": 1.0
+          },
+          "numbers": {
+            "covered": 10,
+            "total": 10,
+            "ratio": 1.0
+          },
+          "territories": {
+            "covered": 30,
+            "total": 30,
+            "ratio": 1.0
+          },
+          "units": {
+            "covered": 20,
+            "total": 20,
+            "ratio": 1.0
+          },
+          "weekdays": {
+            "covered": 7,
+            "total": 7,
+            "ratio": 1.0
+          }
+        }
+      },
+      "hi": {
+        "covered": 158,
+        "total": 159,
+        "ratio": 0.9937,
+        "families": {
+          "basic": {
+            "covered": 39,
+            "total": 40,
+            "ratio": 0.975
+          },
+          "colors": {
+            "covered": 10,
+            "total": 10,
+            "ratio": 1.0
+          },
+          "languages": {
+            "covered": 30,
+            "total": 30,
+            "ratio": 1.0
+          },
+          "months": {
+            "covered": 12,
+            "total": 12,
+            "ratio": 1.0
+          },
+          "numbers": {
+            "covered": 10,
+            "total": 10,
+            "ratio": 1.0
+          },
+          "territories": {
+            "covered": 30,
+            "total": 30,
+            "ratio": 1.0
+          },
+          "units": {
+            "covered": 20,
+            "total": 20,
+            "ratio": 1.0
+          },
+          "weekdays": {
+            "covered": 7,
+            "total": 7,
+            "ratio": 1.0
+          }
+        }
+      },
+      "pt": {
+        "covered": 149,
+        "total": 159,
+        "ratio": 0.9371,
+        "families": {
+          "basic": {
+            "covered": 40,
+            "total": 40,
+            "ratio": 1.0
+          },
+          "colors": {
+            "covered": 10,
+            "total": 10,
+            "ratio": 1.0
+          },
+          "languages": {
+            "covered": 30,
+            "total": 30,
+            "ratio": 1.0
+          },
+          "months": {
+            "covered": 12,
+            "total": 12,
+            "ratio": 1.0
+          },
+          "numbers": {
+            "covered": 0,
+            "total": 10,
+            "ratio": 0.0
+          },
+          "territories": {
+            "covered": 30,
+            "total": 30,
+            "ratio": 1.0
+          },
+          "units": {
+            "covered": 20,
+            "total": 20,
+            "ratio": 1.0
+          },
+          "weekdays": {
+            "covered": 7,
+            "total": 7,
+            "ratio": 1.0
+          }
+        }
+      },
+      "it": {
+        "covered": 149,
+        "total": 159,
+        "ratio": 0.9371,
+        "families": {
+          "basic": {
+            "covered": 40,
+            "total": 40,
+            "ratio": 1.0
+          },
+          "colors": {
+            "covered": 10,
+            "total": 10,
+            "ratio": 1.0
+          },
+          "languages": {
+            "covered": 30,
+            "total": 30,
+            "ratio": 1.0
+          },
+          "months": {
+            "covered": 12,
+            "total": 12,
+            "ratio": 1.0
+          },
+          "numbers": {
+            "covered": 0,
+            "total": 10,
+            "ratio": 0.0
+          },
+          "territories": {
+            "covered": 30,
+            "total": 30,
+            "ratio": 1.0
+          },
+          "units": {
+            "covered": 20,
+            "total": 20,
+            "ratio": 1.0
+          },
+          "weekdays": {
+            "covered": 7,
+            "total": 7,
+            "ratio": 1.0
+          }
+        }
+      },
+      "nl": {
+        "covered": 149,
+        "total": 159,
+        "ratio": 0.9371,
+        "families": {
+          "basic": {
+            "covered": 40,
+            "total": 40,
+            "ratio": 1.0
+          },
+          "colors": {
+            "covered": 10,
+            "total": 10,
+            "ratio": 1.0
+          },
+          "languages": {
+            "covered": 30,
+            "total": 30,
+            "ratio": 1.0
+          },
+          "months": {
+            "covered": 12,
+            "total": 12,
+            "ratio": 1.0
+          },
+          "numbers": {
+            "covered": 0,
+            "total": 10,
+            "ratio": 0.0
+          },
+          "territories": {
+            "covered": 30,
+            "total": 30,
+            "ratio": 1.0
+          },
+          "units": {
+            "covered": 20,
+            "total": 20,
+            "ratio": 1.0
+          },
+          "weekdays": {
+            "covered": 7,
+            "total": 7,
+            "ratio": 1.0
+          }
+        }
+      },
+      "pl": {
+        "covered": 149,
+        "total": 159,
+        "ratio": 0.9371,
+        "families": {
+          "basic": {
+            "covered": 40,
+            "total": 40,
+            "ratio": 1.0
+          },
+          "colors": {
+            "covered": 10,
+            "total": 10,
+            "ratio": 1.0
+          },
+          "languages": {
+            "covered": 30,
+            "total": 30,
+            "ratio": 1.0
+          },
+          "months": {
+            "covered": 12,
+            "total": 12,
+            "ratio": 1.0
+          },
+          "numbers": {
+            "covered": 0,
+            "total": 10,
+            "ratio": 0.0
+          },
+          "territories": {
+            "covered": 30,
+            "total": 30,
+            "ratio": 1.0
+          },
+          "units": {
+            "covered": 20,
+            "total": 20,
+            "ratio": 1.0
+          },
+          "weekdays": {
+            "covered": 7,
+            "total": 7,
+            "ratio": 1.0
+          }
+        }
+      },
+      "tr": {
+        "covered": 149,
+        "total": 159,
+        "ratio": 0.9371,
+        "families": {
+          "basic": {
+            "covered": 40,
+            "total": 40,
+            "ratio": 1.0
+          },
+          "colors": {
+            "covered": 10,
+            "total": 10,
+            "ratio": 1.0
+          },
+          "languages": {
+            "covered": 30,
+            "total": 30,
+            "ratio": 1.0
+          },
+          "months": {
+            "covered": 12,
+            "total": 12,
+            "ratio": 1.0
+          },
+          "numbers": {
+            "covered": 0,
+            "total": 10,
+            "ratio": 0.0
+          },
+          "territories": {
+            "covered": 30,
+            "total": 30,
+            "ratio": 1.0
+          },
+          "units": {
+            "covered": 20,
+            "total": 20,
+            "ratio": 1.0
+          },
+          "weekdays": {
+            "covered": 7,
+            "total": 7,
+            "ratio": 1.0
+          }
+        }
+      }
+    },
+    "ambiguities": []
+  },
+  "warnings": [],
+  "unresolved": []
+}

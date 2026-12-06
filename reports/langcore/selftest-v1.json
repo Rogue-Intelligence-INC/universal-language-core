@@ -1,0 +1,278 @@
+{
+  "protocol": "langcore-selftest-v1",
+  "generated_at": "2026-12-06T02:22:12+00:00",
+  "fixture": "C:\\Users\\jouly\\Ai\\rogue-products\\langcore\\fixtures\\langcore\\langcore-v1.json",
+  "core": {
+    "concepts": 159,
+    "witnesses": 2716,
+    "languages": [
+      "en",
+      "zh",
+      "ja",
+      "de",
+      "fr",
+      "es",
+      "ru",
+      "ar",
+      "ko",
+      "hi",
+      "pt",
+      "it",
+      "nl",
+      "pl",
+      "tr"
+    ],
+    "sources": [
+      "cldr",
+      "seed",
+      "wikidata"
+    ]
+  },
+  "checks": [
+    {
+      "name": "surface_round_trip",
+      "passed": 2332,
+      "total": 2332,
+      "ratio": 1.0,
+      "ok": true,
+      "details": {
+        "failures": []
+      }
+    },
+    {
+      "name": "cross_language_projection",
+      "passed": 16056,
+      "total": 16056,
+      "ratio": 1.0,
+      "ok": true,
+      "details": {}
+    },
+    {
+      "name": "set_algebra_invariance",
+      "passed": 260,
+      "total": 260,
+      "ratio": 1.0,
+      "ok": true,
+      "details": {
+        "failures": []
+      }
+    },
+    {
+      "name": "successor_invariance",
+      "passed": 375,
+      "total": 375,
+      "ratio": 1.0,
+      "ok": true,
+      "details": {
+        "cyclic_wrap": {
+          "month_12_to_1": true,
+          "weekday_6_to_0": true,
+          "number_10_is_terminal": true
+        }
+      }
+    },
+    {
+      "name": "delete_all_languages",
+      "passed": 2,
+      "total": 2,
+      "ratio": 1.0,
+      "ok": true,
+      "details": {
+        "languages": [
+          "en",
+          "zh",
+          "ja",
+          "de",
+          "fr",
+          "es",
+          "ru",
+          "ar",
+          "ko",
+          "hi",
+          "pt",
+          "it",
+          "nl",
+          "pl",
+          "tr"
+        ]
+      }
+    },
+    {
+      "name": "abstain_unknown_surface",
+      "passed": 20,
+      "total": 20,
+      "ratio": 1.0,
+      "ok": true,
+      "details": {}
+    },
+    {
+      "name": "abstain_ambiguous_surface",
+      "passed": 2,
+      "total": 2,
+      "ratio": 1.0,
+      "ok": true,
+      "details": {
+        "hits": [
+          "a",
+          "b"
+        ]
+      }
+    },
+    {
+      "name": "cross_language_consistency_gate",
+      "passed": 3,
+      "total": 3,
+      "ratio": 1.0,
+      "ok": true,
+      "details": {
+        "positive": {
+          "ok": true,
+          "reason": "consistent",
+          "question_ids": [
+            "seed:color:blue"
+          ],
+          "answer_ids": [
+            "seed:color:blue"
+          ],
+          "shared": [
+            "seed:color:blue"
+          ],
+          "should_abstain": false
+        },
+        "negative": {
+          "ok": false,
+          "reason": "no_shared_concept",
+          "question_ids": [
+            "seed:color:blue"
+          ],
+          "answer_ids": [
+            "seed:color:red"
+          ],
+          "shared": [],
+          "should_abstain": true
+        },
+        "ungrounded": {
+          "ok": false,
+          "reason": "answer_not_grounded",
+          "question_ids": [
+            "seed:color:blue"
+          ],
+          "answer_ids": [],
+          "shared": [],
+          "should_abstain": true
+        }
+      }
+    },
+    {
+      "name": "surface_lossless",
+      "passed": 2716,
+      "total": 2716,
+      "ratio": 1.0,
+      "ok": true,
+      "details": {
+        "lossy": []
+      }
+    },
+    {
+      "name": "cross_source_agreement",
+      "passed": 1,
+      "total": 1,
+      "ratio": 1.0,
+      "ok": true,
+      "details": {
+        "concepts_with_multiple_sources": 384,
+        "same_surface": 326,
+        "synonym_or_variant": 58,
+        "conflicts": []
+      }
+    },
+    {
+      "name": "wrong_witness_needs_verifier",
+      "passed": 3,
+      "total": 3,
+      "ratio": 1.0,
+      "ok": true,
+      "details": {
+        "pure_algebra_detects_swap": false,
+        "verifier_rejects": {
+          "checked": 1,
+          "accepted": 0,
+          "rejected": 1,
+          "accuracy": 0.0,
+          "rejected_rows": [
+            {
+              "concept_id": "red",
+              "lang": "en",
+              "surface": "red",
+              "resolves_to": [
+                "blue"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "cjk_single_han_weak_match",
+      "passed": 4,
+      "total": 4,
+      "ratio": 1.0,
+      "ok": true,
+      "details": {
+        "strong": [
+          "seed:color:blue"
+        ],
+        "weak": [
+          "cldr:unit:duration-day",
+          "seed:number:3"
+        ],
+        "boundary": [
+          {
+            "text": "天空",
+            "strong": [],
+            "weak": [
+              "cldr:unit:duration-day"
+            ]
+          },
+          {
+            "text": "三个",
+            "strong": [],
+            "weak": [
+              "seed:number:3"
+            ]
+          },
+          {
+            "text": "天",
+            "strong": [
+              "cldr:unit:duration-day"
+            ],
+            "weak": []
+          },
+          {
+            "text": "三",
+            "strong": [
+              "seed:number:3"
+            ],
+            "weak": []
+          }
+        ],
+        "mentions": [
+          {
+            "surface": "蓝色",
+            "start": 0,
+            "end": 2,
+            "concept_ids": [
+              "seed:color:blue"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "checks": 12,
+    "passed": 12,
+    "failed": 0,
+    "ok": true
+  }
+}

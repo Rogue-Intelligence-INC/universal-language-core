@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+
+# langcore cache (network fetch cache; never commit)
+.cache/
+langcore/.cache/
+
+# editor / OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

@@ -1,0 +1,30 @@
+langcore — Universal Language Algebra
+Copyright © 2026 Rogue Intelligence LNC. All Rights Reserved.
+
+This product is NOT open source. No license is granted except as set forth in
+LICENSE.
+
+Bundled third-party DATA (not code) keeps its upstream terms:
+
+- CLDR JSON (months, weekdays, territories, languages, units)
+  Source: https://github.com/unicode-org/cldr-json
+  License: Unicode License v3
+  Files affected: fixtures/langcore/langcore-v1.json (cldr:* witnesses),
+                  reports/langcore/*.json (derived coverage/audit)
+
+- Wikidata (labels for months, weekdays, colors, basic concepts)
+  Source: https://www.wikidata.org/
+  License: CC0 1.0
+  Files affected: fixtures/langcore/langcore-v1.json (wikidata-sourced witnesses)
+
+- Universal Dependencies (surface audit only; not bundled as text)
+  Source: https://universaldependencies.org/
+  License: CC BY-SA 4.0 / per-treebank
+  Files affected: reports/langcore/surface-audit-v1.json (derived statistics only)
+
+- Seed vocabulary
+  Origin: Valhalla repository
+  File: fixtures/langcore/seed_common_words.json
+
+The CLDR and Wikidata terms apply to the data, not to this repository's code.
+Do not remove this NOTICE when redistributing the fixture.
