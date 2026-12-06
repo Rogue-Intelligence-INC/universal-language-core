@@ -1,5 +1,10 @@
 # Universal Language Core
 
+**0.2.0:** identity/use candidate coupling and source-bound state/scope algebra
+are available through `distinctions-v1`. The inf-vein SDK/HTTP consumer is wired;
+validation is scoped and offline. The kernel does not infer arbitrary language
+meaning or grant answer authority. [API and boundaries](docs/SEMANTIC_DISTINCTIONS.md).
+
 A small, testable **language-invariant concept algebra** with per-language
 surface witnesses. The reference implementation is the `universal_language_core` Python
 package. Extracted as a standalone module from the Valhalla unified-core
@@ -151,7 +156,7 @@ with it.
 
 ## Status
 
-Reference implementation. Not wired into Boost. The Rust (`hub-f64`) port has
-not been started. The Boost integration shape (feature branch vs API sidecar
-vs retrieval-time use) is a proposal in `docs/LANGUAGE_CORE_ALGEBRA.md`, not a
-decision.
+Reference Python implementation. The inf-vein consumer integrates concept
+evidence and scoped distinctions through its shared SDK/HTTP runtime. Live-model
+quality has not been remeasured. The Rust (`hub-f64`) port has not been started;
+the older sidecar/closed-policy options remain proposals, not the deployed shape.

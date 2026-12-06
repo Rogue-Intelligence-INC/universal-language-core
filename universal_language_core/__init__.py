@@ -21,6 +21,7 @@ from .core import LanguageCore
 from .identity import Concept, concept_key, normalize_surface, surface_units
 from .algebra import ConceptSet
 from .witnesses import Witness, WitnessTable
+from .distinctions import distinction_frame, replay_distinctions, couple_distinctions, entails_usage, scope_effect
 
 __all__ = [
     "LanguageCore",
@@ -32,6 +33,7 @@ __all__ = [
     "normalize_surface",
     "surface_units",
     "PROTOCOL",
+    "distinction_frame", "replay_distinctions", "couple_distinctions", "entails_usage", "scope_effect",
 ]
 
 PROTOCOL = "langcore-v1"

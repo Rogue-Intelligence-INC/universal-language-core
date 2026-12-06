@@ -1,6 +1,7 @@
 # Universal Language Core — Algebra (`langcore-v1`)
 
-Status: reference implementation, additive only, not wired into Boost yet.
+Status: reference implementation; the inf-vein consumer now integrates the Python
+core across SDK/HTTP. Version 0.2 adds [scoped distinctions](SEMANTIC_DISTINCTIONS.md).
 Protocol id: `langcore-v1`. Fixture: `fixtures/langcore/langcore-v1.json`.
 
 This document describes the language core that lives in this repository. It is
@@ -359,7 +360,7 @@ Valhalla core, Boost, or `hub-f64`.
 
 ## 12. Not done / still blocked
 
-* Boost wiring is not applied; integration shape undecided.
+* Python inf-vein wiring is applied; live-model effects are not yet measured.
 * `hub-f64` (Rust) port not started — this is the reference implementation.
 * Wikidata requests are rate-limited; the builder caches aggressively and
   treats a 429 as a reason to wait, not to fabricate. Cache lives in

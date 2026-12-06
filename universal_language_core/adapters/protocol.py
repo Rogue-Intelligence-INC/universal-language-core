@@ -21,6 +21,7 @@ from pathlib import Path
 from typing import Any
 
 from ..core import LanguageCore
+from ..distinctions import distinction_frame, couple_distinctions, scope_effect
 
 PROTOCOL = "langcore-v1"
 PROJECT = Path(__file__).resolve().parents[2]
@@ -43,6 +44,13 @@ def _ok(op: str, result: Any) -> dict[str, Any]:
 def handle(core: LanguageCore, request: dict[str, Any]) -> dict[str, Any]:
     op = str(request.get("op") or "")
     try:
+        if op == 'distinctions':
+            frame=distinction_frame(request['text'],request['origin'],request['revision'],
+                request.get('nodes',[]),request.get('scopes',[]),complete=request.get('complete',False))
+            result={'frame':frame,'coupling':couple_distinctions(frame,request.get('constraints',[]))}
+            if request.get('target') is not None:
+                result['scope_effect']=scope_effect(frame,request['target']['start'],request['target']['end'])
+            return _ok(op,result)
         if op == "health":
             return _ok(
                 op,
