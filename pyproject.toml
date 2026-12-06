@@ -3,9 +3,9 @@ requires = ["setuptools>=61"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "langcore"
+name = "universal-language-core"
 version = "0.1.0"
-description = "Language-invariant concept algebra with per-language surface witnesses"
+description = "Universal Language Core: language-invariant concept algebra with per-language surface witnesses"
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "Proprietary" }

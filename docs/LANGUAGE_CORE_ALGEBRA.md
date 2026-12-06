@@ -1,4 +1,4 @@
-# Language Core Algebra (`langcore-v1`)
+# Universal Language Core — Algebra (`langcore-v1`)
 
 Status: reference implementation, additive only, not wired into Boost yet.
 Protocol id: `langcore-v1`. Fixture: `fixtures/langcore/langcore-v1.json`.

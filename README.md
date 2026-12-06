@@ -1,8 +1,9 @@
-# langcore — universal language algebra
+# Universal Language Core
 
 A small, testable **language-invariant concept algebra** with per-language
-surface witnesses. Extracted as a standalone reference module from the Valhalla
-unified-core incubation.
+surface witnesses. The reference implementation is the `langcore` Python
+package. Extracted as a standalone module from the Valhalla unified-core
+incubation.
 
 The whole idea in one line: **concepts have opaque, language-free ids; text is
 only a witness that addresses a concept, never the authority over identity.**
