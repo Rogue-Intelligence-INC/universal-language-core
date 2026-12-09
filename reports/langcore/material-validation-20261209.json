@@ -1,0 +1,755 @@
+{
+  "package": "universal-language-core",
+  "version": "0.3.0",
+  "unit_tests": {
+    "passed": 29,
+    "failed": 0,
+    "seconds": 8.58
+  },
+  "integration": {
+    "passed": true,
+    "checks": "six native Work/read cases, two disabled-config fallbacks, shared bridge object and three front projections",
+    "rows": [
+      {
+        "edition": "standard",
+        "language_text": "Do not replace the source.",
+        "hints": [
+          {
+            "start": 3,
+            "end": 6,
+            "text": "not",
+            "features": {
+              "Polarity": "Neg"
+            },
+            "authority": "observed_candidate_invariant_scope_unresolved"
+          }
+        ],
+        "kernel_id": "eb45fa8c4f0e5286f98623adcd8ca85fbc99ffa6f1bf3f5a42f38d0a1d9d8a23",
+        "native_no_model": true,
+        "work_bound": true
+      },
+      {
+        "edition": "standard",
+        "language_text": "如果他沒有來，請保留原文。",
+        "hints": [
+          {
+            "start": 3,
+            "end": 5,
+            "text": "沒有",
+            "features": {
+              "Polarity": "Neg"
+            },
+            "authority": "observed_candidate_invariant_scope_unresolved"
+          }
+        ],
+        "kernel_id": "eb45fa8c4f0e5286f98623adcd8ca85fbc99ffa6f1bf3f5a42f38d0a1d9d8a23",
+        "native_no_model": true,
+        "work_bound": true
+      },
+      {
+        "edition": "standard",
+        "language_text": "Er kommt nicht.",
+        "hints": [
+          {
+            "start": 3,
+            "end": 8,
+            "text": "kommt",
+            "features": {
+              "Mood": "Ind"
+            },
+            "authority": "observed_candidate_invariant_scope_unresolved"
+          },
+          {
+            "start": 9,
+            "end": 14,
+            "text": "nicht",
+            "features": {
+              "Polarity": "Neg"
+            },
+            "authority": "observed_candidate_invariant_scope_unresolved"
+          }
+        ],
+        "kernel_id": "eb45fa8c4f0e5286f98623adcd8ca85fbc99ffa6f1bf3f5a42f38d0a1d9d8a23",
+        "native_no_model": true,
+        "work_bound": true
+      },
+      {
+        "edition": "experimental",
+        "language_text": "Do not replace the source.",
+        "hints": [
+          {
+            "start": 3,
+            "end": 6,
+            "text": "not",
+            "features": {
+              "Polarity": "Neg"
+            },
+            "authority": "observed_candidate_invariant_scope_unresolved"
+          }
+        ],
+        "kernel_id": "eb45fa8c4f0e5286f98623adcd8ca85fbc99ffa6f1bf3f5a42f38d0a1d9d8a23",
+        "native_no_model": true,
+        "work_bound": true
+      },
+      {
+        "edition": "experimental",
+        "language_text": "如果他沒有來，請保留原文。",
+        "hints": [
+          {
+            "start": 3,
+            "end": 5,
+            "text": "沒有",
+            "features": {
+              "Polarity": "Neg"
+            },
+            "authority": "observed_candidate_invariant_scope_unresolved"
+          }
+        ],
+        "kernel_id": "eb45fa8c4f0e5286f98623adcd8ca85fbc99ffa6f1bf3f5a42f38d0a1d9d8a23",
+        "native_no_model": true,
+        "work_bound": true
+      },
+      {
+        "edition": "experimental",
+        "language_text": "Er kommt nicht.",
+        "hints": [
+          {
+            "start": 3,
+            "end": 8,
+            "text": "kommt",
+            "features": {
+              "Mood": "Ind"
+            },
+            "authority": "observed_candidate_invariant_scope_unresolved"
+          },
+          {
+            "start": 9,
+            "end": 14,
+            "text": "nicht",
+            "features": {
+              "Polarity": "Neg"
+            },
+            "authority": "observed_candidate_invariant_scope_unresolved"
+          }
+        ],
+        "kernel_id": "eb45fa8c4f0e5286f98623adcd8ca85fbc99ffa6f1bf3f5a42f38d0a1d9d8a23",
+        "native_no_model": true,
+        "work_bound": true
+      }
+    ],
+    "model_calls": 0
+  },
+  "heldout": {
+    "kind": "heldout candidate containment; no parser/semantic/LLM accuracy claim",
+    "trained_only_on": "train",
+    "fixture_sha256": "5ba99d80240e0bbb3dfc642d564c40440f3f5378c73f9d277d0d7aef29ff6e3c",
+    "material_id": "72a96b1eb226c70a235a6834e6dd1f78143bf89d201715bc545067bc5a321fcf",
+    "rows": [
+      {
+        "language": "en",
+        "release": "r2.17",
+        "dev_sha256": "de507882611c54f19934f9a65d654b37f55a5c315da1794b9f13348b28b39c12",
+        "tokens": 25010,
+        "surface_seen": 23301,
+        "upos_contained": 22936,
+        "full_profile_contained": 20074,
+        "ambiguous_profiles": 22406,
+        "sentences": 2001,
+        "exact_training_sentence_overlap": 68,
+        "surface_coverage": 0.9316673330667733,
+        "upos_candidate_containment": 0.9170731707317074,
+        "full_profile_candidate_containment": 0.8026389444222312
+      },
+      {
+        "language": "zh",
+        "release": "r2.17",
+        "dev_sha256": "09374c8361400861a536ae94a1d7710e1cdd72285c32b9764d94d2d956b4ae02",
+        "tokens": 12665,
+        "surface_seen": 11130,
+        "upos_contained": 10932,
+        "full_profile_contained": 9230,
+        "ambiguous_profiles": 10130,
+        "sentences": 500,
+        "exact_training_sentence_overlap": 0,
+        "surface_coverage": 0.8787998420844848,
+        "upos_candidate_containment": 0.8631662060797474,
+        "full_profile_candidate_containment": 0.7287801026450849
+      },
+      {
+        "language": "de",
+        "release": "r2.17",
+        "dev_sha256": "39c7b34178ca9f339422640ca9373c88a1b7a94b0eacc7fa8ec247587550853b",
+        "tokens": 12470,
+        "surface_seen": 11269,
+        "upos_contained": 11146,
+        "full_profile_contained": 9364,
+        "ambiguous_profiles": 10676,
+        "sentences": 799,
+        "exact_training_sentence_overlap": 2,
+        "surface_coverage": 0.9036888532477947,
+        "upos_candidate_containment": 0.8938251804330393,
+        "full_profile_candidate_containment": 0.7509222133119486
+      }
+    ],
+    "unchanged": true
+  },
+  "installed_wheel": {
+    "passed": true,
+    "imported_from": "D:\\inf-vein-editions/language-materials-20261209/installed-verified\\universal_language_core\\__init__.py",
+    "version": "0.3.0",
+    "fixture": "D:\\inf-vein-editions\\language-materials-20261209\\installed-verified\\universal_language_core\\data\\langcore-v1.json",
+    "grammar_id": "72a96b1eb226c70a235a6834e6dd1f78143bf89d201715bc545067bc5a321fcf",
+    "licenses": 3,
+    "wheel_sha256": "ced4848789882c6024620abf517039423a836fd99ae69d62e0b8cb4de20fe8e2"
+  },
+  "sources": [
+    {
+      "language": "en",
+      "treebank": "English-EWT",
+      "release": "r2.17",
+      "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_English-EWT/r2.17/LICENSE.txt",
+      "path": "D:\\inf-vein-editions\\language-materials-20261209\\en\\LICENSE.txt",
+      "sha256": "b3d1b0f4c6ae151f7eb78738f46ebd5ee140f8a7f76501ba26af123140d35ae7",
+      "bytes": 20014,
+      "split": "metadata",
+      "included_in_kernel": true
+    },
+    {
+      "language": "en",
+      "treebank": "English-EWT",
+      "release": "r2.17",
+      "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_English-EWT/r2.17/README.md",
+      "path": "D:\\inf-vein-editions\\language-materials-20261209\\en\\README.md",
+      "sha256": "dd74b1b70a6daa0ab3c7d6e53d2048aec1610c55071135ed619734e37500e463",
+      "bytes": 24450,
+      "split": "metadata",
+      "included_in_kernel": true
+    },
+    {
+      "language": "en",
+      "treebank": "English-EWT",
+      "release": "r2.17",
+      "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_English-EWT/r2.17/en_ewt-ud-train.conllu",
+      "path": "D:\\inf-vein-editions\\language-materials-20261209\\en\\en_ewt-ud-train.conllu",
+      "sha256": "6fe5692f2e02198262483daba0626efe346dd19f0ce6c3ee7728b08af9b90a9c",
+      "bytes": 15029817,
+      "split": "train",
+      "included_in_kernel": true
+    },
+    {
+      "language": "en",
+      "treebank": "English-EWT",
+      "release": "r2.17",
+      "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_English-EWT/r2.17/en_ewt-ud-dev.conllu",
+      "path": "D:\\inf-vein-editions\\language-materials-20261209\\en\\en_ewt-ud-dev.conllu",
+      "sha256": "de507882611c54f19934f9a65d654b37f55a5c315da1794b9f13348b28b39c12",
+      "bytes": 1898013,
+      "split": "dev",
+      "included_in_kernel": true
+    },
+    {
+      "language": "zh",
+      "treebank": "Chinese-GSD",
+      "release": "r2.17",
+      "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Chinese-GSD/r2.17/LICENSE.txt",
+      "path": "D:\\inf-vein-editions\\language-materials-20261209\\zh\\LICENSE.txt",
+      "sha256": "899b1804a12ebc090b96339614eede1b64b686721b650a71430b55b5235f7f79",
+      "bytes": 202,
+      "split": "metadata",
+      "included_in_kernel": true
+    },
+    {
+      "language": "zh",
+      "treebank": "Chinese-GSD",
+      "release": "r2.17",
+      "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Chinese-GSD/r2.17/README.md",
+      "path": "D:\\inf-vein-editions\\language-materials-20261209\\zh\\README.md",
+      "sha256": "f9748d8a752833c4fba6ecac6a15e1c87520c5f7ec39db73f6d84d3834e254f4",
+      "bytes": 3075,
+      "split": "metadata",
+      "included_in_kernel": true
+    },
+    {
+      "language": "zh",
+      "treebank": "Chinese-GSD",
+      "release": "r2.17",
+      "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Chinese-GSD/r2.17/zh_gsd-ud-train.conllu",
+      "path": "D:\\inf-vein-editions\\language-materials-20261209\\zh\\zh_gsd-ud-train.conllu",
+      "sha256": "de36e605a4786edb00097165cfc0ee425ab668a2dfc1da7ce4652ba4d2585b1e",
+      "bytes": 9318330,
+      "split": "train",
+      "included_in_kernel": true
+    },
+    {
+      "language": "zh",
+      "treebank": "Chinese-GSD",
+      "release": "r2.17",
+      "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Chinese-GSD/r2.17/zh_gsd-ud-dev.conllu",
+      "path": "D:\\inf-vein-editions\\language-materials-20261209\\zh\\zh_gsd-ud-dev.conllu",
+      "sha256": "09374c8361400861a536ae94a1d7710e1cdd72285c32b9764d94d2d956b4ae02",
+      "bytes": 1195021,
+      "split": "dev",
+      "included_in_kernel": true
+    },
+    {
+      "language": "hi",
+      "treebank": "Hindi-HDTB",
+      "release": "r2.17",
+      "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Hindi-HDTB/r2.17/LICENSE.txt",
+      "path": "D:\\inf-vein-editions\\language-materials-20261209\\hi\\LICENSE.txt",
+      "sha256": "5a691cc37612e912f0ad932edc4a328a9b747a37b901fb9242ac99edc79d48cd",
+      "bytes": 249,
+      "split": "metadata",
+      "included_in_kernel": false,
+      "exclusion_reason": "upstream license is CC BY-NC-SA 4.0; excluded from distributable kernel"
+    },
+    {
+      "language": "hi",
+      "treebank": "Hindi-HDTB",
+      "release": "r2.17",
+      "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Hindi-HDTB/r2.17/README.md",
+      "path": "D:\\inf-vein-editions\\language-materials-20261209\\hi\\README.md",
+      "sha256": "d19e200cf617f03d61231acf4780488f4d81306c22760e7ffb8c400c6e3ffd5f",
+      "bytes": 3784,
+      "split": "metadata",
+      "included_in_kernel": false,
+      "exclusion_reason": "upstream license is CC BY-NC-SA 4.0; excluded from distributable kernel"
+    },
+    {
+      "language": "hi",
+      "treebank": "Hindi-HDTB",
+      "release": "r2.17",
+      "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Hindi-HDTB/r2.17/hi_hdtb-ud-train.conllu",
+      "path": "D:\\inf-vein-editions\\language-materials-20261209\\hi\\hi_hdtb-ud-train.conllu",
+      "sha256": "532b682d47cdeb460bb665f1c66b2405d659153ab2f298c429f06ed45c016386",
+      "bytes": 48406541,
+      "split": "train",
+      "included_in_kernel": false,
+      "exclusion_reason": "upstream license is CC BY-NC-SA 4.0; excluded from distributable kernel"
+    },
+    {
+      "language": "hi",
+      "treebank": "Hindi-HDTB",
+      "release": "r2.17",
+      "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Hindi-HDTB/r2.17/hi_hdtb-ud-dev.conllu",
+      "path": "D:\\inf-vein-editions\\language-materials-20261209\\hi\\hi_hdtb-ud-dev.conllu",
+      "sha256": "639f0ace31dbbea778e068cb89c0beaa37d1bfc4ae645dd2cb701747253ab951",
+      "bytes": 6058909,
+      "split": "dev",
+      "included_in_kernel": false,
+      "exclusion_reason": "upstream license is CC BY-NC-SA 4.0; excluded from distributable kernel"
+    },
+    {
+      "language": "de",
+      "treebank": "German-GSD",
+      "release": "r2.17",
+      "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_German-GSD/r2.17/LICENSE.txt",
+      "path": "D:\\inf-vein-editions\\language-materials-20261209\\de\\LICENSE.txt",
+      "sha256": "899b1804a12ebc090b96339614eede1b64b686721b650a71430b55b5235f7f79",
+      "bytes": 202,
+      "split": "metadata",
+      "included_in_kernel": true
+    },
+    {
+      "language": "de",
+      "treebank": "German-GSD",
+      "release": "r2.17",
+      "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_German-GSD/r2.17/README.md",
+      "path": "D:\\inf-vein-editions\\language-materials-20261209\\de\\README.md",
+      "sha256": "4bcf396b43ff16ac9759bdf8bfb4105abdd096a37caf2d2c3bb74afe94821bfc",
+      "bytes": 10005,
+      "split": "metadata",
+      "included_in_kernel": true
+    },
+    {
+      "language": "de",
+      "treebank": "German-GSD",
+      "release": "r2.17",
+      "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_German-GSD/r2.17/de_gsd-ud-train.conllu",
+      "path": "D:\\inf-vein-editions\\language-materials-20261209\\de\\de_gsd-ud-train.conllu",
+      "sha256": "6e573e8c49b35217b94c9c24f163fad6f78796f1ad9fc6aa2dbba411199a7619",
+      "bytes": 19627189,
+      "split": "train",
+      "included_in_kernel": true
+    },
+    {
+      "language": "de",
+      "treebank": "German-GSD",
+      "release": "r2.17",
+      "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_German-GSD/r2.17/de_gsd-ud-dev.conllu",
+      "path": "D:\\inf-vein-editions\\language-materials-20261209\\de\\de_gsd-ud-dev.conllu",
+      "sha256": "39c7b34178ca9f339422640ca9373c88a1b7a94b0eacc7fa8ec247587550853b",
+      "bytes": 904579,
+      "split": "dev",
+      "included_in_kernel": true
+    }
+  ],
+  "quarantine": [
+    {
+      "concept_id": "wd:Q10884",
+      "lang": "hi",
+      "surface": "कैनिस मेजर",
+      "source": "wikidata",
+      "reason": "independent source identifies this surface as a constellation; native Wikipedia sitelink is a different surface; not treated as a trusted lexical witness",
+      "evidence": [
+        "https://www.wikidata.org/wiki/Q10884",
+        "https://hinkhojdictionary.com/english-hindi/canis%2Bmajor-meaning-in-hindi"
+      ],
+      "action": "quarantine_not_runtime_exception"
+    }
+  ],
+  "real_14b": {
+    "finished": true,
+    "planned": 4,
+    "executed": 4,
+    "passed": 4,
+    "all_passed": true,
+    "source_model_runner_unchanged": true,
+    "sdk_http_parity": {
+      "short": true,
+      "long": true
+    },
+    "evidence": "D:\\inf-vein-editions\\material-language-verified-recheck-20261209",
+    "rows": [
+      {
+        "case": "standard_short_sdk",
+        "passed": true,
+        "checks": {
+          "completed": true,
+          "one_root_work": true,
+          "gate": true,
+          "native_artifact": true,
+          "facts_and_constraints": true,
+          "continuous_original_coverage": true,
+          "coverage_certificate": true,
+          "default_refill": true,
+          "task_state_bound": true,
+          "native_id_ledger": true,
+          "native_ledger_proved": true,
+          "material_language_bound": true,
+          "material_hints_consumed": true,
+          "no_negative_id_enumeration": true,
+          "same_sdk_method": true
+        },
+        "answer": {
+          "registered_id": "AX-417",
+          "approved_launch_date": "2027-04-19",
+          "permitted_cities": [
+            "Hangzhou",
+            "Suzhou"
+          ],
+          "excluded_city": "Shanghai",
+          "procurement_status": "pending",
+          "budget_ceiling_cny": 73000,
+          "scenario_approved": false
+        },
+        "calls": 2,
+        "tokens": 1049,
+        "seconds": 25.960251900000003,
+        "baseline": {
+          "calls": 2,
+          "tokens": 1049,
+          "seconds": 25.205081100000825
+        },
+        "model_requests_same_as_baseline": true,
+        "grammar_candidates": 9,
+        "projected_hints": 0
+      },
+      {
+        "case": "standard_short_http",
+        "passed": true,
+        "checks": {
+          "completed": true,
+          "one_root_work": true,
+          "gate": true,
+          "native_artifact": true,
+          "http_status": true,
+          "facts_and_constraints": true,
+          "continuous_original_coverage": true,
+          "coverage_certificate": true,
+          "default_refill": true,
+          "task_state_bound": true,
+          "native_id_ledger": true,
+          "native_ledger_proved": true,
+          "material_language_bound": true,
+          "material_hints_consumed": true,
+          "no_negative_id_enumeration": true,
+          "same_sdk_method": true
+        },
+        "answer": {
+          "registered_id": "AX-417",
+          "approved_launch_date": "2027-04-19",
+          "permitted_cities": [
+            "Hangzhou",
+            "Suzhou"
+          ],
+          "excluded_city": "Shanghai",
+          "procurement_status": "pending",
+          "budget_ceiling_cny": 73000,
+          "scenario_approved": false
+        },
+        "calls": 2,
+        "tokens": 1049,
+        "seconds": 21.759956599998986,
+        "baseline": {
+          "calls": 2,
+          "tokens": 1049,
+          "seconds": 23.33788910000112
+        },
+        "model_requests_same_as_baseline": true,
+        "grammar_candidates": 9,
+        "projected_hints": 0
+      },
+      {
+        "case": "standard_long_sdk",
+        "passed": true,
+        "checks": {
+          "completed": true,
+          "one_root_work": true,
+          "gate": true,
+          "native_artifact": true,
+          "facts_and_constraints": true,
+          "continuous_original_coverage": true,
+          "coverage_certificate": true,
+          "default_refill": true,
+          "task_state_bound": true,
+          "native_id_ledger": true,
+          "native_ledger_proved": true,
+          "material_language_bound": true,
+          "material_hints_consumed": true,
+          "no_negative_id_enumeration": true,
+          "same_sdk_method": true
+        },
+        "answer": {
+          "registered_id": "AX-417",
+          "approved_launch_date": "2027-04-19",
+          "permitted_cities": [
+            "Hangzhou",
+            "Suzhou"
+          ],
+          "excluded_city": "Shanghai",
+          "procurement_status": "pending",
+          "budget_ceiling_cny": 73000,
+          "scenario_approved": false
+        },
+        "calls": 5,
+        "tokens": 24402,
+        "seconds": 101.23672060000172,
+        "baseline": {
+          "calls": 5,
+          "tokens": 24402,
+          "seconds": 110.82968739999887
+        },
+        "model_requests_same_as_baseline": true,
+        "grammar_candidates": 9,
+        "projected_hints": 0
+      },
+      {
+        "case": "standard_long_http",
+        "passed": true,
+        "checks": {
+          "completed": true,
+          "one_root_work": true,
+          "gate": true,
+          "native_artifact": true,
+          "http_status": true,
+          "facts_and_constraints": true,
+          "continuous_original_coverage": true,
+          "coverage_certificate": true,
+          "default_refill": true,
+          "task_state_bound": true,
+          "native_id_ledger": true,
+          "native_ledger_proved": true,
+          "material_language_bound": true,
+          "material_hints_consumed": true,
+          "no_negative_id_enumeration": true,
+          "same_sdk_method": true
+        },
+        "answer": {
+          "registered_id": "AX-417",
+          "approved_launch_date": "2027-04-19",
+          "permitted_cities": [
+            "Hangzhou",
+            "Suzhou"
+          ],
+          "excluded_city": "Shanghai",
+          "procurement_status": "pending",
+          "budget_ceiling_cny": 73000,
+          "scenario_approved": false
+        },
+        "calls": 5,
+        "tokens": 24402,
+        "seconds": 84.93862550000267,
+        "baseline": {
+          "calls": 5,
+          "tokens": 24402,
+          "seconds": 91.66222279999965
+        },
+        "model_requests_same_as_baseline": true,
+        "grammar_candidates": 9,
+        "projected_hints": 0
+      }
+    ]
+  },
+  "pushed": false,
+  "published": false,
+  "prototype_real_14b": "D:\\inf-vein-editions\\material-language-recheck-20261209\\summary.json",
+  "hint_ab": {
+    "finished": true,
+    "executed": 4,
+    "passed": 4,
+    "all_passed": true,
+    "unchanged": true,
+    "rows": [
+      {
+        "case": "en_enabled",
+        "language": "en",
+        "enabled": true,
+        "status": "completed",
+        "answer": {
+          "current_budget": 4200,
+          "draft_approved": false
+        },
+        "checks": {
+          "exact_answer": true,
+          "gate": true,
+          "context_bound": true,
+          "hint_path": true
+        },
+        "passed": true,
+        "kernel_id": "eb45fa8c4f0e5286f98623adcd8ca85fbc99ffa6f1bf3f5a42f38d0a1d9d8a23",
+        "hints": [
+          {
+            "start": 3,
+            "end": 6,
+            "text": "not",
+            "features": {
+              "Polarity": "Neg"
+            },
+            "authority": "observed_candidate_invariant_scope_unresolved"
+          }
+        ],
+        "seconds": 10.58458139999857,
+        "calls": 2,
+        "tokens": 792
+      },
+      {
+        "case": "en_disabled",
+        "language": "en",
+        "enabled": false,
+        "status": "completed",
+        "answer": {
+          "current_budget": 4200,
+          "draft_approved": false
+        },
+        "checks": {
+          "exact_answer": true,
+          "gate": true,
+          "context_bound": true,
+          "hint_path": true
+        },
+        "passed": true,
+        "kernel_id": null,
+        "hints": [],
+        "seconds": 5.960540399999445,
+        "calls": 2,
+        "tokens": 746
+      },
+      {
+        "case": "de_disabled",
+        "language": "de",
+        "enabled": false,
+        "status": "completed",
+        "answer": {
+          "current_budget": 4200,
+          "draft_approved": false
+        },
+        "checks": {
+          "exact_answer": true,
+          "gate": true,
+          "context_bound": true,
+          "hint_path": true
+        },
+        "passed": true,
+        "kernel_id": null,
+        "hints": [],
+        "seconds": 5.9618924999995215,
+        "calls": 2,
+        "tokens": 781
+      },
+      {
+        "case": "de_enabled",
+        "language": "de",
+        "enabled": true,
+        "status": "completed",
+        "answer": {
+          "current_budget": 4200,
+          "draft_approved": false
+        },
+        "checks": {
+          "exact_answer": true,
+          "gate": true,
+          "context_bound": true,
+          "hint_path": true
+        },
+        "passed": true,
+        "kernel_id": "eb45fa8c4f0e5286f98623adcd8ca85fbc99ffa6f1bf3f5a42f38d0a1d9d8a23",
+        "hints": [
+          {
+            "start": 21,
+            "end": 26,
+            "text": "nicht",
+            "features": {
+              "Polarity": "Neg"
+            },
+            "authority": "observed_candidate_invariant_scope_unresolved"
+          }
+        ],
+        "seconds": 5.9922220000007655,
+        "calls": 2,
+        "tokens": 830
+      }
+    ],
+    "pushed": false,
+    "native_projection_replay": {
+      "passed": true,
+      "rows": [
+        {
+          "case": "en_enabled",
+          "same_model_hint_projection": true
+        },
+        {
+          "case": "en_disabled",
+          "same_model_hint_projection": true
+        },
+        {
+          "case": "de_disabled",
+          "same_model_hint_projection": true
+        },
+        {
+          "case": "de_enabled",
+          "same_model_hint_projection": true
+        }
+      ],
+      "model_calls": 0,
+      "scope": "post ownership-hardening native hint/kernel identity replay; no extra model test"
+    }
+  },
+  "verified_runtime_matches_current": {
+    "standard": true,
+    "experimental": true
+  },
+  "canonical_kernel_source_equal": {
+    "standard": true,
+    "experimental": true
+  },
+  "input_bytes_equal": true,
+  "oracle_bytes_equal": true,
+  "limitations": [
+    "grammar candidates are not a general parser",
+    "no measured accuracy or call-count gain",
+    "real model four cases exercise standard SDK/local HTTP; experimental evidence route has native integration only",
+    "existing protected SDK wheels not rebuilt/published",
+    "AB model observations predate ownership-only hardening; their native model hint projections replay identically afterward"
+  ]
+}

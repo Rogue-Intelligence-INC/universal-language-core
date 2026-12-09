@@ -1,5 +1,7 @@
 # Universal Language Core
 
+**0.3.0 materials build:** source-bound grammar candidates from UD r2.17 English-EWT, Chinese-GSD and German-GSD training splits; package-resident fixture and inherited source data licenses. Runtime candidates are not a dependency parse or fact permission. See [materials, tests and limits](docs/GRAMMAR_MATERIALS_20261209.md). The older reference-build figures below are historical.
+
 **0.2.0:** identity/use candidate coupling and source-bound state/scope algebra
 are available through `distinctions-v1`. The inf-vein SDK/HTTP consumer is wired;
 validation is scoped and offline. The kernel does not infer arbitrary language

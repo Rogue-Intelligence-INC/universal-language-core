@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "universal-language-core"
-version = "0.2.0"
+version = "0.3.0"
 description = "Universal Language Core: language-invariant concept algebra with per-language surface witnesses"
 readme = "README.md"
 requires-python = ">=3.10"
@@ -24,6 +24,9 @@ include = ["universal_language_core*", "langcore*"]
 
 [tool.setuptools]
 include-package-data = true
+
+[tool.setuptools.package-data]
+universal_language_core = ["data/*.json", "data/NOTICE*", "data/LICENSE*"]
 
 [tool.pytest.ini_options]
 testpaths = ["universal_language_core/tests"]

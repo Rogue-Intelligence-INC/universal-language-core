@@ -25,6 +25,80 @@ from typing import Any
 from ..identity import is_lossless, surface_units
 from . import fetch_text
 
+
+def dependency_sentences(text):
+    """Read annotated material without deriving dependencies from word order.
+
+    Multiword surface rows and empty nodes do not replace syntactic words.
+    Basic head references are checked sentence-locally by the extractor.
+    """
+    for number,block in enumerate(text.strip().split('\n\n'),1):
+        rows=[];identity=str(number)
+        for line in block.splitlines():
+            if line.startswith('# sent_id = '):identity=line.split(' = ',1)[1]
+            if not line or line.startswith('#'):continue
+            fields=line.split('\t')
+            if len(fields)!=10:raise ValueError('invalid_conllu_columns')
+            if '-' in fields[0] or '.' in fields[0]:continue
+            features={}
+            if fields[5]!='_':
+                for item in fields[5].split('|'):
+                    key,value=item.split('=',1)
+                    if key in features:raise ValueError('duplicate_morphological_feature')
+                    features[key]=value
+            rows.append({'id':int(fields[0]),'form':fields[1],'lemma':fields[2],
+                'upos':fields[3],'features':features,'head':int(fields[6]),'relation':fields[7]})
+        if rows:yield identity,rows
+
+
+def extract_grammar(manifest):
+    """Distill training-only candidate profiles, retaining source witnesses.
+
+    No development/test annotations enter the resulting grammar. Profiles are
+    typed annotation identities, not learned source-world facts or a parser.
+    """
+    import hashlib
+    from collections import defaultdict
+    from ..identity import normalize_surface
+    def digest(value):
+        return hashlib.sha256(json.dumps(value,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode()).hexdigest()
+    profiles={};words=defaultdict(dict);sources=[];statistics={}
+    for source in manifest:
+        if source.get('split')!='train' or not source.get('included_in_kernel',True):continue
+        raw=Path(source['path']).read_bytes()
+        if hashlib.sha256(raw).hexdigest()!=source['sha256']:raise ValueError('changed_training_material')
+        language=source['language'];sid='ud:'+source['sha256']
+        sources.append({k:source[k] for k in ('language','treebank','release','url','sha256')}|{'id':sid,'split':'train'})
+        count=sentences=0
+        for sentence,rows in dependency_sentences(raw.decode('utf-8').replace('\r\n','\n')):
+            indexed={row['id']:row for row in rows}
+            if len(indexed)!=len(rows) or set(indexed)!=set(range(1,len(rows)+1)):
+                raise ValueError('ambiguous_dependency_words')
+            if sum(row['head']==0 for row in rows)!=1:raise ValueError('invalid_dependency_root')
+            for row in rows:
+                visited=set();cursor=row['id']
+                while cursor:
+                    if cursor in visited or cursor not in indexed:raise ValueError('cyclic_or_foreign_dependency')
+                    visited.add(cursor);cursor=indexed[cursor]['head']
+                if (row['head']==0)!=(row['relation']=='root'):raise ValueError('unbound_dependency_root')
+                profile={'upos':row['upos'],'features':row['features'],'relation':row['relation'],
+                    'head_upos':indexed[row['head']]['upos'] if row['head'] else 'ROOT'}
+                pid='ud-profile:'+digest(profile);profiles[pid]=profile
+                surface=normalize_surface(row['form'])
+                if not surface:continue
+                key=(language,surface)
+                entry=words[key].setdefault((pid,sid),{'id':pid,'source':sid,'count':0,
+                    'witness':{'sentence':sentence,'token':row['id'],'head':row['head']}})
+                entry['count']+=1;count+=1
+            sentences+=1
+        statistics[language]={'sentences':sentences,'tokens':count}
+    body={'protocol':'ud-grammar-candidates-v1','sources':sorted(sources,key=lambda r:r['id']),
+        'profiles':dict(sorted(profiles.items())),
+        'witnesses':[{'language':lang,'surface':surface,'profiles':[entries[k] for k in sorted(entries)]}
+                     for (lang,surface),entries in sorted(words.items())],
+        'statistics':statistics,'authority':'grammar_candidates_only_not_parse_or_fact_permission'}
+    return {**body,'id':digest(body)}
+
 PROJECT = Path(__file__).resolve().parents[2]
 DEFAULT_CACHE = PROJECT / ".cache" / "ud"
 DEFAULT_OUT = PROJECT / "reports" / "langcore" / "surface-audit-v1.json"

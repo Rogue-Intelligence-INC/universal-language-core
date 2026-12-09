@@ -151,6 +151,10 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--no-seed", action="store_true")
     ap.add_argument("--no-cldr", action="store_true")
     ap.add_argument("--no-wikidata", action="store_true")
+    ap.add_argument('--base-fixture',type=Path,help='extend a frozen concept fixture without refetching its sources')
+    ap.add_argument('--grammar-manifest',type=Path,help='hashed UD materials; only included training files are consumed')
+    ap.add_argument('--quarantine',type=Path,help='source-reviewed witnesses to exclude from the active table')
+    ap.add_argument('--package-data',action='store_true',help='also install the same fixture as an explicit package resource')
     args = ap.parse_args(argv)
 
     languages = tuple(
@@ -161,7 +165,7 @@ def main(argv: list[str] | None = None) -> int:
 
     results: list[BuildResult] = []
 
-    if not args.no_seed:
+    if not args.base_fixture and not args.no_seed:
         seed_path = args.seed_path
         if seed_path is None:
             seed_path = DEFAULT_SEED if DEFAULT_SEED.is_file() else VENDORED_SEED
@@ -173,23 +177,33 @@ def main(argv: list[str] | None = None) -> int:
                 BuildResult(warnings=[f"no seed languages overlap {languages}"])
             )
 
-    if not args.no_cldr:
+    if not args.base_fixture and not args.no_cldr:
         results.append(
             load_cldr(languages, cache_dir=args.cache / "cldr", offline=args.offline)
         )
 
-    if not args.no_wikidata:
+    if not args.base_fixture and not args.no_wikidata:
         results.append(
             load_wikidata(languages, cache_dir=args.cache / "wikidata", offline=args.offline)
         )
 
-    core = merge(results, languages)
+    core = (LanguageCore.from_dict(json.loads(args.base_fixture.read_text(encoding='utf-8-sig')))
+            if args.base_fixture else merge(results,languages))
+    if args.quarantine:
+        reviewed=json.loads(args.quarantine.read_text(encoding='utf-8-sig'))
+        for row in reviewed:
+            core.table.remove_witness(row['concept_id'],row['lang'],row['surface'])
+        core.sources['quarantine']={'records':reviewed,'authority':'reviewed_source_disagreement_not_runtime_word_rules'}
+    if args.grammar_manifest:
+        from .sources.ud import extract_grammar
+        core.grammar=extract_grammar(json.loads(args.grammar_manifest.read_text(encoding='utf-8-sig')))
     if not core.concepts:
         print("ERROR: no concepts were built", file=sys.stderr)
         return 2
 
     doc = core.to_dict()
     _atomic_write_json(args.out, doc)
+    if args.package_data:_atomic_write_json(PROJECT/'universal_language_core'/'data'/'langcore-v1.json',doc)
     stats = core.stats()
     report = {
         "protocol": "langcore-build-v1",
@@ -202,6 +216,8 @@ def main(argv: list[str] | None = None) -> int:
         "stats": stats,
         "warnings": core.notes,
         "unresolved": core.sources.get("build", {}).get("unresolved", []),
+        'grammar':{'id':core.grammar.get('id'),'statistics':core.grammar.get('statistics',{}),
+                   'profiles':len(core.grammar.get('profiles',{})),'witnesses':len(core.grammar.get('witnesses',[]))},
     }
     _atomic_write_json(args.report, report)
 

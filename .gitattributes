@@ -1,0 +1,4 @@
+# Language fixtures are data, not source text. Preserve exact bytes so the
+# fixture_sha256 values recorded in validation reports stay reproducible.
+fixtures/langcore/langcore-v1.json -text whitespace=cr-at-eol
+universal_language_core/data/langcore-v1.json -text whitespace=cr-at-eol

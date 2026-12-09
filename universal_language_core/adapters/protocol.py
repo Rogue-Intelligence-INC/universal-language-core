@@ -25,7 +25,7 @@ from ..distinctions import distinction_frame, couple_distinctions, scope_effect
 
 PROTOCOL = "langcore-v1"
 PROJECT = Path(__file__).resolve().parents[2]
-DEFAULT_FIXTURE = PROJECT / "fixtures" / "langcore" / "langcore-v1.json"
+DEFAULT_FIXTURE = Path(__file__).resolve().parents[1] / 'data' / 'langcore-v1.json'
 
 
 def _err(op: str, exc: Exception) -> dict[str, Any]:
@@ -44,6 +44,8 @@ def _ok(op: str, result: Any) -> dict[str, Any]:
 def handle(core: LanguageCore, request: dict[str, Any]) -> dict[str, Any]:
     op = str(request.get("op") or "")
     try:
+        if op=='grammar':
+            return _ok(op,core.grammar_candidates(request['text'],languages=request.get('languages')))
         if op == 'distinctions':
             frame=distinction_frame(request['text'],request['origin'],request['revision'],
                 request.get('nodes',[]),request.get('scopes',[]),complete=request.get('complete',False))

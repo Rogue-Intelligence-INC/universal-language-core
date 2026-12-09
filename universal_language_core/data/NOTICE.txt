@@ -1,0 +1,1 @@
+Grammar profiles are adapted data from UD English-EWT, Chinese-GSD and German-GSD r2.17 training files, distributed under their original CC BY-SA 4.0 licenses. See LICENSE-UD-* and NOTICE-UD-* for attribution. Development files are evaluation-only and absent from this artifact. The proprietary code license does not replace these data licenses. Hindi-HDTB is excluded.

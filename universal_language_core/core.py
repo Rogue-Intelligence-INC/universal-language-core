@@ -1,10 +1,11 @@
 """Language-invariant concept core.
 
-The core owns three things and nothing else:
+The core owns source-bound concept and grammar evidence:
 
 * ``concepts``  — canonical ids, families, order;
 * ``table``     — surface witnesses (the only text);
 * ``families``  — explicit order/cyclic metadata for successor relations.
+* ``grammar``   — typed corpus candidates, without parse or fact authority.
 
 Every operation below is defined on concept ids.  Projection to a language is
 a rendering step and is never used to decide *which* concept is present.
@@ -13,6 +14,8 @@ a rendering step and is never used to decide *which* concept is present.
 from __future__ import annotations
 
 import re
+import json
+from copy import deepcopy
 from dataclasses import dataclass, field
 from typing import Any, Iterable
 
@@ -141,6 +144,8 @@ class LanguageCore:
     sources: dict[str, dict[str, Any]] = field(default_factory=dict)
     notes: list[str] = field(default_factory=list)
     built_at: str = ""
+    grammar: dict[str, Any] = field(default_factory=dict, repr=False)
+    _grammar_trie: dict = field(default_factory=dict, init=False, repr=False)
 
     # ------------------------------------------------------------------
     # construction / serialisation
@@ -158,6 +163,7 @@ class LanguageCore:
             sources=dict(doc.get("sources") or {}),
             notes=[str(x) for x in doc.get("notes", ())],
             built_at=str(doc.get("built_at") or ""),
+            grammar=deepcopy(doc.get('grammar') or {}),
         )
 
         flat = doc.get("witnesses")
@@ -213,9 +219,24 @@ class LanguageCore:
 
         if not core.languages:
             core.languages = core.table.languages()
+        if core.grammar:
+            import hashlib
+            body={k:v for k,v in core.grammar.items() if k!='id'}
+            digest=hashlib.sha256(json.dumps(body,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode()).hexdigest()
+            if core.grammar.get('protocol')!='ud-grammar-candidates-v1' or core.grammar.get('id')!=digest:
+                raise ValueError('changed_grammar_material')
+            profiles=core.grammar['profiles'];sources={r['id'] for r in core.grammar['sources']}
+            for identity,profile in profiles.items():
+                raw=json.dumps(profile,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode()
+                if identity!='ud-profile:'+hashlib.sha256(raw).hexdigest():raise ValueError('changed_grammar_profile')
+            for row in core.grammar['witnesses']:
+                if not row['surface'] or not row['language']:raise ValueError('invalid_grammar_witness')
+                for witness in row['profiles']:
+                    if witness['id'] not in profiles or witness['source'] not in sources or type(witness['count']) is not int or witness['count']<=0:
+                        raise ValueError('unbound_grammar_witness')
         return core
 
-    def to_dict(self) -> dict[str, Any]:
+    def to_dict(self, *, include_grammar=True) -> dict[str, Any]:
         concepts: list[dict[str, Any]] = []
         for concept in sorted(self.concepts.values(), key=lambda c: (c.family, c.id)):
             rows = sorted(
@@ -235,7 +256,77 @@ class LanguageCore:
             },
             "sources": self.sources,
             "notes": self.notes,
+            **({'grammar':deepcopy(self.grammar)} if include_grammar and self.grammar else {}),
         }
+
+    def grammar_candidates(self, text: str, *, languages=None) -> dict[str, Any]:
+        """Corpus-backed morphological/relation candidates, not a parse or truth.
+
+        Profile identities are language-free. Surface witnesses and corpus
+        counts remain language/source bound. Missing profiles remain unknown.
+        """
+        import hashlib
+        from .identity import normalized_coordinates
+        def digest(value):
+            return hashlib.sha256(json.dumps(value,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode()).hexdigest()
+        if not isinstance(text,str):raise ValueError('grammar_text_required')
+        if not self._grammar_trie and self.grammar:
+            built={}
+            for row in self.grammar['witnesses']:
+                node=built
+                for char in row['surface']:node=node.setdefault(char,{})
+                node.setdefault('',[]).append(row)
+            self._grammar_trie=built
+        normalized,bounds=normalized_coordinates(text)
+        allowed=None if languages is None else set(languages)
+        result={'protocol':'grammar-evidence-v1','material_id':self.grammar.get('id'),
+                'text_sha256':digest(text),'status':'ready' if self.grammar else 'unconfigured',
+                'mentions':[],'authority':'grammar_candidates_only_not_parse_or_fact_permission'}
+        if normalized is None:result['status']='unaligned_normalization'
+        else:
+            for start in range(len(normalized)):
+                node=self._grammar_trie;end=start
+                while end<len(normalized) and normalized[end] in node:
+                    node=node[normalized[end]];end+=1
+                    for witness in node.get('',[]):
+                        if allowed is not None and witness['language'] not in allowed:continue
+                        surface=witness['surface']
+                        if _needs_word_boundary(surface) and ((start and normalized[start-1].isalnum()) or
+                                (end<len(normalized) and normalized[end].isalnum())):continue
+                        a,b=bounds[start][0],bounds[end-1][1]
+                        if normalize_surface(text[a:b])!=surface:continue
+                        result['mentions'].append({'start':a,'end':b,'text':text[a:b],
+                            'language':witness['language'],'profiles':deepcopy(witness['profiles'])})
+        return {**result,'id':digest(result)}
+
+    def semantic_identity(self):
+        """Meaning-bearing data identity, separate from build time and paths."""
+        import hashlib
+        doc=self.to_dict(include_grammar=False)
+        body={k:doc[k] for k in ('concepts','families','languages')}
+        body['grammar_id']=self.grammar.get('id')
+        return hashlib.sha256(json.dumps(body,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode()).hexdigest()
+
+    def grammar_hints(self, text, record, *, features=()):
+        """Project only requested feature candidates; never infer their scope."""
+        if record.get('material_id')!=self.grammar.get('id'):raise ValueError('foreign_grammar_material')
+        if record!=self.grammar_candidates(text):raise ValueError('changed_grammar_evidence')
+        hints=[];wanted=set(features)
+        for mention in record['mentions']:
+            choices=[];unknown=False;common=None
+            for witness in mention['profiles']:
+                profile=self.grammar['profiles'][witness['id']]
+                values={k:v for k,v in profile['features'].items() if k in wanted}
+                pairs=set(values.items())
+                common=pairs if common is None else common & pairs
+                if values and values not in choices:choices.append(values)
+                if not values:unknown=True
+            if choices:hints.append({'start':mention['start'],'end':mention['end'],
+                'text':mention['text'],
+                'candidates':choices,'unknown_alternatives':unknown,
+                'common_features':dict(sorted(common or ())),
+                'authority':'candidate_features_scope_unresolved'})
+        return hints
 
     # ------------------------------------------------------------------
     # help

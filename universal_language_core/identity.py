@@ -63,6 +63,27 @@ def is_lossless(text: Any) -> bool:
     return "".join(surface_units(value)) == value
 
 
+def normalized_coordinates(text: str):
+    """Map lookup characters back to complete original surface units.
+
+    A normalization that composes across our units stays unresolved. No
+    estimated offsets are returned in that case.
+    """
+    chars, bounds, pending, offset = [], [], None, 0
+    for unit in surface_units(text):
+        start, end = offset, offset + len(unit)
+        offset = end
+        for char in unicodedata.normalize('NFC', unit).casefold():
+            if char.isspace():
+                if chars:pending = (pending[0] if pending else start, end)
+                continue
+            if pending:
+                chars.append(' ');bounds.append(pending);pending = None
+            chars.append(char);bounds.append((start,end))
+    normalized = ''.join(chars)
+    return (normalized,bounds) if normalized == normalize_surface(text) else (None,[])
+
+
 def concept_key(source: str, *parts: Any) -> str:
     """Build a stable source-scoped concept id.
 
