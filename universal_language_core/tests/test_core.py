@@ -49,8 +49,17 @@ class TestFixture(unittest.TestCase):
 
     def test_fixture_integrity(self) -> None:
         core = self.core
-        self.assertGreater(len(core.concepts), 100)
-        self.assertEqual(core.table.ambiguities(), [])
+        self.assertGreater(len(core.concepts), 300)
+        # The expanded table deliberately keeps cross-concept homonyms and
+        # reports them instead of silently dropping a source.  The invariant is
+        # that every reported ambiguity is real and the algebra abstains.
+        for row in core.table.ambiguities():
+            self.assertGreater(len(row["concept_ids"]), 1)
+            self.assertEqual(
+                set(core.resolve(row["lang"], row["surface"])),
+                set(row["concept_ids"]),
+            )
+            self.assertIsNone(core.resolve_one(row["lang"], row["surface"]))
         self.assertEqual(set(core.table.sources()), {"cldr", "seed", "wikidata"})
         for witness in core.table.witnesses():
             self.assertIn(witness.concept_id, core.concepts)

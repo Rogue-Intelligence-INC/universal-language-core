@@ -29,6 +29,7 @@ from .sources.cldr import DEFAULT_LANGUAGES as CLDR_LANGUAGES
 from .sources.cldr import load_cldr
 from .sources.seed import DEFAULT_SEED, SEED_LANGUAGES, load_seed
 from .sources.wikidata import load_wikidata
+from .sources.wikidata_bulk import load_wikidata_bulk
 
 PROJECT = Path(__file__).resolve().parents[1]
 DEFAULT_OUT = PROJECT / "fixtures" / "langcore" / "langcore-v1.json"
@@ -67,11 +68,16 @@ def _atomic_write_json(path: Path, doc: Any) -> None:
             os.unlink(tmp)
 
 
-def merge(results: list[BuildResult], languages: tuple[str, ...]) -> LanguageCore:
-    core = LanguageCore(languages=languages)
-    warnings: list[str] = []
-    unresolved: list[dict[str, Any]] = []
-    sources: dict[str, Any] = {}
+def merge(
+    results: list[BuildResult],
+    languages: tuple[str, ...],
+    base: LanguageCore | None = None,
+) -> LanguageCore:
+    core = base if base is not None else LanguageCore(languages=languages)
+    warnings: list[str] = list(core.notes)
+    previous_build = core.sources.get("build") or {}
+    unresolved: list[dict[str, Any]] = list(previous_build.get("unresolved") or [])
+    sources: dict[str, Any] = core.sources
 
     for result in results:
         for concept in result.concepts:
@@ -105,6 +111,10 @@ def merge(results: list[BuildResult], languages: tuple[str, ...]) -> LanguageCor
         warnings.extend(result.warnings)
         unresolved.extend(result.unresolved)
 
+    core.languages = tuple(
+        dict.fromkeys((*core.languages, *languages, *core.table.languages()))
+    )
+
     # Families: explicit order only where the source defines one.
     present = sorted({c.family for c in core.concepts.values()})
     ordered_families = [f for f in FAMILY_ORDER if f in present]
@@ -120,7 +130,12 @@ def merge(results: list[BuildResult], languages: tuple[str, ...]) -> LanguageCor
                 cyclic=family in CYCLIC_FAMILIES,
             )
         else:
-            core.set_family(family, [], cyclic=False)
+            existing_spec = core.families.get(family)
+            core.set_family(
+                family,
+                existing_spec.order if existing_spec else (),
+                cyclic=False,
+            )
 
     core.sources = sources
     core.notes = sorted(set(warnings))
@@ -145,13 +160,15 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument(
         "--languages",
         default=",".join(CLDR_LANGUAGES),
-        help="comma-separated ISO codes (default: the 15 CLDR languages)",
+        help="comma-separated ISO codes (default: the CLDR languages)",
     )
     ap.add_argument("--offline", action="store_true")
     ap.add_argument("--no-seed", action="store_true")
     ap.add_argument("--no-cldr", action="store_true")
     ap.add_argument("--no-wikidata", action="store_true")
+    ap.add_argument("--no-wikidata-bulk", action="store_true")
     ap.add_argument('--base-fixture',type=Path,help='extend a frozen concept fixture without refetching its sources')
+    ap.add_argument('--extend',action='store_true',help='with --base-fixture, merge the enabled sources into the base')
     ap.add_argument('--grammar-manifest',type=Path,help='hashed UD materials; only included training files are consumed')
     ap.add_argument('--quarantine',type=Path,help='source-reviewed witnesses to exclude from the active table')
     ap.add_argument('--package-data',action='store_true',help='also install the same fixture as an explicit package resource')
@@ -164,8 +181,9 @@ def main(argv: list[str] | None = None) -> int:
         ap.error("--languages must not be empty")
 
     results: list[BuildResult] = []
+    extend = not args.base_fixture or args.extend
 
-    if not args.base_fixture and not args.no_seed:
+    if extend and not args.no_seed:
         seed_path = args.seed_path
         if seed_path is None:
             seed_path = DEFAULT_SEED if DEFAULT_SEED.is_file() else VENDORED_SEED
@@ -177,18 +195,29 @@ def main(argv: list[str] | None = None) -> int:
                 BuildResult(warnings=[f"no seed languages overlap {languages}"])
             )
 
-    if not args.base_fixture and not args.no_cldr:
+    if extend and not args.no_cldr:
         results.append(
             load_cldr(languages, cache_dir=args.cache / "cldr", offline=args.offline)
         )
 
-    if not args.base_fixture and not args.no_wikidata:
+    if extend and not args.no_wikidata:
         results.append(
             load_wikidata(languages, cache_dir=args.cache / "wikidata", offline=args.offline)
         )
 
-    core = (LanguageCore.from_dict(json.loads(args.base_fixture.read_text(encoding='utf-8-sig')))
-            if args.base_fixture else merge(results,languages))
+    if extend and not args.no_wikidata_bulk:
+        results.append(
+            load_wikidata_bulk(
+                languages, cache_dir=args.cache / "wikidata-bulk", offline=args.offline
+            )
+        )
+
+    base = (
+        LanguageCore.from_dict(json.loads(args.base_fixture.read_text(encoding='utf-8-sig')))
+        if args.base_fixture
+        else None
+    )
+    core = merge(results, languages, base=base)
     if args.quarantine:
         reviewed=json.loads(args.quarantine.read_text(encoding='utf-8-sig'))
         for row in reviewed:
@@ -211,7 +240,9 @@ def main(argv: list[str] | None = None) -> int:
         "out": str(args.out),
         "cache": str(args.cache),
         "offline": bool(args.offline),
-        "languages": list(languages),
+        "languages": list(core.languages),
+        "requested_languages": list(languages),
+        "extended_from": str(args.base_fixture) if args.base_fixture else None,
         "sources": core.sources,
         "stats": stats,
         "warnings": core.notes,

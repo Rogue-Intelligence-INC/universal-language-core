@@ -1,0 +1,6723 @@
+{
+  "protocol": "langcore-build-v1",
+  "generated_at": "2026-12-09T14:02:48+00:00",
+  "out": "fixtures\\langcore\\langcore-v1.json",
+  "cache": "C:\\Users\\jouly\\Ai\\rogue-products\\universal-language-core\\.cache\\langcore",
+  "offline": false,
+  "languages": [
+    "en",
+    "zh",
+    "ja",
+    "de",
+    "fr",
+    "es",
+    "ru",
+    "ar",
+    "ko",
+    "hi",
+    "pt",
+    "it",
+    "nl",
+    "pl",
+    "tr",
+    "sv",
+    "da",
+    "fi",
+    "el",
+    "he",
+    "fa",
+    "ur",
+    "th",
+    "vi",
+    "id",
+    "ms",
+    "cs",
+    "ro",
+    "hu",
+    "uk"
+  ],
+  "requested_languages": [
+    "en",
+    "zh",
+    "ja",
+    "de",
+    "fr",
+    "es",
+    "ru",
+    "ar",
+    "ko",
+    "hi",
+    "pt",
+    "it",
+    "nl",
+    "pl",
+    "tr",
+    "sv",
+    "da",
+    "fi",
+    "el",
+    "he",
+    "fa",
+    "ur",
+    "th",
+    "vi",
+    "id",
+    "ms",
+    "cs",
+    "ro",
+    "hu",
+    "uk"
+  ],
+  "extended_from": "fixtures\\langcore\\langcore-v1.json",
+  "sources": {
+    "seed": {
+      "path": "C:\\Users\\jouly\\Ai\\rogue-products\\universal-language-core\\fixtures\\langcore\\seed_common_words.json",
+      "kind": "local positional vocabulary",
+      "families": [
+        "numbers",
+        "colors"
+      ],
+      "non_parallel": [
+        "greetings",
+        "common_verbs",
+        "common_nouns"
+      ]
+    },
+    "cldr": {
+      "base": "https://raw.githubusercontent.com/unicode-org/cldr-json/main/cldr-json",
+      "license": "Unicode License v3",
+      "families": [
+        "months",
+        "weekdays",
+        "territories",
+        "languages",
+        "units"
+      ]
+    },
+    "wikidata": {
+      "api": "https://www.wikidata.org/w/api.php",
+      "license": "CC0 1.0",
+      "method": "wbgetentities by enwiki title; exact title/label match",
+      "titles": [
+        "January",
+        "February",
+        "March",
+        "April",
+        "May",
+        "June",
+        "July",
+        "August",
+        "September",
+        "October",
+        "November",
+        "December",
+        "Sunday",
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Red",
+        "Blue",
+        "Green",
+        "Yellow",
+        "Black",
+        "White",
+        "Orange (colour)",
+        "Purple",
+        "Pink",
+        "Brown",
+        "Water",
+        "Fire",
+        "Dog",
+        "Cat",
+        "Apple",
+        "Bread",
+        "Sun",
+        "Moon",
+        "Tree",
+        "River",
+        "Mountain",
+        "Human",
+        "Stone",
+        "Gold",
+        "Silver",
+        "Iron",
+        "Salt",
+        "Milk",
+        "Rice",
+        "Wheat",
+        "Fish",
+        "Bird",
+        "Horse",
+        "Cow",
+        "Sheep",
+        "Rain",
+        "Snow",
+        "Wind",
+        "Cloud",
+        "Star",
+        "Earth",
+        "Sea",
+        "Forest",
+        "Flower",
+        "Leaf",
+        "Seed",
+        "Honey",
+        "Tea",
+        "Coffee",
+        "Wine"
+      ],
+      "descriptions": {
+        "wd:Q283": "chemical compound whose molecules are formed by two hydrogen atoms and one oxygen atom",
+        "wd:Q3196": "rapid oxidation of a material; phenomenon that emits light and heat",
+        "wd:Q144": "domesticated mammal of the family Canidae",
+        "wd:Q146": "small domesticated carnivorous mammal",
+        "wd:Q89": "edible fruit of the apple tree",
+        "wd:Q7802": "baked food made of flour, water and other ingredients",
+        "wd:Q525": "star at the centre of the Solar System",
+        "wd:Q405": "Earth's only natural satellite",
+        "wd:Q10884": "perennial woody plant",
+        "wd:Q4022": "larger natural watercourse",
+        "wd:Q8502": "large natural elevation of the Earth's surface",
+        "wd:Q5": "any single member of Homo sapiens, unique extant species of the genus Homo",
+        "wd:Q22731": "rock; building material",
+        "wd:Q897": "chemical element with symbol Au and atomic number 79; a dense, malleable, and corrosion-resistant precious metal widely used as currency, in jewelry, electronics, and as a financial reserve asset",
+        "wd:Q1090": "chemical element with symbol Ag and atomic number 47",
+        "wd:Q677": "chemical element with symbol Fe and atomic number 26",
+        "wd:Q11254": "mineral used as food ingredient, composed primarily of sodium chloride",
+        "wd:Q8495": "white liquid produced by the mammary glands of mammals",
+        "wd:Q5090": "cereal grain and staple food",
+        "wd:Q15645384": "widely cultivated cereal grain",
+        "wd:Q152": "vertebrate animal that lives in water and (typically) has gills",
+        "wd:Q5113": "class of vertebrates characterized by wings, a feather-covered body and a beak",
+        "wd:Q726": "domesticated four-footed mammal from the equine family",
+        "wd:Q11748378": "adult female cattle of the species Bos taurus, domestic ruminant mammal",
+        "wd:Q7368": "domesticated ruminant bred for meat, wool, and milk",
+        "wd:Q7925": "liquid water in the form of droplets that have condensed from atmospheric water vapor and then precipitated",
+        "wd:Q7561": "precipitation in the form of ice crystal flakes",
+        "wd:Q8094": "flow of gases or air on a large scale",
+        "wd:Q8074": "visible mass of liquid droplets or frozen crystals suspended in the atmosphere",
+        "wd:Q523": "astronomical object consisting of a luminous spheroid of plasma held together by its own gravity",
+        "wd:Q2": "third planet from the Sun in the Solar System",
+        "wd:Q165": "large body of saline water",
+        "wd:Q4421": "subjective characterization of an area with trees",
+        "wd:Q506": "sexual reproductive structure found on flowering plants",
+        "wd:Q33971": "main organ of photosynthesis and transpiration in higher plants, usually consisting of a flat green blade attached to the stem directly or by a stalk",
+        "wd:Q40763": "embryonic plant enclosed in a protective outer covering (seed coat)",
+        "wd:Q10987": "sweet food made by bees mostly using nectar from flowers",
+        "wd:Q6097": "brewed drink made from tea leaves",
+        "wd:Q8486": "brewed beverage made from seeds of Coffea genus",
+        "wd:Q282": "alcoholic drink typically made from grapes through the fermentation process"
+      },
+      "resolved": 69,
+      "requested": 69
+    },
+    "build": {
+      "generated_at": "2026-12-09T14:02:48+00:00",
+      "unresolved": [],
+      "warnings": []
+    },
+    "quarantine": {
+      "records": [
+        {
+          "concept_id": "wd:Q10884",
+          "lang": "hi",
+          "surface": "कैनिस मेजर",
+          "source": "wikidata",
+          "reason": "independent source identifies this surface as a constellation; native Wikipedia sitelink is a different surface; not treated as a trusted lexical witness",
+          "evidence": [
+            "https://www.wikidata.org/wiki/Q10884",
+            "https://hinkhojdictionary.com/english-hindi/canis%2Bmajor-meaning-in-hindi"
+          ],
+          "action": "quarantine_not_runtime_exception"
+        }
+      ],
+      "authority": "reviewed_source_disagreement_not_runtime_word_rules"
+    },
+    "wikidata_bulk": {
+      "api": "https://www.wikidata.org/w/api.php",
+      "license": "CC0 1.0",
+      "method": "wbgetentities by enwiki title; exact sitelink/label match; labels + bounded aliases",
+      "groups": {
+        "body": 29,
+        "kinship": 16,
+        "animals": 35,
+        "nature": 43,
+        "food": 36,
+        "time": 17,
+        "places": 28,
+        "transport": 9,
+        "technology": 21,
+        "clothing": 12,
+        "abstract": 39,
+        "actions": 22
+      },
+      "titles": [
+        "Human body",
+        "Head",
+        "Face",
+        "Eye",
+        "Ear",
+        "Nose",
+        "Mouth",
+        "Tooth",
+        "Tongue",
+        "Neck",
+        "Shoulder",
+        "Arm",
+        "Hand",
+        "Finger",
+        "Chest",
+        "Heart",
+        "Stomach",
+        "Human back",
+        "Leg",
+        "Foot",
+        "Knee",
+        "Bone",
+        "Blood",
+        "Skin",
+        "Hair",
+        "Human brain",
+        "Liver",
+        "Lung",
+        "Kidney",
+        "Mother",
+        "Father",
+        "Son",
+        "Daughter",
+        "Brother",
+        "Sister",
+        "Husband",
+        "Wife",
+        "Child",
+        "Family",
+        "Grandmother",
+        "Grandfather",
+        "Uncle",
+        "Aunt",
+        "Cousin",
+        "Friendship",
+        "Dog",
+        "Cat",
+        "Horse",
+        "Cattle",
+        "Pig",
+        "Sheep",
+        "Goat",
+        "Chicken",
+        "Duck",
+        "Goose",
+        "Bird",
+        "Fish",
+        "Snake",
+        "Mouse",
+        "Rat",
+        "Rabbit",
+        "Bear",
+        "Wolf",
+        "Red fox",
+        "Deer",
+        "Lion",
+        "Tiger",
+        "Elephant",
+        "Monkey",
+        "Whale",
+        "Dolphin",
+        "Insect",
+        "Bee",
+        "Ant",
+        "Spider",
+        "Butterfly",
+        "Frog",
+        "Turtle",
+        "Crab",
+        "Shark",
+        "Sun",
+        "Moon",
+        "Star",
+        "Sky",
+        "Earth",
+        "Water",
+        "Fire",
+        "Air",
+        "Wind",
+        "Rain",
+        "Snow",
+        "Ice",
+        "Cloud",
+        "Fog",
+        "Thunder",
+        "Lightning",
+        "River",
+        "Lake",
+        "Sea",
+        "Ocean",
+        "Mountain",
+        "Hill",
+        "Valley",
+        "Forest",
+        "Tree",
+        "Leaf",
+        "Flower",
+        "Grass",
+        "Seed",
+        "Root",
+        "Rock (geology)",
+        "Sand",
+        "Soil",
+        "Mud",
+        "Gold",
+        "Silver",
+        "Iron",
+        "Copper",
+        "Salt",
+        "Coal",
+        "Petroleum",
+        "Metal",
+        "Wood",
+        "Bread",
+        "Rice",
+        "Wheat",
+        "Milk",
+        "Cheese",
+        "Butter",
+        "Eggs as food",
+        "Meat",
+        "Fruit",
+        "Apple",
+        "Banana",
+        "Orange (fruit)",
+        "Grape",
+        "Lemon",
+        "Peach",
+        "Pear",
+        "Strawberry",
+        "Cherry",
+        "Potato",
+        "Tomato",
+        "Onion",
+        "Garlic",
+        "Carrot",
+        "Cabbage",
+        "Bean",
+        "Pea",
+        "Maize",
+        "Honey",
+        "Sugar",
+        "Black pepper",
+        "Tea",
+        "Coffee",
+        "Wine",
+        "Beer",
+        "Soup",
+        "Cake",
+        "Day",
+        "Night",
+        "Morning",
+        "Evening",
+        "Afternoon",
+        "Week",
+        "Month",
+        "Year",
+        "Hour",
+        "Minute",
+        "Second",
+        "Season",
+        "Spring (season)",
+        "Summer",
+        "Autumn",
+        "Winter",
+        "Time",
+        "House",
+        "Home",
+        "School",
+        "Hospital",
+        "City",
+        "Village",
+        "Country",
+        "Road",
+        "Bridge",
+        "Marketplace",
+        "Shop",
+        "Church (building)",
+        "Temple",
+        "Castle",
+        "Tower",
+        "Wall",
+        "Door",
+        "Window",
+        "Garden",
+        "Field (agriculture)",
+        "Farm",
+        "Factory",
+        "Office",
+        "Library",
+        "Museum",
+        "Train station",
+        "Airport",
+        "Port",
+        "Car",
+        "Bus",
+        "Train",
+        "Bicycle",
+        "Motorcycle",
+        "Boat",
+        "Ship",
+        "Airplane",
+        "Wheel",
+        "Computer",
+        "Telephone",
+        "Television",
+        "Radio",
+        "Camera",
+        "Internet",
+        "Electricity",
+        "Machine",
+        "Engine",
+        "Tool",
+        "Hammer",
+        "Knife",
+        "Spoon",
+        "Fork",
+        "Cup",
+        "Plate (dishware)",
+        "Bottle",
+        "Box",
+        "Key (lock)",
+        "Light fixture",
+        "Clock",
+        "Shirt",
+        "Trousers",
+        "Dress",
+        "Coat",
+        "Hat",
+        "Shoe",
+        "Sock",
+        "Glove",
+        "Scarf",
+        "Belt (clothing)",
+        "Button",
+        "Textile",
+        "Love",
+        "Fear",
+        "Hope",
+        "Joy",
+        "Sadness",
+        "Anger",
+        "Peace",
+        "War",
+        "Life",
+        "Death",
+        "Health",
+        "Disease",
+        "Pain",
+        "Dream",
+        "Memory",
+        "Thought",
+        "Idea",
+        "Truth",
+        "Justice",
+        "Freedom",
+        "Power (political science)",
+        "Money",
+        "Trade",
+        "Work (human activity)",
+        "Play (activity)",
+        "Music",
+        "Song",
+        "Dance",
+        "Storytelling",
+        "Language",
+        "Word",
+        "Name",
+        "Number",
+        "Color",
+        "Shape",
+        "Circle",
+        "Square",
+        "Line (geometry)",
+        "Point (geometry)",
+        "Eating",
+        "Drinking",
+        "Sleep",
+        "Walking",
+        "Running",
+        "Swimming",
+        "Flight",
+        "Sitting",
+        "Standing",
+        "Reading",
+        "Writing",
+        "Drawing",
+        "Singing",
+        "Learning",
+        "Education",
+        "Feeling",
+        "Speech",
+        "Hearing",
+        "Visual perception",
+        "Agriculture",
+        "Hunting",
+        "Cooking"
+      ],
+      "max_aliases_per_language": 4,
+      "alias_confidence": 0.75,
+      "resolved": 307,
+      "requested": 307,
+      "unique_entities": 307,
+      "aliases": 9540,
+      "per_language": {
+        "ar": {
+          "labels": 303,
+          "aliases": 539
+        },
+        "cs": {
+          "labels": 305,
+          "aliases": 263
+        },
+        "da": {
+          "labels": 302,
+          "aliases": 194
+        },
+        "de": {
+          "labels": 305,
+          "aliases": 521
+        },
+        "el": {
+          "labels": 291,
+          "aliases": 166
+        },
+        "en": {
+          "labels": 307,
+          "aliases": 618
+        },
+        "es": {
+          "labels": 306,
+          "aliases": 500
+        },
+        "fa": {
+          "labels": 303,
+          "aliases": 196
+        },
+        "fi": {
+          "labels": 301,
+          "aliases": 240
+        },
+        "fr": {
+          "labels": 304,
+          "aliases": 419
+        },
+        "he": {
+          "labels": 301,
+          "aliases": 166
+        },
+        "hi": {
+          "labels": 290,
+          "aliases": 191
+        },
+        "hu": {
+          "labels": 305,
+          "aliases": 224
+        },
+        "id": {
+          "labels": 299,
+          "aliases": 178
+        },
+        "it": {
+          "labels": 302,
+          "aliases": 336
+        },
+        "ja": {
+          "labels": 305,
+          "aliases": 592
+        },
+        "ko": {
+          "labels": 302,
+          "aliases": 287
+        },
+        "ms": {
+          "labels": 294,
+          "aliases": 221
+        },
+        "nl": {
+          "labels": 306,
+          "aliases": 353
+        },
+        "pl": {
+          "labels": 301,
+          "aliases": 190
+        },
+        "pt": {
+          "labels": 303,
+          "aliases": 301
+        },
+        "ro": {
+          "labels": 291,
+          "aliases": 371
+        },
+        "ru": {
+          "labels": 306,
+          "aliases": 481
+        },
+        "sv": {
+          "labels": 301,
+          "aliases": 371
+        },
+        "th": {
+          "labels": 295,
+          "aliases": 200
+        },
+        "tr": {
+          "labels": 300,
+          "aliases": 234
+        },
+        "uk": {
+          "labels": 300,
+          "aliases": 312
+        },
+        "ur": {
+          "labels": 279,
+          "aliases": 91
+        },
+        "vi": {
+          "labels": 302,
+          "aliases": 228
+        },
+        "zh": {
+          "labels": 303,
+          "aliases": 557
+        }
+      }
+    }
+  },
+  "stats": {
+    "protocol": "langcore-v1",
+    "built_at": "2026-12-09T14:02:48+00:00",
+    "languages": [
+      "en",
+      "zh",
+      "ja",
+      "de",
+      "fr",
+      "es",
+      "ru",
+      "ar",
+      "ko",
+      "hi",
+      "pt",
+      "it",
+      "nl",
+      "pl",
+      "tr",
+      "sv",
+      "da",
+      "fi",
+      "el",
+      "he",
+      "fa",
+      "ur",
+      "th",
+      "vi",
+      "id",
+      "ms",
+      "cs",
+      "ro",
+      "hu",
+      "uk"
+    ],
+    "concepts": 429,
+    "witnesses": 22670,
+    "sources": [
+      "cldr",
+      "seed",
+      "wikidata"
+    ],
+    "families": {
+      "abstract": {
+        "concepts": 39,
+        "ordered": false,
+        "cyclic": false,
+        "languages": 30,
+        "witnesses": 2295
+      },
+      "actions": {
+        "concepts": 22,
+        "ordered": false,
+        "cyclic": false,
+        "languages": 30,
+        "witnesses": 1460
+      },
+      "animals": {
+        "concepts": 29,
+        "ordered": false,
+        "cyclic": false,
+        "languages": 30,
+        "witnesses": 1716
+      },
+      "basic": {
+        "concepts": 40,
+        "ordered": false,
+        "cyclic": false,
+        "languages": 30,
+        "witnesses": 2353
+      },
+      "body": {
+        "concepts": 29,
+        "ordered": false,
+        "cyclic": false,
+        "languages": 30,
+        "witnesses": 1356
+      },
+      "clothing": {
+        "concepts": 12,
+        "ordered": false,
+        "cyclic": false,
+        "languages": 30,
+        "witnesses": 713
+      },
+      "colors": {
+        "concepts": 10,
+        "ordered": false,
+        "cyclic": false,
+        "languages": 30,
+        "witnesses": 399
+      },
+      "food": {
+        "concepts": 27,
+        "ordered": false,
+        "cyclic": false,
+        "languages": 30,
+        "witnesses": 1721
+      },
+      "kinship": {
+        "concepts": 16,
+        "ordered": false,
+        "cyclic": false,
+        "languages": 30,
+        "witnesses": 1054
+      },
+      "languages": {
+        "concepts": 30,
+        "ordered": false,
+        "cyclic": false,
+        "languages": 30,
+        "witnesses": 900
+      },
+      "months": {
+        "concepts": 12,
+        "ordered": true,
+        "cyclic": true,
+        "languages": 30,
+        "witnesses": 720
+      },
+      "nature": {
+        "concepts": 21,
+        "ordered": false,
+        "cyclic": false,
+        "languages": 30,
+        "witnesses": 1304
+      },
+      "numbers": {
+        "concepts": 10,
+        "ordered": true,
+        "cyclic": false,
+        "languages": 10,
+        "witnesses": 100
+      },
+      "places": {
+        "concepts": 28,
+        "ordered": false,
+        "cyclic": false,
+        "languages": 30,
+        "witnesses": 1866
+      },
+      "technology": {
+        "concepts": 21,
+        "ordered": false,
+        "cyclic": false,
+        "languages": 30,
+        "witnesses": 1232
+      },
+      "territories": {
+        "concepts": 30,
+        "ordered": false,
+        "cyclic": false,
+        "languages": 30,
+        "witnesses": 900
+      },
+      "time": {
+        "concepts": 17,
+        "ordered": false,
+        "cyclic": false,
+        "languages": 30,
+        "witnesses": 948
+      },
+      "transport": {
+        "concepts": 9,
+        "ordered": false,
+        "cyclic": false,
+        "languages": 30,
+        "witnesses": 613
+      },
+      "units": {
+        "concepts": 20,
+        "ordered": false,
+        "cyclic": false,
+        "languages": 30,
+        "witnesses": 600
+      },
+      "weekdays": {
+        "concepts": 7,
+        "ordered": true,
+        "cyclic": true,
+        "languages": 30,
+        "witnesses": 420
+      }
+    },
+    "coverage": {
+      "en": {
+        "covered": 429,
+        "total": 429,
+        "ratio": 1.0,
+        "families": {
+          "abstract": {
+            "covered": 39,
+            "total": 39,
+            "ratio": 1.0
+          },
+          "actions": {
+            "covered": 22,
+            "total": 22,
+            "ratio": 1.0
+          },
+          "animals": {
+            "covered": 29,
+            "total": 29,
+            "ratio": 1.0
+          },
+          "basic": {
+            "covered": 40,
+            "total": 40,
+            "ratio": 1.0
+          },
+          "body": {
+            "covered": 29,
+            "total": 29,
+            "ratio": 1.0
+          },
+          "clothing": {
+            "covered": 12,
+            "total": 12,
+            "ratio": 1.0
+          },
+          "colors": {
+            "covered": 10,
+            "total": 10,
+            "ratio": 1.0
+          },
+          "food": {
+            "covered": 27,
+            "total": 27,
+            "ratio": 1.0
+          },
+          "kinship": {
+            "covered": 16,
+            "total": 16,
+            "ratio": 1.0
+          },
+          "languages": {
+            "covered": 30,
+            "total": 30,
+            "ratio": 1.0
+          },
+          "months": {
+            "covered": 12,
+            "total": 12,
+            "ratio": 1.0
+          },
+          "nature": {
+            "covered": 21,
+            "total": 21,
+            "ratio": 1.0
+          },
+          "numbers": {
+            "covered": 10,
+            "total": 10,
+            "ratio": 1.0
+          },
+          "places": {
+            "covered": 28,
+            "total": 28,
+            "ratio": 1.0
+          },
+          "technology": {
+            "covered": 21,
+            "total": 21,
+            "ratio": 1.0
+          },
+          "territories": {
+            "covered": 30,
+            "total": 30,
+            "ratio": 1.0
+          },
+          "time": {
+            "covered": 17,
+            "total": 17,
+            "ratio": 1.0
+          },
+          "transport": {
+            "covered": 9,
+            "total": 9,
+            "ratio": 1.0
+          },
+          "units": {
+            "covered": 20,
+            "total": 20,
+            "ratio": 1.0
+          },
+          "weekdays": {
+            "covered": 7,
+            "total": 7,
+            "ratio": 1.0
+          }
+        }
+      },
+      "zh": {
+        "covered": 424,
+        "total": 429,
+        "ratio": 0.9883,
+        "families": {
+          "abstract": {
+            "covered": 39,
+            "total": 39,
+            "ratio": 1.0
+          },
+          "actions": {
+            "covered": 22,
+            "total": 22,
+            "ratio": 1.0
+          },
+          "animals": {
+            "covered": 28,
+            "total": 29,
+            "ratio": 0.9655
+          },
+          "basic": {
+            "covered": 39,
+            "total": 40,
+            "ratio": 0.975
+          },
+          "body": {
+            "covered": 27,
+            "total": 29,
+            "ratio": 0.931
+          },
+          "clothing": {
+            "covered": 12,
+            "total": 12,
+            "ratio": 1.0
+          },
+          "colors": {
+            "covered": 10,
+            "total": 10,
+            "ratio": 1.0
+          },
+          "food": {
+            "covered": 27,
+            "total": 27,
+            "ratio": 1.0
+          },
+          "kinship": {
+            "covered": 16,
+            "total": 16,
+            "ratio": 1.0
+          },
+          "languages": {
+            "covered": 30,
+            "total": 30,
+            "ratio": 1.0
+          },
+          "months": {
+            "covered": 12,
+            "total": 12,
+            "ratio": 1.0
+          },
+          "nature": {
+            "covered": 21,
+            "total": 21,
+            "ratio": 1.0
+          },
+          "numbers": {
+            "covered": 10,
+            "total": 10,
+            "ratio": 1.0
+          },
+          "places": {
+            "covered": 27,
+            "total": 28,
+            "ratio": 0.9643
+          },
+          "technology": {
+            "covered": 21,
+            "total": 21,
+            "ratio": 1.0
+          },
+          "territories": {
+            "covered": 30,
+            "total": 30,
+            "ratio": 1.0
+          },
+          "time": {
+            "covered": 17,
+            "total": 17,
+            "ratio": 1.0
+          },
+          "transport": {
+            "covered": 9,
+            "total": 9,
+            "ratio": 1.0
+          },
+          "units": {
+            "covered": 20,
+            "total": 20,
+            "ratio": 1.0
+          },
+          "weekdays": {
+            "covered": 7,
+            "total": 7,
+            "ratio": 1.0
+          }
+        }
+      },
+      "ja": {
+        "covered": 427,
+        "total": 429,
+        "ratio": 0.9953,
+        "families": {
+          "abstract": {
+            "covered": 39,
+            "total": 39,
+            "ratio": 1.0
+          },
+          "actions": {
+            "covered": 22,
+            "total": 22,
+            "ratio": 1.0
+          },
+          "animals": {
+            "covered": 29,
+            "total": 29,
+            "ratio": 1.0
+          },
+          "basic": {
+            "covered": 40,
+            "total": 40,
+            "ratio": 1.0
+          },
+          "body": {
+            "covered": 28,
+            "total": 29,
+            "ratio": 0.9655
+          },
+          "clothing": {
+            "covered": 12,
+            "total": 12,
+            "ratio": 1.0
+          },
+          "colors": {
+            "covered": 10,
+            "total": 10,
+            "ratio": 1.0
+          },
+          "food": {
+            "covered": 27,
+            "total": 27,
+            "ratio": 1.0
+          },
+          "kinship": {
+            "covered": 16,
+            "total": 16,
+            "ratio": 1.0
+          },
+          "languages": {
+            "covered": 30,
+            "total": 30,
+            "ratio": 1.0
+          },
+          "months": {
+            "covered": 12,
+            "total": 12,
+            "ratio": 1.0
+          },
+          "nature": {
+            "covered": 21,
+            "total": 21,
+            "ratio": 1.0
+          },
+          "numbers": {
+            "covered": 10,
+            "total": 10,
+            "ratio": 1.0
+          },
+          "places": {
+            "covered": 27,
+            "total": 28,
+            "ratio": 0.9643
+          },
+          "technology": {
+            "covered": 21,
+            "total": 21,
+            "ratio": 1.0
+          },
+          "territories": {
+            "covered": 30,
+            "total": 30,
+            "ratio": 1.0
+          },
+          "time": {
+            "covered": 17,
+            "total": 17,
+            "ratio": 1.0
+          },
+          "transport": {
+            "covered": 9,
+            "total": 9,
+            "ratio": 1.0
+          },
+          "units": {
+            "covered": 20,
+            "total": 20,
+            "ratio": 1.0
+          },
+          "weekdays": {
+            "covered": 7,
+            "total": 7,
+            "ratio": 1.0
+          }
+        }
+      },
+      "de": {
+        "covered": 427,
+        "total": 429,
+        "ratio": 0.9953,
+        "families": {
+          "abstract": {
+            "covered": 38,
+            "total": 39,
+            "ratio": 0.9744
+          },
+          "actions": {
+            "covered": 22,
+            "total": 22,
+            "ratio": 1.0
+          },
+          "animals": {
+            "covered": 29,
+            "total": 29,
+            "ratio": 1.0
+          },
+          "basic": {
+            "covered": 40,
+            "total": 40,
+            "ratio": 1.0
+          },
+          "body": {
+            "covered": 28,
+            "total": 29,
+            "ratio": 0.9655
+          },
+          "clothing": {
+            "covered": 12,
+            "total": 12,
+            "ratio": 1.0
+          },
+          "colors": {
+            "covered": 10,
+            "total": 10,
+            "ratio": 1.0
+          },
+          "food": {
+            "covered": 27,
+            "total": 27,
+            "ratio": 1.0
+          },
+          "kinship": {
+            "covered": 16,
+            "total": 16,
+            "ratio": 1.0
+          },
+          "languages": {
+            "covered": 30,
+            "total": 30,
+            "ratio": 1.0
+          },
+          "months": {
+            "covered": 12,
+            "total": 12,
+            "ratio": 1.0
+          },
+          "nature": {
+            "covered": 21,
+            "total": 21,
+            "ratio": 1.0
+          },
+          "numbers": {
+            "covered": 10,
+            "total": 10,
+            "ratio": 1.0
+          },
+          "places": {
+            "covered": 28,
+            "total": 28,
+            "ratio": 1.0
+          },
+          "technology": {
+            "covered": 21,
+            "total": 21,
+            "ratio": 1.0
+          },
+          "territories": {
+            "covered": 30,
+            "total": 30,
+            "ratio": 1.0
+          },
+          "time": {
+            "covered": 17,
+            "total": 17,
+            "ratio": 1.0
+          },
+          "transport": {
+            "covered": 9,
+            "total": 9,
+            "ratio": 1.0
+          },
+          "units": {
+            "covered": 20,
+            "total": 20,
+            "ratio": 1.0
+          },
+          "weekdays": {
+            "covered": 7,
+            "total": 7,
+            "ratio": 1.0
+          }
+        }
+      },
+      "fr": {
+        "covered": 426,
+        "total": 429,
+        "ratio": 0.993,
+        "families": {
+          "abstract": {
+            "covered": 38,
+            "total": 39,
+            "ratio": 0.9744
+          },
+          "actions": {
+            "covered": 22,
+            "total": 22,
+            "ratio": 1.0
+          },
+          "animals": {
+            "covered": 29,
+            "total": 29,
+            "ratio": 1.0
+          },
+          "basic": {
+            "covered": 40,
+            "total": 40,
+            "ratio": 1.0
+          },
+          "body": {
+            "covered": 27,
+            "total": 29,
+            "ratio": 0.931
+          },
+          "clothing": {
+            "covered": 12,
+            "total": 12,
+            "ratio": 1.0
+          },
+          "colors": {
+            "covered": 10,
+            "total": 10,
+            "ratio": 1.0
+          },
+          "food": {
+            "covered": 27,
+            "total": 27,
+            "ratio": 1.0
+          },
+          "kinship": {
+            "covered": 16,
+            "total": 16,
+            "ratio": 1.0
+          },
+          "languages": {
+            "covered": 30,
+            "total": 30,
+            "ratio": 1.0
+          },
+          "months": {
+            "covered": 12,
+            "total": 12,
+            "ratio": 1.0
+          },
+          "nature": {
+            "covered": 21,
+            "total": 21,
+            "ratio": 1.0
+          },
+          "numbers": {
+            "covered": 10,
+            "total": 10,
+            "ratio": 1.0
+          },
+          "places": {
+            "covered": 28,
+            "total": 28,
+            "ratio": 1.0
+          },
+          "technology": {
+            "covered": 21,
+            "total": 21,
+            "ratio": 1.0
+          },
+          "territories": {
+            "covered": 30,
+            "total": 30,
+            "ratio": 1.0
+          },
+          "time": {
+            "covered": 17,
+            "total": 17,
+            "ratio": 1.0
+          },
+          "transport": {
+            "covered": 9,
+            "total": 9,
+            "ratio": 1.0
+          },
+          "units": {
+            "covered": 20,
+            "total": 20,
+            "ratio": 1.0
+          },
+          "weekdays": {
+            "covered": 7,
+            "total": 7,
+            "ratio": 1.0
+          }
+        }
+      },
+      "es": {
+        "covered": 428,
+        "total": 429,
+        "ratio": 0.9977,
+        "families": {
+          "abstract": {
+            "covered": 39,
+            "total": 39,
+            "ratio": 1.0
+          },
+          "actions": {
+            "covered": 22,
+            "total": 22,
+            "ratio": 1.0
+          },
+          "animals": {
+            "covered": 29,
+            "total": 29,
+            "ratio": 1.0
+          },
+          "basic": {
+            "covered": 40,
+            "total": 40,
+            "ratio": 1.0
+          },
+          "body": {
+            "covered": 28,
+            "total": 29,
+            "ratio": 0.9655
+          },
+          "clothing": {
+            "covered": 12,
+            "total": 12,
+            "ratio": 1.0
+          },
+          "colors": {
+            "covered": 10,
+            "total": 10,
+            "ratio": 1.0
+          },
+          "food": {
+            "covered": 27,
+            "total": 27,
+            "ratio": 1.0
+          },
+          "kinship": {
+            "covered": 16,
+            "total": 16,
+            "ratio": 1.0
+          },
+          "languages": {
+            "covered": 30,
+            "total": 30,
+            "ratio": 1.0
+          },
+          "months": {
+            "covered": 12,
+            "total": 12,
+            "ratio": 1.0
+          },
+          "nature": {
+            "covered": 21,
+            "total": 21,
+            "ratio": 1.0
+          },
+          "numbers": {
+            "covered": 10,
+            "total": 10,
+            "ratio": 1.0
+          },
+          "places": {
+            "covered": 28,
+            "total": 28,
+            "ratio": 1.0
+          },
+          "technology": {
+            "covered": 21,
+            "total": 21,
+            "ratio": 1.0
+          },
+          "territories": {
+            "covered": 30,
+            "total": 30,
+            "ratio": 1.0
+          },
+          "time": {
+            "covered": 17,
+            "total": 17,
+            "ratio": 1.0
+          },
+          "transport": {
+            "covered": 9,
+            "total": 9,
+            "ratio": 1.0
+          },
+          "units": {
+            "covered": 20,
+            "total": 20,
+            "ratio": 1.0
+          },
+          "weekdays": {
+            "covered": 7,
+            "total": 7,
+            "ratio": 1.0
+          }
+        }
+      },
+      "ru": {
+        "covered": 428,
+        "total": 429,
+        "ratio": 0.9977,
+        "families": {
+          "abstract": {
+            "covered": 39,
+            "total": 39,
+            "ratio": 1.0
+          },
+          "actions": {
+            "covered": 22,
+            "total": 22,
+            "ratio": 1.0
+          },
+          "animals": {
+            "covered": 29,
+            "total": 29,
+            "ratio": 1.0
+          },
+          "basic": {
+            "covered": 40,
+            "total": 40,
+            "ratio": 1.0
+          },
+          "body": {
+            "covered": 29,
+            "total": 29,
+            "ratio": 1.0
+          },
+          "clothing": {
+            "covered": 12,
+            "total": 12,
+            "ratio": 1.0
+          },
+          "colors": {
+            "covered": 10,
+            "total": 10,
+            "ratio": 1.0
+          },
+          "food": {
+            "covered": 27,
+            "total": 27,
+            "ratio": 1.0
+          },
+          "kinship": {
+            "covered": 16,
+            "total": 16,
+            "ratio": 1.0
+          },
+          "languages": {
+            "covered": 30,
+            "total": 30,
+            "ratio": 1.0
+          },
+          "months": {
+            "covered": 12,
+            "total": 12,
+            "ratio": 1.0
+          },
+          "nature": {
+            "covered": 21,
+            "total": 21,
+            "ratio": 1.0
+          },
+          "numbers": {
+            "covered": 10,
+            "total": 10,
+            "ratio": 1.0
+          },
+          "places": {
+            "covered": 27,
+            "total": 28,
+            "ratio": 0.9643
+          },
+          "technology": {
+            "covered": 21,
+            "total": 21,
+            "ratio": 1.0
+          },
+          "territories": {
+            "covered": 30,
+            "total": 30,
+            "ratio": 1.0
+          },
+          "time": {
+            "covered": 17,
+            "total": 17,
+            "ratio": 1.0
+          },
+          "transport": {
+            "covered": 9,
+            "total": 9,
+            "ratio": 1.0
+          },
+          "units": {
+            "covered": 20,
+            "total": 20,
+            "ratio": 1.0
+          },
+          "weekdays": {
+            "covered": 7,
+            "total": 7,
+            "ratio": 1.0
+          }
+        }
+      },
+      "ar": {
+        "covered": 425,
+        "total": 429,
+        "ratio": 0.9907,
+        "families": {
+          "abstract": {
+            "covered": 39,
+            "total": 39,
+            "ratio": 1.0
+          },
+          "actions": {
+            "covered": 21,
+            "total": 22,
+            "ratio": 0.9545
+          },
+          "animals": {
+            "covered": 29,
+            "total": 29,
+            "ratio": 1.0
+          },
+          "basic": {
+            "covered": 40,
+            "total": 40,
+            "ratio": 1.0
+          },
+          "body": {
+            "covered": 27,
+            "total": 29,
+            "ratio": 0.931
+          },
+          "clothing": {
+            "covered": 12,
+            "total": 12,
+            "ratio": 1.0
+          },
+          "colors": {
+            "covered": 10,
+            "total": 10,
+            "ratio": 1.0
+          },
+          "food": {
+            "covered": 27,
+            "total": 27,
+            "ratio": 1.0
+          },
+          "kinship": {
+            "covered": 16,
+            "total": 16,
+            "ratio": 1.0
+          },
+          "languages": {
+            "covered": 30,
+            "total": 30,
+            "ratio": 1.0
+          },
+          "months": {
+            "covered": 12,
+            "total": 12,
+            "ratio": 1.0
+          },
+          "nature": {
+            "covered": 21,
+            "total": 21,
+            "ratio": 1.0
+          },
+          "numbers": {
+            "covered": 10,
+            "total": 10,
+            "ratio": 1.0
+          },
+          "places": {
+            "covered": 27,
+            "total": 28,
+            "ratio": 0.9643
+          },
+          "technology": {
+            "covered": 21,
+            "total": 21,
+            "ratio": 1.0
+          },
+          "territories": {
+            "covered": 30,
+            "total": 30,
+            "ratio": 1.0
+          },
+          "time": {
+            "covered": 17,
+            "total": 17,
+            "ratio": 1.0
+          },
+          "transport": {
+            "covered": 9,
+            "total": 9,
+            "ratio": 1.0
+          },
+          "units": {
+            "covered": 20,
+            "total": 20,
+            "ratio": 1.0
+          },
+          "weekdays": {
+            "covered": 7,
+            "total": 7,
+            "ratio": 1.0
+          }
+        }
+      },
+      "ko": {
+        "covered": 423,
+        "total": 429,
+        "ratio": 0.986,
+        "families": {
+          "abstract": {
+            "covered": 38,
+            "total": 39,
+            "ratio": 0.9744
+          },
+          "actions": {
+            "covered": 22,
+            "total": 22,
+            "ratio": 1.0
+          },
+          "animals": {
+            "covered": 28,
+            "total": 29,
+            "ratio": 0.9655
+          },
+          "basic": {
+            "covered": 39,
+            "total": 40,
+            "ratio": 0.975
+          },
+          "body": {
+            "covered": 27,
+            "total": 29,
+            "ratio": 0.931
+          },
+          "clothing": {
+            "covered": 12,
+            "total": 12,
+            "ratio": 1.0
+          },
+          "colors": {
+            "covered": 10,
+            "total": 10,
+            "ratio": 1.0
+          },
+          "food": {
+            "covered": 27,
+            "total": 27,
+            "ratio": 1.0
+          },
+          "kinship": {
+            "covered": 16,
+            "total": 16,
+            "ratio": 1.0
+          },
+          "languages": {
+            "covered": 30,
+            "total": 30,
+            "ratio": 1.0
+          },
+          "months": {
+            "covered": 12,
+            "total": 12,
+            "ratio": 1.0
+          },
+          "nature": {
+            "covered": 21,
+            "total": 21,
+            "ratio": 1.0
+          },
+          "numbers": {
+            "covered": 10,
+            "total": 10,
+            "ratio": 1.0
+          },
+          "places": {
+            "covered": 27,
+            "total": 28,
+            "ratio": 0.9643
+          },
+          "technology": {
+            "covered": 21,
+            "total": 21,
+            "ratio": 1.0
+          },
+          "territories": {
+            "covered": 30,
+            "total": 30,
+            "ratio": 1.0
+          },
+          "time": {
+            "covered": 17,
+            "total": 17,
+            "ratio": 1.0
+          },
+          "transport": {
+            "covered": 9,
+            "total": 9,
+            "ratio": 1.0
+          },
+          "units": {
+            "covered": 20,
+            "total": 20,
+            "ratio": 1.0
+          },
+          "weekdays": {
+            "covered": 7,
+            "total": 7,
+            "ratio": 1.0
+          }
+        }
+      },
+      "hi": {
+        "covered": 411,
+        "total": 429,
+        "ratio": 0.958,
+        "families": {
+          "abstract": {
+            "covered": 38,
+            "total": 39,
+            "ratio": 0.9744
+          },
+          "actions": {
+            "covered": 20,
+            "total": 22,
+            "ratio": 0.9091
+          },
+          "animals": {
+            "covered": 26,
+            "total": 29,
+            "ratio": 0.8966
+          },
+          "basic": {
+            "covered": 39,
+            "total": 40,
+            "ratio": 0.975
+          },
+          "body": {
+            "covered": 26,
+            "total": 29,
+            "ratio": 0.8966
+          },
+          "clothing": {
+            "covered": 12,
+            "total": 12,
+            "ratio": 1.0
+          },
+          "colors": {
+            "covered": 10,
+            "total": 10,
+            "ratio": 1.0
+          },
+          "food": {
+            "covered": 27,
+            "total": 27,
+            "ratio": 1.0
+          },
+          "kinship": {
+            "covered": 13,
+            "total": 16,
+            "ratio": 0.8125
+          },
+          "languages": {
+            "covered": 30,
+            "total": 30,
+            "ratio": 1.0
+          },
+          "months": {
+            "covered": 12,
+            "total": 12,
+            "ratio": 1.0
+          },
+          "nature": {
+            "covered": 20,
+            "total": 21,
+            "ratio": 0.9524
+          },
+          "numbers": {
+            "covered": 10,
+            "total": 10,
+            "ratio": 1.0
+          },
+          "places": {
+            "covered": 26,
+            "total": 28,
+            "ratio": 0.9286
+          },
+          "technology": {
+            "covered": 19,
+            "total": 21,
+            "ratio": 0.9048
+          },
+          "territories": {
+            "covered": 30,
+            "total": 30,
+            "ratio": 1.0
+          },
+          "time": {
+            "covered": 17,
+            "total": 17,
+            "ratio": 1.0
+          },
+          "transport": {
+            "covered": 9,
+            "total": 9,
+            "ratio": 1.0
+          },
+          "units": {
+            "covered": 20,
+            "total": 20,
+            "ratio": 1.0
+          },
+          "weekdays": {
+            "covered": 7,
+            "total": 7,
+            "ratio": 1.0
+          }
+        }
+      },
+      "pt": {
+        "covered": 415,
+        "total": 429,
+        "ratio": 0.9674,
+        "families": {
+          "abstract": {
+            "covered": 39,
+            "total": 39,
+            "ratio": 1.0
+          },
+          "actions": {
+            "covered": 22,
+            "total": 22,
+            "ratio": 1.0
+          },
+          "animals": {
+            "covered": 27,
+            "total": 29,
+            "ratio": 0.931
+          },
+          "basic": {
+            "covered": 40,
+            "total": 40,
+            "ratio": 1.0
+          },
+          "body": {
+            "covered": 27,
+            "total": 29,
+            "ratio": 0.931
+          },
+          "clothing": {
+            "covered": 12,
+            "total": 12,
+            "ratio": 1.0
+          },
+          "colors": {
+            "covered": 10,
+            "total": 10,
+            "ratio": 1.0
+          },
+          "food": {
+            "covered": 27,
+            "total": 27,
+            "ratio": 1.0
+          },
+          "kinship": {
+            "covered": 16,
+            "total": 16,
+            "ratio": 1.0
+          },
+          "languages": {
+            "covered": 30,
+            "total": 30,
+            "ratio": 1.0
+          },
+          "months": {
+            "covered": 12,
+            "total": 12,
+            "ratio": 1.0
+          },
+          "nature": {
+            "covered": 21,
+            "total": 21,
+            "ratio": 1.0
+          },
+          "numbers": {
+            "covered": 0,
+            "total": 10,
+            "ratio": 0.0
+          },
+          "places": {
+            "covered": 28,
+            "total": 28,
+            "ratio": 1.0
+          },
+          "technology": {
+            "covered": 21,
+            "total": 21,
+            "ratio": 1.0
+          },
+          "territories": {
+            "covered": 30,
+            "total": 30,
+            "ratio": 1.0
+          },
+          "time": {
+            "covered": 17,
+            "total": 17,
+            "ratio": 1.0
+          },
+          "transport": {
+            "covered": 9,
+            "total": 9,
+            "ratio": 1.0
+          },
+          "units": {
+            "covered": 20,
+            "total": 20,
+            "ratio": 1.0
+          },
+          "weekdays": {
+            "covered": 7,
+            "total": 7,
+            "ratio": 1.0
+          }
+        }
+      },
+      "it": {
+        "covered": 415,
+        "total": 429,
+        "ratio": 0.9674,
+        "families": {
+          "abstract": {
+            "covered": 38,
+            "total": 39,
+            "ratio": 0.9744
+          },
+          "actions": {
+            "covered": 22,
+            "total": 22,
+            "ratio": 1.0
+          },
+          "animals": {
+            "covered": 28,
+            "total": 29,
+            "ratio": 0.9655
+          },
+          "basic": {
+            "covered": 40,
+            "total": 40,
+            "ratio": 1.0
+          },
+          "body": {
+            "covered": 27,
+            "total": 29,
+            "ratio": 0.931
+          },
+          "clothing": {
+            "covered": 12,
+            "total": 12,
+            "ratio": 1.0
+          },
+          "colors": {
+            "covered": 10,
+            "total": 10,
+            "ratio": 1.0
+          },
+          "food": {
+            "covered": 27,
+            "total": 27,
+            "ratio": 1.0
+          },
+          "kinship": {
+            "covered": 16,
+            "total": 16,
+            "ratio": 1.0
+          },
+          "languages": {
+            "covered": 30,
+            "total": 30,
+            "ratio": 1.0
+          },
+          "months": {
+            "covered": 12,
+            "total": 12,
+            "ratio": 1.0
+          },
+          "nature": {
+            "covered": 21,
+            "total": 21,
+            "ratio": 1.0
+          },
+          "numbers": {
+            "covered": 0,
+            "total": 10,
+            "ratio": 0.0
+          },
+          "places": {
+            "covered": 28,
+            "total": 28,
+            "ratio": 1.0
+          },
+          "technology": {
+            "covered": 21,
+            "total": 21,
+            "ratio": 1.0
+          },
+          "territories": {
+            "covered": 30,
+            "total": 30,
+            "ratio": 1.0
+          },
+          "time": {
+            "covered": 17,
+            "total": 17,
+            "ratio": 1.0
+          },
+          "transport": {
+            "covered": 9,
+            "total": 9,
+            "ratio": 1.0
+          },
+          "units": {
+            "covered": 20,
+            "total": 20,
+            "ratio": 1.0
+          },
+          "weekdays": {
+            "covered": 7,
+            "total": 7,
+            "ratio": 1.0
+          }
+        }
+      },
+      "nl": {
+        "covered": 418,
+        "total": 429,
+        "ratio": 0.9744,
+        "families": {
+          "abstract": {
+            "covered": 39,
+            "total": 39,
+            "ratio": 1.0
+          },
+          "actions": {
+            "covered": 22,
+            "total": 22,
+            "ratio": 1.0
+          },
+          "animals": {
+            "covered": 29,
+            "total": 29,
+            "ratio": 1.0
+          },
+          "basic": {
+            "covered": 40,
+            "total": 40,
+            "ratio": 1.0
+          },
+          "body": {
+            "covered": 28,
+            "total": 29,
+            "ratio": 0.9655
+          },
+          "clothing": {
+            "covered": 12,
+            "total": 12,
+            "ratio": 1.0
+          },
+          "colors": {
+            "covered": 10,
+            "total": 10,
+            "ratio": 1.0
+          },
+          "food": {
+            "covered": 27,
+            "total": 27,
+            "ratio": 1.0
+          },
+          "kinship": {
+            "covered": 16,
+            "total": 16,
+            "ratio": 1.0
+          },
+          "languages": {
+            "covered": 30,
+            "total": 30,
+            "ratio": 1.0
+          },
+          "months": {
+            "covered": 12,
+            "total": 12,
+            "ratio": 1.0
+          },
+          "nature": {
+            "covered": 21,
+            "total": 21,
+            "ratio": 1.0
+          },
+          "numbers": {
+            "covered": 0,
+            "total": 10,
+            "ratio": 0.0
+          },
+          "places": {
+            "covered": 28,
+            "total": 28,
+            "ratio": 1.0
+          },
+          "technology": {
+            "covered": 21,
+            "total": 21,
+            "ratio": 1.0
+          },
+          "territories": {
+            "covered": 30,
+            "total": 30,
+            "ratio": 1.0
+          },
+          "time": {
+            "covered": 17,
+            "total": 17,
+            "ratio": 1.0
+          },
+          "transport": {
+            "covered": 9,
+            "total": 9,
+            "ratio": 1.0
+          },
+          "units": {
+            "covered": 20,
+            "total": 20,
+            "ratio": 1.0
+          },
+          "weekdays": {
+            "covered": 7,
+            "total": 7,
+            "ratio": 1.0
+          }
+        }
+      },
+      "pl": {
+        "covered": 413,
+        "total": 429,
+        "ratio": 0.9627,
+        "families": {
+          "abstract": {
+            "covered": 38,
+            "total": 39,
+            "ratio": 0.9744
+          },
+          "actions": {
+            "covered": 22,
+            "total": 22,
+            "ratio": 1.0
+          },
+          "animals": {
+            "covered": 26,
+            "total": 29,
+            "ratio": 0.8966
+          },
+          "basic": {
+            "covered": 40,
+            "total": 40,
+            "ratio": 1.0
+          },
+          "body": {
+            "covered": 27,
+            "total": 29,
+            "ratio": 0.931
+          },
+          "clothing": {
+            "covered": 12,
+            "total": 12,
+            "ratio": 1.0
+          },
+          "colors": {
+            "covered": 10,
+            "total": 10,
+            "ratio": 1.0
+          },
+          "food": {
+            "covered": 27,
+            "total": 27,
+            "ratio": 1.0
+          },
+          "kinship": {
+            "covered": 16,
+            "total": 16,
+            "ratio": 1.0
+          },
+          "languages": {
+            "covered": 30,
+            "total": 30,
+            "ratio": 1.0
+          },
+          "months": {
+            "covered": 12,
+            "total": 12,
+            "ratio": 1.0
+          },
+          "nature": {
+            "covered": 21,
+            "total": 21,
+            "ratio": 1.0
+          },
+          "numbers": {
+            "covered": 0,
+            "total": 10,
+            "ratio": 0.0
+          },
+          "places": {
+            "covered": 28,
+            "total": 28,
+            "ratio": 1.0
+          },
+          "technology": {
+            "covered": 21,
+            "total": 21,
+            "ratio": 1.0
+          },
+          "territories": {
+            "covered": 30,
+            "total": 30,
+            "ratio": 1.0
+          },
+          "time": {
+            "covered": 17,
+            "total": 17,
+            "ratio": 1.0
+          },
+          "transport": {
+            "covered": 9,
+            "total": 9,
+            "ratio": 1.0
+          },
+          "units": {
+            "covered": 20,
+            "total": 20,
+            "ratio": 1.0
+          },
+          "weekdays": {
+            "covered": 7,
+            "total": 7,
+            "ratio": 1.0
+          }
+        }
+      },
+      "tr": {
+        "covered": 412,
+        "total": 429,
+        "ratio": 0.9604,
+        "families": {
+          "abstract": {
+            "covered": 39,
+            "total": 39,
+            "ratio": 1.0
+          },
+          "actions": {
+            "covered": 21,
+            "total": 22,
+            "ratio": 0.9545
+          },
+          "animals": {
+            "covered": 26,
+            "total": 29,
+            "ratio": 0.8966
+          },
+          "basic": {
+            "covered": 40,
+            "total": 40,
+            "ratio": 1.0
+          },
+          "body": {
+            "covered": 27,
+            "total": 29,
+            "ratio": 0.931
+          },
+          "clothing": {
+            "covered": 12,
+            "total": 12,
+            "ratio": 1.0
+          },
+          "colors": {
+            "covered": 10,
+            "total": 10,
+            "ratio": 1.0
+          },
+          "food": {
+            "covered": 27,
+            "total": 27,
+            "ratio": 1.0
+          },
+          "kinship": {
+            "covered": 16,
+            "total": 16,
+            "ratio": 1.0
+          },
+          "languages": {
+            "covered": 30,
+            "total": 30,
+            "ratio": 1.0
+          },
+          "months": {
+            "covered": 12,
+            "total": 12,
+            "ratio": 1.0
+          },
+          "nature": {
+            "covered": 21,
+            "total": 21,
+            "ratio": 1.0
+          },
+          "numbers": {
+            "covered": 0,
+            "total": 10,
+            "ratio": 0.0
+          },
+          "places": {
+            "covered": 27,
+            "total": 28,
+            "ratio": 0.9643
+          },
+          "technology": {
+            "covered": 21,
+            "total": 21,
+            "ratio": 1.0
+          },
+          "territories": {
+            "covered": 30,
+            "total": 30,
+            "ratio": 1.0
+          },
+          "time": {
+            "covered": 17,
+            "total": 17,
+            "ratio": 1.0
+          },
+          "transport": {
+            "covered": 9,
+            "total": 9,
+            "ratio": 1.0
+          },
+          "units": {
+            "covered": 20,
+            "total": 20,
+            "ratio": 1.0
+          },
+          "weekdays": {
+            "covered": 7,
+            "total": 7,
+            "ratio": 1.0
+          }
+        }
+      },
+      "sv": {
+        "covered": 413,
+        "total": 429,
+        "ratio": 0.9627,
+        "families": {
+          "abstract": {
+            "covered": 38,
+            "total": 39,
+            "ratio": 0.9744
+          },
+          "actions": {
+            "covered": 22,
+            "total": 22,
+            "ratio": 1.0
+          },
+          "animals": {
+            "covered": 27,
+            "total": 29,
+            "ratio": 0.931
+          },
+          "basic": {
+            "covered": 40,
+            "total": 40,
+            "ratio": 1.0
+          },
+          "body": {
+            "covered": 27,
+            "total": 29,
+            "ratio": 0.931
+          },
+          "clothing": {
+            "covered": 12,
+            "total": 12,
+            "ratio": 1.0
+          },
+          "colors": {
+            "covered": 10,
+            "total": 10,
+            "ratio": 1.0
+          },
+          "food": {
+            "covered": 26,
+            "total": 27,
+            "ratio": 0.963
+          },
+          "kinship": {
+            "covered": 16,
+            "total": 16,
+            "ratio": 1.0
+          },
+          "languages": {
+            "covered": 30,
+            "total": 30,
+            "ratio": 1.0
+          },
+          "months": {
+            "covered": 12,
+            "total": 12,
+            "ratio": 1.0
+          },
+          "nature": {
+            "covered": 21,
+            "total": 21,
+            "ratio": 1.0
+          },
+          "numbers": {
+            "covered": 0,
+            "total": 10,
+            "ratio": 0.0
+          },
+          "places": {
+            "covered": 28,
+            "total": 28,
+            "ratio": 1.0
+          },
+          "technology": {
+            "covered": 21,
+            "total": 21,
+            "ratio": 1.0
+          },
+          "territories": {
+            "covered": 30,
+            "total": 30,
+            "ratio": 1.0
+          },
+          "time": {
+            "covered": 17,
+            "total": 17,
+            "ratio": 1.0
+          },
+          "transport": {
+            "covered": 9,
+            "total": 9,
+            "ratio": 1.0
+          },
+          "units": {
+            "covered": 20,
+            "total": 20,
+            "ratio": 1.0
+          },
+          "weekdays": {
+            "covered": 7,
+            "total": 7,
+            "ratio": 1.0
+          }
+        }
+      },
+      "da": {
+        "covered": 414,
+        "total": 429,
+        "ratio": 0.965,
+        "families": {
+          "abstract": {
+            "covered": 38,
+            "total": 39,
+            "ratio": 0.9744
+          },
+          "actions": {
+            "covered": 22,
+            "total": 22,
+            "ratio": 1.0
+          },
+          "animals": {
+            "covered": 28,
+            "total": 29,
+            "ratio": 0.9655
+          },
+          "basic": {
+            "covered": 40,
+            "total": 40,
+            "ratio": 1.0
+          },
+          "body": {
+            "covered": 27,
+            "total": 29,
+            "ratio": 0.931
+          },
+          "clothing": {
+            "covered": 12,
+            "total": 12,
+            "ratio": 1.0
+          },
+          "colors": {
+            "covered": 10,
+            "total": 10,
+            "ratio": 1.0
+          },
+          "food": {
+            "covered": 27,
+            "total": 27,
+            "ratio": 1.0
+          },
+          "kinship": {
+            "covered": 16,
+            "total": 16,
+            "ratio": 1.0
+          },
+          "languages": {
+            "covered": 30,
+            "total": 30,
+            "ratio": 1.0
+          },
+          "months": {
+            "covered": 12,
+            "total": 12,
+            "ratio": 1.0
+          },
+          "nature": {
+            "covered": 21,
+            "total": 21,
+            "ratio": 1.0
+          },
+          "numbers": {
+            "covered": 0,
+            "total": 10,
+            "ratio": 0.0
+          },
+          "places": {
+            "covered": 27,
+            "total": 28,
+            "ratio": 0.9643
+          },
+          "technology": {
+            "covered": 21,
+            "total": 21,
+            "ratio": 1.0
+          },
+          "territories": {
+            "covered": 30,
+            "total": 30,
+            "ratio": 1.0
+          },
+          "time": {
+            "covered": 17,
+            "total": 17,
+            "ratio": 1.0
+          },
+          "transport": {
+            "covered": 9,
+            "total": 9,
+            "ratio": 1.0
+          },
+          "units": {
+            "covered": 20,
+            "total": 20,
+            "ratio": 1.0
+          },
+          "weekdays": {
+            "covered": 7,
+            "total": 7,
+            "ratio": 1.0
+          }
+        }
+      },
+      "fi": {
+        "covered": 413,
+        "total": 429,
+        "ratio": 0.9627,
+        "families": {
+          "abstract": {
+            "covered": 38,
+            "total": 39,
+            "ratio": 0.9744
+          },
+          "actions": {
+            "covered": 22,
+            "total": 22,
+            "ratio": 1.0
+          },
+          "animals": {
+            "covered": 27,
+            "total": 29,
+            "ratio": 0.931
+          },
+          "basic": {
+            "covered": 40,
+            "total": 40,
+            "ratio": 1.0
+          },
+          "body": {
+            "covered": 27,
+            "total": 29,
+            "ratio": 0.931
+          },
+          "clothing": {
+            "covered": 12,
+            "total": 12,
+            "ratio": 1.0
+          },
+          "colors": {
+            "covered": 10,
+            "total": 10,
+            "ratio": 1.0
+          },
+          "food": {
+            "covered": 26,
+            "total": 27,
+            "ratio": 0.963
+          },
+          "kinship": {
+            "covered": 16,
+            "total": 16,
+            "ratio": 1.0
+          },
+          "languages": {
+            "covered": 30,
+            "total": 30,
+            "ratio": 1.0
+          },
+          "months": {
+            "covered": 12,
+            "total": 12,
+            "ratio": 1.0
+          },
+          "nature": {
+            "covered": 21,
+            "total": 21,
+            "ratio": 1.0
+          },
+          "numbers": {
+            "covered": 0,
+            "total": 10,
+            "ratio": 0.0
+          },
+          "places": {
+            "covered": 28,
+            "total": 28,
+            "ratio": 1.0
+          },
+          "technology": {
+            "covered": 21,
+            "total": 21,
+            "ratio": 1.0
+          },
+          "territories": {
+            "covered": 30,
+            "total": 30,
+            "ratio": 1.0
+          },
+          "time": {
+            "covered": 17,
+            "total": 17,
+            "ratio": 1.0
+          },
+          "transport": {
+            "covered": 9,
+            "total": 9,
+            "ratio": 1.0
+          },
+          "units": {
+            "covered": 20,
+            "total": 20,
+            "ratio": 1.0
+          },
+          "weekdays": {
+            "covered": 7,
+            "total": 7,
+            "ratio": 1.0
+          }
+        }
+      },
+      "el": {
+        "covered": 402,
+        "total": 429,
+        "ratio": 0.9371,
+        "families": {
+          "abstract": {
+            "covered": 36,
+            "total": 39,
+            "ratio": 0.9231
+          },
+          "actions": {
+            "covered": 19,
+            "total": 22,
+            "ratio": 0.8636
+          },
+          "animals": {
+            "covered": 26,
+            "total": 29,
+            "ratio": 0.8966
+          },
+          "basic": {
+            "covered": 39,
+            "total": 40,
+            "ratio": 0.975
+          },
+          "body": {
+            "covered": 25,
+            "total": 29,
+            "ratio": 0.8621
+          },
+          "clothing": {
+            "covered": 11,
+            "total": 12,
+            "ratio": 0.9167
+          },
+          "colors": {
+            "covered": 10,
+            "total": 10,
+            "ratio": 1.0
+          },
+          "food": {
+            "covered": 27,
+            "total": 27,
+            "ratio": 1.0
+          },
+          "kinship": {
+            "covered": 15,
+            "total": 16,
+            "ratio": 0.9375
+          },
+          "languages": {
+            "covered": 30,
+            "total": 30,
+            "ratio": 1.0
+          },
+          "months": {
+            "covered": 12,
+            "total": 12,
+            "ratio": 1.0
+          },
+          "nature": {
+            "covered": 21,
+            "total": 21,
+            "ratio": 1.0
+          },
+          "numbers": {
+            "covered": 0,
+            "total": 10,
+            "ratio": 0.0
+          },
+          "places": {
+            "covered": 27,
+            "total": 28,
+            "ratio": 0.9643
+          },
+          "technology": {
+            "covered": 21,
+            "total": 21,
+            "ratio": 1.0
+          },
+          "territories": {
+            "covered": 30,
+            "total": 30,
+            "ratio": 1.0
+          },
+          "time": {
+            "covered": 17,
+            "total": 17,
+            "ratio": 1.0
+          },
+          "transport": {
+            "covered": 9,
+            "total": 9,
+            "ratio": 1.0
+          },
+          "units": {
+            "covered": 20,
+            "total": 20,
+            "ratio": 1.0
+          },
+          "weekdays": {
+            "covered": 7,
+            "total": 7,
+            "ratio": 1.0
+          }
+        }
+      },
+      "he": {
+        "covered": 413,
+        "total": 429,
+        "ratio": 0.9627,
+        "families": {
+          "abstract": {
+            "covered": 39,
+            "total": 39,
+            "ratio": 1.0
+          },
+          "actions": {
+            "covered": 22,
+            "total": 22,
+            "ratio": 1.0
+          },
+          "animals": {
+            "covered": 26,
+            "total": 29,
+            "ratio": 0.8966
+          },
+          "basic": {
+            "covered": 40,
+            "total": 40,
+            "ratio": 1.0
+          },
+          "body": {
+            "covered": 27,
+            "total": 29,
+            "ratio": 0.931
+          },
+          "clothing": {
+            "covered": 12,
+            "total": 12,
+            "ratio": 1.0
+          },
+          "colors": {
+            "covered": 10,
+            "total": 10,
+            "ratio": 1.0
+          },
+          "food": {
+            "covered": 27,
+            "total": 27,
+            "ratio": 1.0
+          },
+          "kinship": {
+            "covered": 16,
+            "total": 16,
+            "ratio": 1.0
+          },
+          "languages": {
+            "covered": 30,
+            "total": 30,
+            "ratio": 1.0
+          },
+          "months": {
+            "covered": 12,
+            "total": 12,
+            "ratio": 1.0
+          },
+          "nature": {
+            "covered": 21,
+            "total": 21,
+            "ratio": 1.0
+          },
+          "numbers": {
+            "covered": 0,
+            "total": 10,
+            "ratio": 0.0
+          },
+          "places": {
+            "covered": 27,
+            "total": 28,
+            "ratio": 0.9643
+          },
+          "technology": {
+            "covered": 21,
+            "total": 21,
+            "ratio": 1.0
+          },
+          "territories": {
+            "covered": 30,
+            "total": 30,
+            "ratio": 1.0
+          },
+          "time": {
+            "covered": 17,
+            "total": 17,
+            "ratio": 1.0
+          },
+          "transport": {
+            "covered": 9,
+            "total": 9,
+            "ratio": 1.0
+          },
+          "units": {
+            "covered": 20,
+            "total": 20,
+            "ratio": 1.0
+          },
+          "weekdays": {
+            "covered": 7,
+            "total": 7,
+            "ratio": 1.0
+          }
+        }
+      },
+      "fa": {
+        "covered": 415,
+        "total": 429,
+        "ratio": 0.9674,
+        "families": {
+          "abstract": {
+            "covered": 39,
+            "total": 39,
+            "ratio": 1.0
+          },
+          "actions": {
+            "covered": 22,
+            "total": 22,
+            "ratio": 1.0
+          },
+          "animals": {
+            "covered": 28,
+            "total": 29,
+            "ratio": 0.9655
+          },
+          "basic": {
+            "covered": 40,
+            "total": 40,
+            "ratio": 1.0
+          },
+          "body": {
+            "covered": 27,
+            "total": 29,
+            "ratio": 0.931
+          },
+          "clothing": {
+            "covered": 12,
+            "total": 12,
+            "ratio": 1.0
+          },
+          "colors": {
+            "covered": 10,
+            "total": 10,
+            "ratio": 1.0
+          },
+          "food": {
+            "covered": 27,
+            "total": 27,
+            "ratio": 1.0
+          },
+          "kinship": {
+            "covered": 16,
+            "total": 16,
+            "ratio": 1.0
+          },
+          "languages": {
+            "covered": 30,
+            "total": 30,
+            "ratio": 1.0
+          },
+          "months": {
+            "covered": 12,
+            "total": 12,
+            "ratio": 1.0
+          },
+          "nature": {
+            "covered": 21,
+            "total": 21,
+            "ratio": 1.0
+          },
+          "numbers": {
+            "covered": 0,
+            "total": 10,
+            "ratio": 0.0
+          },
+          "places": {
+            "covered": 27,
+            "total": 28,
+            "ratio": 0.9643
+          },
+          "technology": {
+            "covered": 21,
+            "total": 21,
+            "ratio": 1.0
+          },
+          "territories": {
+            "covered": 30,
+            "total": 30,
+            "ratio": 1.0
+          },
+          "time": {
+            "covered": 17,
+            "total": 17,
+            "ratio": 1.0
+          },
+          "transport": {
+            "covered": 9,
+            "total": 9,
+            "ratio": 1.0
+          },
+          "units": {
+            "covered": 20,
+            "total": 20,
+            "ratio": 1.0
+          },
+          "weekdays": {
+            "covered": 7,
+            "total": 7,
+            "ratio": 1.0
+          }
+        }
+      },
+      "ur": {
+        "covered": 389,
+        "total": 429,
+        "ratio": 0.9068,
+        "families": {
+          "abstract": {
+            "covered": 37,
+            "total": 39,
+            "ratio": 0.9487
+          },
+          "actions": {
+            "covered": 15,
+            "total": 22,
+            "ratio": 0.6818
+          },
+          "animals": {
+            "covered": 26,
+            "total": 29,
+            "ratio": 0.8966
+          },
+          "basic": {
+            "covered": 38,
+            "total": 40,
+            "ratio": 0.95
+          },
+          "body": {
+            "covered": 27,
+            "total": 29,
+            "ratio": 0.931
+          },
+          "clothing": {
+            "covered": 9,
+            "total": 12,
+            "ratio": 0.75
+          },
+          "colors": {
+            "covered": 10,
+            "total": 10,
+            "ratio": 1.0
+          },
+          "food": {
+            "covered": 26,
+            "total": 27,
+            "ratio": 0.963
+          },
+          "kinship": {
+            "covered": 16,
+            "total": 16,
+            "ratio": 1.0
+          },
+          "languages": {
+            "covered": 30,
+            "total": 30,
+            "ratio": 1.0
+          },
+          "months": {
+            "covered": 12,
+            "total": 12,
+            "ratio": 1.0
+          },
+          "nature": {
+            "covered": 19,
+            "total": 21,
+            "ratio": 0.9048
+          },
+          "numbers": {
+            "covered": 0,
+            "total": 10,
+            "ratio": 0.0
+          },
+          "places": {
+            "covered": 25,
+            "total": 28,
+            "ratio": 0.8929
+          },
+          "technology": {
+            "covered": 16,
+            "total": 21,
+            "ratio": 0.7619
+          },
+          "territories": {
+            "covered": 30,
+            "total": 30,
+            "ratio": 1.0
+          },
+          "time": {
+            "covered": 17,
+            "total": 17,
+            "ratio": 1.0
+          },
+          "transport": {
+            "covered": 9,
+            "total": 9,
+            "ratio": 1.0
+          },
+          "units": {
+            "covered": 20,
+            "total": 20,
+            "ratio": 1.0
+          },
+          "weekdays": {
+            "covered": 7,
+            "total": 7,
+            "ratio": 1.0
+          }
+        }
+      },
+      "th": {
+        "covered": 406,
+        "total": 429,
+        "ratio": 0.9464,
+        "families": {
+          "abstract": {
+            "covered": 36,
+            "total": 39,
+            "ratio": 0.9231
+          },
+          "actions": {
+            "covered": 22,
+            "total": 22,
+            "ratio": 1.0
+          },
+          "animals": {
+            "covered": 25,
+            "total": 29,
+            "ratio": 0.8621
+          },
+          "basic": {
+            "covered": 39,
+            "total": 40,
+            "ratio": 0.975
+          },
+          "body": {
+            "covered": 28,
+            "total": 29,
+            "ratio": 0.9655
+          },
+          "clothing": {
+            "covered": 12,
+            "total": 12,
+            "ratio": 1.0
+          },
+          "colors": {
+            "covered": 10,
+            "total": 10,
+            "ratio": 1.0
+          },
+          "food": {
+            "covered": 27,
+            "total": 27,
+            "ratio": 1.0
+          },
+          "kinship": {
+            "covered": 15,
+            "total": 16,
+            "ratio": 0.9375
+          },
+          "languages": {
+            "covered": 30,
+            "total": 30,
+            "ratio": 1.0
+          },
+          "months": {
+            "covered": 12,
+            "total": 12,
+            "ratio": 1.0
+          },
+          "nature": {
+            "covered": 20,
+            "total": 21,
+            "ratio": 0.9524
+          },
+          "numbers": {
+            "covered": 0,
+            "total": 10,
+            "ratio": 0.0
+          },
+          "places": {
+            "covered": 26,
+            "total": 28,
+            "ratio": 0.9286
+          },
+          "technology": {
+            "covered": 21,
+            "total": 21,
+            "ratio": 1.0
+          },
+          "territories": {
+            "covered": 30,
+            "total": 30,
+            "ratio": 1.0
+          },
+          "time": {
+            "covered": 17,
+            "total": 17,
+            "ratio": 1.0
+          },
+          "transport": {
+            "covered": 9,
+            "total": 9,
+            "ratio": 1.0
+          },
+          "units": {
+            "covered": 20,
+            "total": 20,
+            "ratio": 1.0
+          },
+          "weekdays": {
+            "covered": 7,
+            "total": 7,
+            "ratio": 1.0
+          }
+        }
+      },
+      "vi": {
+        "covered": 413,
+        "total": 429,
+        "ratio": 0.9627,
+        "families": {
+          "abstract": {
+            "covered": 39,
+            "total": 39,
+            "ratio": 1.0
+          },
+          "actions": {
+            "covered": 22,
+            "total": 22,
+            "ratio": 1.0
+          },
+          "animals": {
+            "covered": 27,
+            "total": 29,
+            "ratio": 0.931
+          },
+          "basic": {
+            "covered": 39,
+            "total": 40,
+            "ratio": 0.975
+          },
+          "body": {
+            "covered": 27,
+            "total": 29,
+            "ratio": 0.931
+          },
+          "clothing": {
+            "covered": 12,
+            "total": 12,
+            "ratio": 1.0
+          },
+          "colors": {
+            "covered": 10,
+            "total": 10,
+            "ratio": 1.0
+          },
+          "food": {
+            "covered": 27,
+            "total": 27,
+            "ratio": 1.0
+          },
+          "kinship": {
+            "covered": 16,
+            "total": 16,
+            "ratio": 1.0
+          },
+          "languages": {
+            "covered": 30,
+            "total": 30,
+            "ratio": 1.0
+          },
+          "months": {
+            "covered": 12,
+            "total": 12,
+            "ratio": 1.0
+          },
+          "nature": {
+            "covered": 21,
+            "total": 21,
+            "ratio": 1.0
+          },
+          "numbers": {
+            "covered": 0,
+            "total": 10,
+            "ratio": 0.0
+          },
+          "places": {
+            "covered": 27,
+            "total": 28,
+            "ratio": 0.9643
+          },
+          "technology": {
+            "covered": 21,
+            "total": 21,
+            "ratio": 1.0
+          },
+          "territories": {
+            "covered": 30,
+            "total": 30,
+            "ratio": 1.0
+          },
+          "time": {
+            "covered": 17,
+            "total": 17,
+            "ratio": 1.0
+          },
+          "transport": {
+            "covered": 9,
+            "total": 9,
+            "ratio": 1.0
+          },
+          "units": {
+            "covered": 20,
+            "total": 20,
+            "ratio": 1.0
+          },
+          "weekdays": {
+            "covered": 7,
+            "total": 7,
+            "ratio": 1.0
+          }
+        }
+      },
+      "id": {
+        "covered": 411,
+        "total": 429,
+        "ratio": 0.958,
+        "families": {
+          "abstract": {
+            "covered": 37,
+            "total": 39,
+            "ratio": 0.9487
+          },
+          "actions": {
+            "covered": 22,
+            "total": 22,
+            "ratio": 1.0
+          },
+          "animals": {
+            "covered": 28,
+            "total": 29,
+            "ratio": 0.9655
+          },
+          "basic": {
+            "covered": 39,
+            "total": 40,
+            "ratio": 0.975
+          },
+          "body": {
+            "covered": 27,
+            "total": 29,
+            "ratio": 0.931
+          },
+          "clothing": {
+            "covered": 12,
+            "total": 12,
+            "ratio": 1.0
+          },
+          "colors": {
+            "covered": 10,
+            "total": 10,
+            "ratio": 1.0
+          },
+          "food": {
+            "covered": 27,
+            "total": 27,
+            "ratio": 1.0
+          },
+          "kinship": {
+            "covered": 15,
+            "total": 16,
+            "ratio": 0.9375
+          },
+          "languages": {
+            "covered": 30,
+            "total": 30,
+            "ratio": 1.0
+          },
+          "months": {
+            "covered": 12,
+            "total": 12,
+            "ratio": 1.0
+          },
+          "nature": {
+            "covered": 21,
+            "total": 21,
+            "ratio": 1.0
+          },
+          "numbers": {
+            "covered": 0,
+            "total": 10,
+            "ratio": 0.0
+          },
+          "places": {
+            "covered": 28,
+            "total": 28,
+            "ratio": 1.0
+          },
+          "technology": {
+            "covered": 20,
+            "total": 21,
+            "ratio": 0.9524
+          },
+          "territories": {
+            "covered": 30,
+            "total": 30,
+            "ratio": 1.0
+          },
+          "time": {
+            "covered": 17,
+            "total": 17,
+            "ratio": 1.0
+          },
+          "transport": {
+            "covered": 9,
+            "total": 9,
+            "ratio": 1.0
+          },
+          "units": {
+            "covered": 20,
+            "total": 20,
+            "ratio": 1.0
+          },
+          "weekdays": {
+            "covered": 7,
+            "total": 7,
+            "ratio": 1.0
+          }
+        }
+      },
+      "ms": {
+        "covered": 405,
+        "total": 429,
+        "ratio": 0.9441,
+        "families": {
+          "abstract": {
+            "covered": 36,
+            "total": 39,
+            "ratio": 0.9231
+          },
+          "actions": {
+            "covered": 21,
+            "total": 22,
+            "ratio": 0.9545
+          },
+          "animals": {
+            "covered": 26,
+            "total": 29,
+            "ratio": 0.8966
+          },
+          "basic": {
+            "covered": 39,
+            "total": 40,
+            "ratio": 0.975
+          },
+          "body": {
+            "covered": 28,
+            "total": 29,
+            "ratio": 0.9655
+          },
+          "clothing": {
+            "covered": 10,
+            "total": 12,
+            "ratio": 0.8333
+          },
+          "colors": {
+            "covered": 10,
+            "total": 10,
+            "ratio": 1.0
+          },
+          "food": {
+            "covered": 27,
+            "total": 27,
+            "ratio": 1.0
+          },
+          "kinship": {
+            "covered": 15,
+            "total": 16,
+            "ratio": 0.9375
+          },
+          "languages": {
+            "covered": 30,
+            "total": 30,
+            "ratio": 1.0
+          },
+          "months": {
+            "covered": 12,
+            "total": 12,
+            "ratio": 1.0
+          },
+          "nature": {
+            "covered": 20,
+            "total": 21,
+            "ratio": 0.9524
+          },
+          "numbers": {
+            "covered": 0,
+            "total": 10,
+            "ratio": 0.0
+          },
+          "places": {
+            "covered": 27,
+            "total": 28,
+            "ratio": 0.9643
+          },
+          "technology": {
+            "covered": 21,
+            "total": 21,
+            "ratio": 1.0
+          },
+          "territories": {
+            "covered": 30,
+            "total": 30,
+            "ratio": 1.0
+          },
+          "time": {
+            "covered": 17,
+            "total": 17,
+            "ratio": 1.0
+          },
+          "transport": {
+            "covered": 9,
+            "total": 9,
+            "ratio": 1.0
+          },
+          "units": {
+            "covered": 20,
+            "total": 20,
+            "ratio": 1.0
+          },
+          "weekdays": {
+            "covered": 7,
+            "total": 7,
+            "ratio": 1.0
+          }
+        }
+      },
+      "cs": {
+        "covered": 417,
+        "total": 429,
+        "ratio": 0.972,
+        "families": {
+          "abstract": {
+            "covered": 39,
+            "total": 39,
+            "ratio": 1.0
+          },
+          "actions": {
+            "covered": 22,
+            "total": 22,
+            "ratio": 1.0
+          },
+          "animals": {
+            "covered": 28,
+            "total": 29,
+            "ratio": 0.9655
+          },
+          "basic": {
+            "covered": 40,
+            "total": 40,
+            "ratio": 1.0
+          },
+          "body": {
+            "covered": 28,
+            "total": 29,
+            "ratio": 0.9655
+          },
+          "clothing": {
+            "covered": 12,
+            "total": 12,
+            "ratio": 1.0
+          },
+          "colors": {
+            "covered": 10,
+            "total": 10,
+            "ratio": 1.0
+          },
+          "food": {
+            "covered": 27,
+            "total": 27,
+            "ratio": 1.0
+          },
+          "kinship": {
+            "covered": 16,
+            "total": 16,
+            "ratio": 1.0
+          },
+          "languages": {
+            "covered": 30,
+            "total": 30,
+            "ratio": 1.0
+          },
+          "months": {
+            "covered": 12,
+            "total": 12,
+            "ratio": 1.0
+          },
+          "nature": {
+            "covered": 21,
+            "total": 21,
+            "ratio": 1.0
+          },
+          "numbers": {
+            "covered": 0,
+            "total": 10,
+            "ratio": 0.0
+          },
+          "places": {
+            "covered": 28,
+            "total": 28,
+            "ratio": 1.0
+          },
+          "technology": {
+            "covered": 21,
+            "total": 21,
+            "ratio": 1.0
+          },
+          "territories": {
+            "covered": 30,
+            "total": 30,
+            "ratio": 1.0
+          },
+          "time": {
+            "covered": 17,
+            "total": 17,
+            "ratio": 1.0
+          },
+          "transport": {
+            "covered": 9,
+            "total": 9,
+            "ratio": 1.0
+          },
+          "units": {
+            "covered": 20,
+            "total": 20,
+            "ratio": 1.0
+          },
+          "weekdays": {
+            "covered": 7,
+            "total": 7,
+            "ratio": 1.0
+          }
+        }
+      },
+      "ro": {
+        "covered": 406,
+        "total": 429,
+        "ratio": 0.9464,
+        "families": {
+          "abstract": {
+            "covered": 38,
+            "total": 39,
+            "ratio": 0.9744
+          },
+          "actions": {
+            "covered": 20,
+            "total": 22,
+            "ratio": 0.9091
+          },
+          "animals": {
+            "covered": 24,
+            "total": 29,
+            "ratio": 0.8276
+          },
+          "basic": {
+            "covered": 39,
+            "total": 40,
+            "ratio": 0.975
+          },
+          "body": {
+            "covered": 28,
+            "total": 29,
+            "ratio": 0.9655
+          },
+          "clothing": {
+            "covered": 11,
+            "total": 12,
+            "ratio": 0.9167
+          },
+          "colors": {
+            "covered": 10,
+            "total": 10,
+            "ratio": 1.0
+          },
+          "food": {
+            "covered": 27,
+            "total": 27,
+            "ratio": 1.0
+          },
+          "kinship": {
+            "covered": 16,
+            "total": 16,
+            "ratio": 1.0
+          },
+          "languages": {
+            "covered": 30,
+            "total": 30,
+            "ratio": 1.0
+          },
+          "months": {
+            "covered": 12,
+            "total": 12,
+            "ratio": 1.0
+          },
+          "nature": {
+            "covered": 21,
+            "total": 21,
+            "ratio": 1.0
+          },
+          "numbers": {
+            "covered": 0,
+            "total": 10,
+            "ratio": 0.0
+          },
+          "places": {
+            "covered": 27,
+            "total": 28,
+            "ratio": 0.9643
+          },
+          "technology": {
+            "covered": 20,
+            "total": 21,
+            "ratio": 0.9524
+          },
+          "territories": {
+            "covered": 30,
+            "total": 30,
+            "ratio": 1.0
+          },
+          "time": {
+            "covered": 17,
+            "total": 17,
+            "ratio": 1.0
+          },
+          "transport": {
+            "covered": 9,
+            "total": 9,
+            "ratio": 1.0
+          },
+          "units": {
+            "covered": 20,
+            "total": 20,
+            "ratio": 1.0
+          },
+          "weekdays": {
+            "covered": 7,
+            "total": 7,
+            "ratio": 1.0
+          }
+        }
+      },
+      "hu": {
+        "covered": 417,
+        "total": 429,
+        "ratio": 0.972,
+        "families": {
+          "abstract": {
+            "covered": 38,
+            "total": 39,
+            "ratio": 0.9744
+          },
+          "actions": {
+            "covered": 22,
+            "total": 22,
+            "ratio": 1.0
+          },
+          "animals": {
+            "covered": 28,
+            "total": 29,
+            "ratio": 0.9655
+          },
+          "basic": {
+            "covered": 40,
+            "total": 40,
+            "ratio": 1.0
+          },
+          "body": {
+            "covered": 29,
+            "total": 29,
+            "ratio": 1.0
+          },
+          "clothing": {
+            "covered": 12,
+            "total": 12,
+            "ratio": 1.0
+          },
+          "colors": {
+            "covered": 10,
+            "total": 10,
+            "ratio": 1.0
+          },
+          "food": {
+            "covered": 27,
+            "total": 27,
+            "ratio": 1.0
+          },
+          "kinship": {
+            "covered": 16,
+            "total": 16,
+            "ratio": 1.0
+          },
+          "languages": {
+            "covered": 30,
+            "total": 30,
+            "ratio": 1.0
+          },
+          "months": {
+            "covered": 12,
+            "total": 12,
+            "ratio": 1.0
+          },
+          "nature": {
+            "covered": 21,
+            "total": 21,
+            "ratio": 1.0
+          },
+          "numbers": {
+            "covered": 0,
+            "total": 10,
+            "ratio": 0.0
+          },
+          "places": {
+            "covered": 28,
+            "total": 28,
+            "ratio": 1.0
+          },
+          "technology": {
+            "covered": 21,
+            "total": 21,
+            "ratio": 1.0
+          },
+          "territories": {
+            "covered": 30,
+            "total": 30,
+            "ratio": 1.0
+          },
+          "time": {
+            "covered": 17,
+            "total": 17,
+            "ratio": 1.0
+          },
+          "transport": {
+            "covered": 9,
+            "total": 9,
+            "ratio": 1.0
+          },
+          "units": {
+            "covered": 20,
+            "total": 20,
+            "ratio": 1.0
+          },
+          "weekdays": {
+            "covered": 7,
+            "total": 7,
+            "ratio": 1.0
+          }
+        }
+      },
+      "uk": {
+        "covered": 412,
+        "total": 429,
+        "ratio": 0.9604,
+        "families": {
+          "abstract": {
+            "covered": 38,
+            "total": 39,
+            "ratio": 0.9744
+          },
+          "actions": {
+            "covered": 21,
+            "total": 22,
+            "ratio": 0.9545
+          },
+          "animals": {
+            "covered": 27,
+            "total": 29,
+            "ratio": 0.931
+          },
+          "basic": {
+            "covered": 40,
+            "total": 40,
+            "ratio": 1.0
+          },
+          "body": {
+            "covered": 27,
+            "total": 29,
+            "ratio": 0.931
+          },
+          "clothing": {
+            "covered": 12,
+            "total": 12,
+            "ratio": 1.0
+          },
+          "colors": {
+            "covered": 10,
+            "total": 10,
+            "ratio": 1.0
+          },
+          "food": {
+            "covered": 27,
+            "total": 27,
+            "ratio": 1.0
+          },
+          "kinship": {
+            "covered": 16,
+            "total": 16,
+            "ratio": 1.0
+          },
+          "languages": {
+            "covered": 30,
+            "total": 30,
+            "ratio": 1.0
+          },
+          "months": {
+            "covered": 12,
+            "total": 12,
+            "ratio": 1.0
+          },
+          "nature": {
+            "covered": 21,
+            "total": 21,
+            "ratio": 1.0
+          },
+          "numbers": {
+            "covered": 0,
+            "total": 10,
+            "ratio": 0.0
+          },
+          "places": {
+            "covered": 27,
+            "total": 28,
+            "ratio": 0.9643
+          },
+          "technology": {
+            "covered": 21,
+            "total": 21,
+            "ratio": 1.0
+          },
+          "territories": {
+            "covered": 30,
+            "total": 30,
+            "ratio": 1.0
+          },
+          "time": {
+            "covered": 17,
+            "total": 17,
+            "ratio": 1.0
+          },
+          "transport": {
+            "covered": 9,
+            "total": 9,
+            "ratio": 1.0
+          },
+          "units": {
+            "covered": 20,
+            "total": 20,
+            "ratio": 1.0
+          },
+          "weekdays": {
+            "covered": 7,
+            "total": 7,
+            "ratio": 1.0
+          }
+        }
+      }
+    },
+    "ambiguities": [
+      {
+        "lang": "ar",
+        "surface": "أصابع اليد",
+        "concept_ids": [
+          "wd:Q33767",
+          "wd:Q620207"
+        ]
+      },
+      {
+        "lang": "ar",
+        "surface": "أيام",
+        "concept_ids": [
+          "cldr:unit:duration-day",
+          "wd:Q573"
+        ]
+      },
+      {
+        "lang": "ar",
+        "surface": "ابنة",
+        "concept_ids": [
+          "wd:Q177232",
+          "wd:Q308194"
+        ]
+      },
+      {
+        "lang": "ar",
+        "surface": "بقرة",
+        "concept_ids": [
+          "wd:Q11748378",
+          "wd:Q830"
+        ]
+      },
+      {
+        "lang": "ar",
+        "surface": "ثانية",
+        "concept_ids": [
+          "cldr:unit:duration-second",
+          "wd:Q11574"
+        ]
+      },
+      {
+        "lang": "ar",
+        "surface": "دقيقة",
+        "concept_ids": [
+          "cldr:unit:duration-minute",
+          "wd:Q7727"
+        ]
+      },
+      {
+        "lang": "ar",
+        "surface": "ساعة",
+        "concept_ids": [
+          "wd:Q25235",
+          "wd:Q376"
+        ]
+      },
+      {
+        "lang": "cs",
+        "surface": "choť",
+        "concept_ids": [
+          "wd:Q188830",
+          "wd:Q212878"
+        ]
+      },
+      {
+        "lang": "cs",
+        "surface": "hodiny",
+        "concept_ids": [
+          "cldr:unit:duration-hour",
+          "wd:Q376"
+        ]
+      },
+      {
+        "lang": "cs",
+        "surface": "jazyk",
+        "concept_ids": [
+          "wd:Q315",
+          "wd:Q9614"
+        ]
+      },
+      {
+        "lang": "cs",
+        "surface": "kolo",
+        "concept_ids": [
+          "wd:Q11442",
+          "wd:Q446"
+        ]
+      },
+      {
+        "lang": "cs",
+        "surface": "měsíc",
+        "concept_ids": [
+          "wd:Q405",
+          "wd:Q5151"
+        ]
+      },
+      {
+        "lang": "cs",
+        "surface": "noha",
+        "concept_ids": [
+          "wd:Q133105",
+          "wd:Q15807"
+        ]
+      },
+      {
+        "lang": "cs",
+        "surface": "země",
+        "concept_ids": [
+          "wd:Q2",
+          "wd:Q36133",
+          "wd:Q6256"
+        ]
+      },
+      {
+        "lang": "cs",
+        "surface": "řeč",
+        "concept_ids": [
+          "wd:Q315",
+          "wd:Q52946"
+        ]
+      },
+      {
+        "lang": "da",
+        "surface": "ko",
+        "concept_ids": [
+          "wd:Q11748378",
+          "wd:Q830"
+        ]
+      },
+      {
+        "lang": "da",
+        "surface": "landbrug",
+        "concept_ids": [
+          "wd:Q11451",
+          "wd:Q131596"
+        ]
+      },
+      {
+        "lang": "da",
+        "surface": "sang",
+        "concept_ids": [
+          "wd:Q27939",
+          "wd:Q7366"
+        ]
+      },
+      {
+        "lang": "da",
+        "surface": "træ",
+        "concept_ids": [
+          "wd:Q10884",
+          "wd:Q287"
+        ]
+      },
+      {
+        "lang": "de",
+        "surface": "erde",
+        "concept_ids": [
+          "wd:Q2",
+          "wd:Q36133"
+        ]
+      },
+      {
+        "lang": "de",
+        "surface": "gerät",
+        "concept_ids": [
+          "wd:Q11019",
+          "wd:Q39546"
+        ]
+      },
+      {
+        "lang": "de",
+        "surface": "kohle",
+        "concept_ids": [
+          "wd:Q1368",
+          "wd:Q24489"
+        ]
+      },
+      {
+        "lang": "de",
+        "surface": "kuh",
+        "concept_ids": [
+          "wd:Q11748378",
+          "wd:Q830"
+        ]
+      },
+      {
+        "lang": "de",
+        "surface": "maus",
+        "concept_ids": [
+          "wd:Q1368",
+          "wd:Q2751034"
+        ]
+      },
+      {
+        "lang": "de",
+        "surface": "mond",
+        "concept_ids": [
+          "wd:Q405",
+          "wd:Q5151"
+        ]
+      },
+      {
+        "lang": "de",
+        "surface": "orange",
+        "concept_ids": [
+          "seed:color:orange",
+          "wd:Q13191"
+        ]
+      },
+      {
+        "lang": "de",
+        "surface": "see",
+        "concept_ids": [
+          "wd:Q165",
+          "wd:Q23397",
+          "wd:Q9430"
+        ]
+      },
+      {
+        "lang": "de",
+        "surface": "sonne",
+        "concept_ids": [
+          "wd:Q523",
+          "wd:Q525"
+        ]
+      },
+      {
+        "lang": "de",
+        "surface": "strom",
+        "concept_ids": [
+          "wd:Q12725",
+          "wd:Q4022"
+        ]
+      },
+      {
+        "lang": "de",
+        "surface": "tage",
+        "concept_ids": [
+          "cldr:unit:duration-day",
+          "wd:Q573"
+        ]
+      },
+      {
+        "lang": "de",
+        "surface": "vogel",
+        "concept_ids": [
+          "wd:Q197",
+          "wd:Q5113"
+        ]
+      },
+      {
+        "lang": "el",
+        "surface": "βροντή",
+        "concept_ids": [
+          "wd:Q33741",
+          "wd:Q83301"
+        ]
+      },
+      {
+        "lang": "el",
+        "surface": "γλώσσα",
+        "concept_ids": [
+          "wd:Q315",
+          "wd:Q9614"
+        ]
+      },
+      {
+        "lang": "el",
+        "surface": "δρόμοσ",
+        "concept_ids": [
+          "wd:Q105674",
+          "wd:Q34442"
+        ]
+      },
+      {
+        "lang": "el",
+        "surface": "θάλασσα",
+        "concept_ids": [
+          "wd:Q165",
+          "wd:Q9430"
+        ]
+      },
+      {
+        "lang": "el",
+        "surface": "πέτρα",
+        "concept_ids": [
+          "wd:Q22731",
+          "wd:Q8063"
+        ]
+      },
+      {
+        "lang": "el",
+        "surface": "σπίτι",
+        "concept_ids": [
+          "wd:Q3947",
+          "wd:Q7743"
+        ]
+      },
+      {
+        "lang": "en",
+        "surface": "bun",
+        "concept_ids": [
+          "wd:Q7802",
+          "wd:Q9394"
+        ]
+      },
+      {
+        "lang": "en",
+        "surface": "cow",
+        "concept_ids": [
+          "wd:Q11748378",
+          "wd:Q830"
+        ]
+      },
+      {
+        "lang": "en",
+        "surface": "days",
+        "concept_ids": [
+          "cldr:unit:duration-day",
+          "wd:Q573"
+        ]
+      },
+      {
+        "lang": "en",
+        "surface": "earth",
+        "concept_ids": [
+          "wd:Q2",
+          "wd:Q36133"
+        ]
+      },
+      {
+        "lang": "en",
+        "surface": "hours",
+        "concept_ids": [
+          "cldr:unit:duration-hour",
+          "wd:Q25235"
+        ]
+      },
+      {
+        "lang": "en",
+        "surface": "minutes",
+        "concept_ids": [
+          "cldr:unit:duration-minute",
+          "wd:Q7727"
+        ]
+      },
+      {
+        "lang": "en",
+        "surface": "orange",
+        "concept_ids": [
+          "seed:color:orange",
+          "wd:Q13191"
+        ]
+      },
+      {
+        "lang": "en",
+        "surface": "sea",
+        "concept_ids": [
+          "wd:Q165",
+          "wd:Q9430"
+        ]
+      },
+      {
+        "lang": "en",
+        "surface": "seconds",
+        "concept_ids": [
+          "cldr:unit:duration-second",
+          "wd:Q11574"
+        ]
+      },
+      {
+        "lang": "en",
+        "surface": "speech",
+        "concept_ids": [
+          "wd:Q315",
+          "wd:Q52946"
+        ]
+      },
+      {
+        "lang": "en",
+        "surface": "stone",
+        "concept_ids": [
+          "wd:Q22731",
+          "wd:Q8063"
+        ]
+      },
+      {
+        "lang": "en",
+        "surface": "water",
+        "concept_ids": [
+          "wd:Q23392",
+          "wd:Q283"
+        ]
+      },
+      {
+        "lang": "en",
+        "surface": "wood",
+        "concept_ids": [
+          "wd:Q287",
+          "wd:Q4421"
+        ]
+      },
+      {
+        "lang": "es",
+        "surface": "abu",
+        "concept_ids": [
+          "wd:Q9235758",
+          "wd:Q9238344"
+        ]
+      },
+      {
+        "lang": "es",
+        "surface": "abue",
+        "concept_ids": [
+          "wd:Q9235758",
+          "wd:Q9238344"
+        ]
+      },
+      {
+        "lang": "es",
+        "surface": "barco",
+        "concept_ids": [
+          "wd:Q11446",
+          "wd:Q35872"
+        ]
+      },
+      {
+        "lang": "es",
+        "surface": "mar",
+        "concept_ids": [
+          "wd:Q165",
+          "wd:Q9430"
+        ]
+      },
+      {
+        "lang": "es",
+        "surface": "monte",
+        "concept_ids": [
+          "wd:Q4421",
+          "wd:Q8502"
+        ]
+      },
+      {
+        "lang": "es",
+        "surface": "naranja",
+        "concept_ids": [
+          "seed:color:orange",
+          "wd:Q13191"
+        ]
+      },
+      {
+        "lang": "es",
+        "surface": "oído",
+        "concept_ids": [
+          "wd:Q160289",
+          "wd:Q7362"
+        ]
+      },
+      {
+        "lang": "es",
+        "surface": "tierra",
+        "concept_ids": [
+          "wd:Q2",
+          "wd:Q36133"
+        ]
+      },
+      {
+        "lang": "es",
+        "surface": "vaca",
+        "concept_ids": [
+          "wd:Q11748378",
+          "wd:Q830"
+        ]
+      },
+      {
+        "lang": "fa",
+        "surface": "برج",
+        "concept_ids": [
+          "wd:Q12518",
+          "wd:Q5151"
+        ]
+      },
+      {
+        "lang": "fa",
+        "surface": "ثانیه",
+        "concept_ids": [
+          "cldr:unit:duration-second",
+          "wd:Q11574"
+        ]
+      },
+      {
+        "lang": "fa",
+        "surface": "دقیقه",
+        "concept_ids": [
+          "cldr:unit:duration-minute",
+          "wd:Q7727"
+        ]
+      },
+      {
+        "lang": "fa",
+        "surface": "روز",
+        "concept_ids": [
+          "cldr:unit:duration-day",
+          "wd:Q525",
+          "wd:Q573"
+        ]
+      },
+      {
+        "lang": "fa",
+        "surface": "زبان",
+        "concept_ids": [
+          "wd:Q315",
+          "wd:Q9614"
+        ]
+      },
+      {
+        "lang": "fa",
+        "surface": "ساعت",
+        "concept_ids": [
+          "cldr:unit:duration-hour",
+          "wd:Q25235",
+          "wd:Q376"
+        ]
+      },
+      {
+        "lang": "fa",
+        "surface": "شیر",
+        "concept_ids": [
+          "wd:Q140",
+          "wd:Q8495"
+        ]
+      },
+      {
+        "lang": "fa",
+        "surface": "ماشین",
+        "concept_ids": [
+          "wd:Q11019",
+          "wd:Q1420"
+        ]
+      },
+      {
+        "lang": "fa",
+        "surface": "ماه",
+        "concept_ids": [
+          "wd:Q405",
+          "wd:Q5151"
+        ]
+      },
+      {
+        "lang": "fa",
+        "surface": "مه",
+        "concept_ids": [
+          "cldr:month:5",
+          "wd:Q37477"
+        ]
+      },
+      {
+        "lang": "fa",
+        "surface": "گاو",
+        "concept_ids": [
+          "wd:Q11748378",
+          "wd:Q830"
+        ]
+      },
+      {
+        "lang": "fa",
+        "surface": "گل",
+        "concept_ids": [
+          "wd:Q170449",
+          "wd:Q506"
+        ]
+      },
+      {
+        "lang": "fi",
+        "surface": "espanja",
+        "concept_ids": [
+          "cldr:language:es",
+          "cldr:territory:ES"
+        ]
+      },
+      {
+        "lang": "fi",
+        "surface": "indonesia",
+        "concept_ids": [
+          "cldr:language:id",
+          "cldr:territory:ID"
+        ]
+      },
+      {
+        "lang": "fi",
+        "surface": "italia",
+        "concept_ids": [
+          "cldr:language:it",
+          "cldr:territory:IT"
+        ]
+      },
+      {
+        "lang": "fi",
+        "surface": "japani",
+        "concept_ids": [
+          "cldr:language:ja",
+          "cldr:territory:JP"
+        ]
+      },
+      {
+        "lang": "fi",
+        "surface": "kieli",
+        "concept_ids": [
+          "wd:Q315",
+          "wd:Q9614"
+        ]
+      },
+      {
+        "lang": "fi",
+        "surface": "kiina",
+        "concept_ids": [
+          "cldr:language:zh",
+          "cldr:territory:CN"
+        ]
+      },
+      {
+        "lang": "fi",
+        "surface": "kivi",
+        "concept_ids": [
+          "wd:Q22731",
+          "wd:Q8063"
+        ]
+      },
+      {
+        "lang": "fi",
+        "surface": "koti",
+        "concept_ids": [
+          "wd:Q3947",
+          "wd:Q7743"
+        ]
+      },
+      {
+        "lang": "fi",
+        "surface": "kuu",
+        "concept_ids": [
+          "wd:Q405",
+          "wd:Q5151"
+        ]
+      },
+      {
+        "lang": "fi",
+        "surface": "laulu",
+        "concept_ids": [
+          "wd:Q27939",
+          "wd:Q7366"
+        ]
+      },
+      {
+        "lang": "fi",
+        "surface": "maa",
+        "concept_ids": [
+          "wd:Q2",
+          "wd:Q36133",
+          "wd:Q6256"
+        ]
+      },
+      {
+        "lang": "fi",
+        "surface": "portugali",
+        "concept_ids": [
+          "cldr:language:pt",
+          "cldr:territory:PT"
+        ]
+      },
+      {
+        "lang": "fi",
+        "surface": "puola",
+        "concept_ids": [
+          "cldr:language:pl",
+          "cldr:territory:PL"
+        ]
+      },
+      {
+        "lang": "fi",
+        "surface": "puu",
+        "concept_ids": [
+          "wd:Q10884",
+          "wd:Q287"
+        ]
+      },
+      {
+        "lang": "fi",
+        "surface": "pyörä",
+        "concept_ids": [
+          "wd:Q11442",
+          "wd:Q446"
+        ]
+      },
+      {
+        "lang": "fi",
+        "surface": "ranska",
+        "concept_ids": [
+          "cldr:language:fr",
+          "cldr:territory:FR"
+        ]
+      },
+      {
+        "lang": "fi",
+        "surface": "ruotsi",
+        "concept_ids": [
+          "cldr:language:sv",
+          "cldr:territory:SE"
+        ]
+      },
+      {
+        "lang": "fi",
+        "surface": "saksa",
+        "concept_ids": [
+          "cldr:language:de",
+          "cldr:territory:DE"
+        ]
+      },
+      {
+        "lang": "fi",
+        "surface": "turkki",
+        "concept_ids": [
+          "cldr:language:tr",
+          "cldr:territory:TR"
+        ]
+      },
+      {
+        "lang": "fi",
+        "surface": "ukraina",
+        "concept_ids": [
+          "cldr:language:uk",
+          "cldr:territory:UA"
+        ]
+      },
+      {
+        "lang": "fi",
+        "surface": "uni",
+        "concept_ids": [
+          "wd:Q35831",
+          "wd:Q36348"
+        ]
+      },
+      {
+        "lang": "fi",
+        "surface": "venäjä",
+        "concept_ids": [
+          "cldr:language:ru",
+          "cldr:territory:RU"
+        ]
+      },
+      {
+        "lang": "fi",
+        "surface": "vietnam",
+        "concept_ids": [
+          "cldr:language:vi",
+          "cldr:territory:VN"
+        ]
+      },
+      {
+        "lang": "fr",
+        "surface": "argent",
+        "concept_ids": [
+          "wd:Q1090",
+          "wd:Q1368"
+        ]
+      },
+      {
+        "lang": "fr",
+        "surface": "bois",
+        "concept_ids": [
+          "wd:Q287",
+          "wd:Q4421"
+        ]
+      },
+      {
+        "lang": "fr",
+        "surface": "chant",
+        "concept_ids": [
+          "wd:Q27939",
+          "wd:Q7366"
+        ]
+      },
+      {
+        "lang": "fr",
+        "surface": "heures",
+        "concept_ids": [
+          "cldr:unit:duration-hour",
+          "wd:Q25235"
+        ]
+      },
+      {
+        "lang": "fr",
+        "surface": "jours",
+        "concept_ids": [
+          "cldr:unit:duration-day",
+          "wd:Q573"
+        ]
+      },
+      {
+        "lang": "fr",
+        "surface": "orange",
+        "concept_ids": [
+          "seed:color:orange",
+          "wd:Q13191"
+        ]
+      },
+      {
+        "lang": "fr",
+        "surface": "parole",
+        "concept_ids": [
+          "wd:Q315",
+          "wd:Q52946"
+        ]
+      },
+      {
+        "lang": "fr",
+        "surface": "sol",
+        "concept_ids": [
+          "wd:Q36133",
+          "wd:Q525"
+        ]
+      },
+      {
+        "lang": "fr",
+        "surface": "terre",
+        "concept_ids": [
+          "wd:Q2",
+          "wd:Q36133"
+        ]
+      },
+      {
+        "lang": "he",
+        "surface": "אבן",
+        "concept_ids": [
+          "wd:Q22731",
+          "wd:Q8063"
+        ]
+      },
+      {
+        "lang": "he",
+        "surface": "דקות",
+        "concept_ids": [
+          "cldr:unit:duration-minute",
+          "wd:Q7727"
+        ]
+      },
+      {
+        "lang": "he",
+        "surface": "כסף",
+        "concept_ids": [
+          "wd:Q1090",
+          "wd:Q1368"
+        ]
+      },
+      {
+        "lang": "he",
+        "surface": "עץ",
+        "concept_ids": [
+          "wd:Q10884",
+          "wd:Q287"
+        ]
+      },
+      {
+        "lang": "hi",
+        "surface": "गिलास",
+        "concept_ids": [
+          "wd:Q196",
+          "wd:Q81727"
+        ]
+      },
+      {
+        "lang": "hi",
+        "surface": "घर",
+        "concept_ids": [
+          "wd:Q3947",
+          "wd:Q7743"
+        ]
+      },
+      {
+        "lang": "hi",
+        "surface": "दिन",
+        "concept_ids": [
+          "cldr:unit:duration-day",
+          "wd:Q573"
+        ]
+      },
+      {
+        "lang": "hi",
+        "surface": "नारंगी",
+        "concept_ids": [
+          "seed:color:orange",
+          "wd:Q13191"
+        ]
+      },
+      {
+        "lang": "hi",
+        "surface": "मिनट",
+        "concept_ids": [
+          "cldr:unit:duration-minute",
+          "wd:Q7727"
+        ]
+      },
+      {
+        "lang": "hu",
+        "surface": "beszéd",
+        "concept_ids": [
+          "wd:Q315",
+          "wd:Q52946"
+        ]
+      },
+      {
+        "lang": "hu",
+        "surface": "fa",
+        "concept_ids": [
+          "wd:Q10884",
+          "wd:Q287"
+        ]
+      },
+      {
+        "lang": "hu",
+        "surface": "ház",
+        "concept_ids": [
+          "wd:Q3947",
+          "wd:Q7743"
+        ]
+      },
+      {
+        "lang": "hu",
+        "surface": "igazság",
+        "concept_ids": [
+          "wd:Q13189320",
+          "wd:Q7949"
+        ]
+      },
+      {
+        "lang": "hu",
+        "surface": "japán",
+        "concept_ids": [
+          "cldr:language:ja",
+          "cldr:territory:JP"
+        ]
+      },
+      {
+        "lang": "hu",
+        "surface": "láb",
+        "concept_ids": [
+          "wd:Q133105",
+          "wd:Q15807"
+        ]
+      },
+      {
+        "lang": "hu",
+        "surface": "másodperc",
+        "concept_ids": [
+          "cldr:unit:duration-second",
+          "wd:Q11574"
+        ]
+      },
+      {
+        "lang": "hu",
+        "surface": "nap",
+        "concept_ids": [
+          "cldr:unit:duration-day",
+          "wd:Q525",
+          "wd:Q573"
+        ]
+      },
+      {
+        "lang": "hu",
+        "surface": "nyelv",
+        "concept_ids": [
+          "wd:Q315",
+          "wd:Q9614"
+        ]
+      },
+      {
+        "lang": "hu",
+        "surface": "perc",
+        "concept_ids": [
+          "cldr:unit:duration-minute",
+          "wd:Q7727"
+        ]
+      },
+      {
+        "lang": "hu",
+        "surface": "tanulás",
+        "concept_ids": [
+          "wd:Q133500",
+          "wd:Q8434"
+        ]
+      },
+      {
+        "lang": "hu",
+        "surface": "tehén",
+        "concept_ids": [
+          "wd:Q11748378",
+          "wd:Q830"
+        ]
+      },
+      {
+        "lang": "hu",
+        "surface": "templom",
+        "concept_ids": [
+          "wd:Q16970",
+          "wd:Q44539"
+        ]
+      },
+      {
+        "lang": "hu",
+        "surface": "ének",
+        "concept_ids": [
+          "wd:Q27939",
+          "wd:Q7366"
+        ]
+      },
+      {
+        "lang": "hu",
+        "surface": "óra",
+        "concept_ids": [
+          "cldr:unit:duration-hour",
+          "wd:Q25235",
+          "wd:Q376"
+        ]
+      },
+      {
+        "lang": "id",
+        "surface": "anggur",
+        "concept_ids": [
+          "wd:Q10978",
+          "wd:Q282"
+        ]
+      },
+      {
+        "lang": "id",
+        "surface": "batu",
+        "concept_ids": [
+          "wd:Q22731",
+          "wd:Q8063"
+        ]
+      },
+      {
+        "lang": "id",
+        "surface": "belanda",
+        "concept_ids": [
+          "cldr:language:nl",
+          "cldr:territory:NL"
+        ]
+      },
+      {
+        "lang": "id",
+        "surface": "bulan",
+        "concept_ids": [
+          "wd:Q405",
+          "wd:Q5151"
+        ]
+      },
+      {
+        "lang": "id",
+        "surface": "detik",
+        "concept_ids": [
+          "cldr:unit:duration-second",
+          "wd:Q11574"
+        ]
+      },
+      {
+        "lang": "id",
+        "surface": "hari",
+        "concept_ids": [
+          "cldr:unit:duration-day",
+          "wd:Q573"
+        ]
+      },
+      {
+        "lang": "id",
+        "surface": "indonesia",
+        "concept_ids": [
+          "cldr:language:id",
+          "cldr:territory:ID"
+        ]
+      },
+      {
+        "lang": "id",
+        "surface": "italia",
+        "concept_ids": [
+          "cldr:language:it",
+          "cldr:territory:IT"
+        ]
+      },
+      {
+        "lang": "id",
+        "surface": "jam",
+        "concept_ids": [
+          "cldr:unit:duration-hour",
+          "wd:Q25235",
+          "wd:Q376"
+        ]
+      },
+      {
+        "lang": "id",
+        "surface": "jepang",
+        "concept_ids": [
+          "cldr:language:ja",
+          "cldr:territory:JP"
+        ]
+      },
+      {
+        "lang": "id",
+        "surface": "jerman",
+        "concept_ids": [
+          "cldr:language:de",
+          "cldr:territory:DE"
+        ]
+      },
+      {
+        "lang": "id",
+        "surface": "menit",
+        "concept_ids": [
+          "cldr:unit:duration-minute",
+          "wd:Q7727"
+        ]
+      },
+      {
+        "lang": "id",
+        "surface": "minggu",
+        "concept_ids": [
+          "cldr:weekday:0",
+          "wd:Q23387"
+        ]
+      },
+      {
+        "lang": "id",
+        "surface": "motor",
+        "concept_ids": [
+          "wd:Q34493",
+          "wd:Q44167"
+        ]
+      },
+      {
+        "lang": "id",
+        "surface": "petang",
+        "concept_ids": [
+          "wd:Q283102",
+          "wd:Q7725"
+        ]
+      },
+      {
+        "lang": "id",
+        "surface": "prancis",
+        "concept_ids": [
+          "cldr:language:fr",
+          "cldr:territory:FR"
+        ]
+      },
+      {
+        "lang": "id",
+        "surface": "rumah",
+        "concept_ids": [
+          "wd:Q3947",
+          "wd:Q7743"
+        ]
+      },
+      {
+        "lang": "id",
+        "surface": "rusia",
+        "concept_ids": [
+          "cldr:language:ru",
+          "cldr:territory:RU"
+        ]
+      },
+      {
+        "lang": "id",
+        "surface": "spanyol",
+        "concept_ids": [
+          "cldr:language:es",
+          "cldr:territory:ES"
+        ]
+      },
+      {
+        "lang": "id",
+        "surface": "swedia",
+        "concept_ids": [
+          "cldr:language:sv",
+          "cldr:territory:SE"
+        ]
+      },
+      {
+        "lang": "id",
+        "surface": "turki",
+        "concept_ids": [
+          "cldr:language:tr",
+          "cldr:territory:TR"
+        ]
+      },
+      {
+        "lang": "id",
+        "surface": "ukraina",
+        "concept_ids": [
+          "cldr:language:uk",
+          "cldr:territory:UA"
+        ]
+      },
+      {
+        "lang": "id",
+        "surface": "vietnam",
+        "concept_ids": [
+          "cldr:language:vi",
+          "cldr:territory:VN"
+        ]
+      },
+      {
+        "lang": "it",
+        "surface": "abitazione",
+        "concept_ids": [
+          "wd:Q3947",
+          "wd:Q7743"
+        ]
+      },
+      {
+        "lang": "it",
+        "surface": "casa",
+        "concept_ids": [
+          "wd:Q3947",
+          "wd:Q7743"
+        ]
+      },
+      {
+        "lang": "it",
+        "surface": "giorni",
+        "concept_ids": [
+          "cldr:unit:duration-day",
+          "wd:Q573"
+        ]
+      },
+      {
+        "lang": "it",
+        "surface": "macchina",
+        "concept_ids": [
+          "wd:Q11019",
+          "wd:Q1420"
+        ]
+      },
+      {
+        "lang": "it",
+        "surface": "pietra",
+        "concept_ids": [
+          "wd:Q22731",
+          "wd:Q8063"
+        ]
+      },
+      {
+        "lang": "it",
+        "surface": "secondi",
+        "concept_ids": [
+          "cldr:unit:duration-second",
+          "wd:Q11574"
+        ]
+      },
+      {
+        "lang": "ja",
+        "surface": "はな",
+        "concept_ids": [
+          "wd:Q506",
+          "wd:Q7363"
+        ]
+      },
+      {
+        "lang": "ja",
+        "surface": "オレンジ",
+        "concept_ids": [
+          "seed:color:orange",
+          "wd:Q13191"
+        ]
+      },
+      {
+        "lang": "ja",
+        "surface": "分",
+        "concept_ids": [
+          "cldr:unit:duration-minute",
+          "wd:Q7727"
+        ]
+      },
+      {
+        "lang": "ja",
+        "surface": "日",
+        "concept_ids": [
+          "cldr:unit:duration-day",
+          "wd:Q525",
+          "wd:Q573"
+        ]
+      },
+      {
+        "lang": "ja",
+        "surface": "時",
+        "concept_ids": [
+          "wd:Q11471",
+          "wd:Q25235"
+        ]
+      },
+      {
+        "lang": "ja",
+        "surface": "時間",
+        "concept_ids": [
+          "cldr:unit:duration-hour",
+          "wd:Q11471",
+          "wd:Q25235"
+        ]
+      },
+      {
+        "lang": "ja",
+        "surface": "月",
+        "concept_ids": [
+          "wd:Q405",
+          "wd:Q5151"
+        ]
+      },
+      {
+        "lang": "ja",
+        "surface": "木",
+        "concept_ids": [
+          "wd:Q10884",
+          "wd:Q287"
+        ]
+      },
+      {
+        "lang": "ja",
+        "surface": "歌う",
+        "concept_ids": [
+          "wd:Q27939",
+          "wd:Q7366"
+        ]
+      },
+      {
+        "lang": "ja",
+        "surface": "歌唱",
+        "concept_ids": [
+          "wd:Q27939",
+          "wd:Q7366"
+        ]
+      },
+      {
+        "lang": "ja",
+        "surface": "秒",
+        "concept_ids": [
+          "cldr:unit:duration-second",
+          "wd:Q11574"
+        ]
+      },
+      {
+        "lang": "ja",
+        "surface": "金",
+        "concept_ids": [
+          "wd:Q1368",
+          "wd:Q897"
+        ]
+      },
+      {
+        "lang": "ja",
+        "surface": "雷",
+        "concept_ids": [
+          "wd:Q33741",
+          "wd:Q83301"
+        ]
+      },
+      {
+        "lang": "ko",
+        "surface": "눈",
+        "concept_ids": [
+          "wd:Q7364",
+          "wd:Q7561"
+        ]
+      },
+      {
+        "lang": "ko",
+        "surface": "다리",
+        "concept_ids": [
+          "wd:Q12280",
+          "wd:Q133105"
+        ]
+      },
+      {
+        "lang": "ko",
+        "surface": "달",
+        "concept_ids": [
+          "wd:Q405",
+          "wd:Q5151"
+        ]
+      },
+      {
+        "lang": "ko",
+        "surface": "돌",
+        "concept_ids": [
+          "wd:Q22731",
+          "wd:Q8063"
+        ]
+      },
+      {
+        "lang": "ko",
+        "surface": "말",
+        "concept_ids": [
+          "wd:Q315",
+          "wd:Q532",
+          "wd:Q726"
+        ]
+      },
+      {
+        "lang": "ko",
+        "surface": "분",
+        "concept_ids": [
+          "cldr:unit:duration-minute",
+          "wd:Q7727"
+        ]
+      },
+      {
+        "lang": "ko",
+        "surface": "시간",
+        "concept_ids": [
+          "cldr:unit:duration-hour",
+          "wd:Q11471",
+          "wd:Q25235"
+        ]
+      },
+      {
+        "lang": "ko",
+        "surface": "일",
+        "concept_ids": [
+          "cldr:unit:duration-day",
+          "wd:Q573"
+        ]
+      },
+      {
+        "lang": "ko",
+        "surface": "차",
+        "concept_ids": [
+          "wd:Q1420",
+          "wd:Q6097"
+        ]
+      },
+      {
+        "lang": "ko",
+        "surface": "철",
+        "concept_ids": [
+          "wd:Q24384",
+          "wd:Q677"
+        ]
+      },
+      {
+        "lang": "ko",
+        "surface": "초",
+        "concept_ids": [
+          "cldr:unit:duration-second",
+          "wd:Q11574"
+        ]
+      },
+      {
+        "lang": "ko",
+        "surface": "해",
+        "concept_ids": [
+          "wd:Q165",
+          "wd:Q525"
+        ]
+      },
+      {
+        "lang": "ms",
+        "surface": "api",
+        "concept_ids": [
+          "wd:Q12725",
+          "wd:Q3196"
+        ]
+      },
+      {
+        "lang": "ms",
+        "surface": "batu",
+        "concept_ids": [
+          "cldr:unit:length-mile",
+          "wd:Q22731",
+          "wd:Q8063"
+        ]
+      },
+      {
+        "lang": "ms",
+        "surface": "belanda",
+        "concept_ids": [
+          "cldr:language:nl",
+          "cldr:territory:NL"
+        ]
+      },
+      {
+        "lang": "ms",
+        "surface": "bulan",
+        "concept_ids": [
+          "wd:Q405",
+          "wd:Q5151"
+        ]
+      },
+      {
+        "lang": "ms",
+        "surface": "hari",
+        "concept_ids": [
+          "cldr:unit:duration-day",
+          "wd:Q573"
+        ]
+      },
+      {
+        "lang": "ms",
+        "surface": "indonesia",
+        "concept_ids": [
+          "cldr:language:id",
+          "cldr:territory:ID"
+        ]
+      },
+      {
+        "lang": "ms",
+        "surface": "itali",
+        "concept_ids": [
+          "cldr:language:it",
+          "cldr:territory:IT"
+        ]
+      },
+      {
+        "lang": "ms",
+        "surface": "jam",
+        "concept_ids": [
+          "cldr:unit:duration-hour",
+          "wd:Q25235",
+          "wd:Q376"
+        ]
+      },
+      {
+        "lang": "ms",
+        "surface": "jepun",
+        "concept_ids": [
+          "cldr:language:ja",
+          "cldr:territory:JP"
+        ]
+      },
+      {
+        "lang": "ms",
+        "surface": "jerman",
+        "concept_ids": [
+          "cldr:language:de",
+          "cldr:territory:DE"
+        ]
+      },
+      {
+        "lang": "ms",
+        "surface": "kaki",
+        "concept_ids": [
+          "wd:Q133105",
+          "wd:Q15807"
+        ]
+      },
+      {
+        "lang": "ms",
+        "surface": "minit",
+        "concept_ids": [
+          "cldr:unit:duration-minute",
+          "wd:Q7727"
+        ]
+      },
+      {
+        "lang": "ms",
+        "surface": "nyanyian",
+        "concept_ids": [
+          "wd:Q27939",
+          "wd:Q7366"
+        ]
+      },
+      {
+        "lang": "ms",
+        "surface": "perancis",
+        "concept_ids": [
+          "cldr:language:fr",
+          "cldr:territory:FR"
+        ]
+      },
+      {
+        "lang": "ms",
+        "surface": "perang",
+        "concept_ids": [
+          "seed:color:brown",
+          "wd:Q198"
+        ]
+      },
+      {
+        "lang": "ms",
+        "surface": "poland",
+        "concept_ids": [
+          "cldr:language:pl",
+          "cldr:territory:PL"
+        ]
+      },
+      {
+        "lang": "ms",
+        "surface": "rumah",
+        "concept_ids": [
+          "wd:Q3947",
+          "wd:Q7743"
+        ]
+      },
+      {
+        "lang": "ms",
+        "surface": "rusia",
+        "concept_ids": [
+          "cldr:language:ru",
+          "cldr:territory:RU"
+        ]
+      },
+      {
+        "lang": "ms",
+        "surface": "saat",
+        "concept_ids": [
+          "cldr:unit:duration-second",
+          "wd:Q11574"
+        ]
+      },
+      {
+        "lang": "ms",
+        "surface": "sepanyol",
+        "concept_ids": [
+          "cldr:language:es",
+          "cldr:territory:ES"
+        ]
+      },
+      {
+        "lang": "ms",
+        "surface": "sweden",
+        "concept_ids": [
+          "cldr:language:sv",
+          "cldr:territory:SE"
+        ]
+      },
+      {
+        "lang": "ms",
+        "surface": "ukraine",
+        "concept_ids": [
+          "cldr:language:uk",
+          "cldr:territory:UA"
+        ]
+      },
+      {
+        "lang": "ms",
+        "surface": "vietnam",
+        "concept_ids": [
+          "cldr:language:vi",
+          "cldr:territory:VN"
+        ]
+      },
+      {
+        "lang": "nl",
+        "surface": "boot",
+        "concept_ids": [
+          "wd:Q11446",
+          "wd:Q35872"
+        ]
+      },
+      {
+        "lang": "nl",
+        "surface": "dagen",
+        "concept_ids": [
+          "cldr:unit:duration-day",
+          "wd:Q573"
+        ]
+      },
+      {
+        "lang": "nl",
+        "surface": "huis",
+        "concept_ids": [
+          "wd:Q3947",
+          "wd:Q7743"
+        ]
+      },
+      {
+        "lang": "nl",
+        "surface": "kop",
+        "concept_ids": [
+          "wd:Q23640",
+          "wd:Q81727"
+        ]
+      },
+      {
+        "lang": "nl",
+        "surface": "lopen",
+        "concept_ids": [
+          "wd:Q105674",
+          "wd:Q6537379"
+        ]
+      },
+      {
+        "lang": "nl",
+        "surface": "uur",
+        "concept_ids": [
+          "cldr:unit:duration-hour",
+          "wd:Q25235"
+        ]
+      },
+      {
+        "lang": "nl",
+        "surface": "woonst",
+        "concept_ids": [
+          "wd:Q3947",
+          "wd:Q7743"
+        ]
+      },
+      {
+        "lang": "nl",
+        "surface": "wortel",
+        "concept_ids": [
+          "wd:Q41500",
+          "wd:Q81"
+        ]
+      },
+      {
+        "lang": "nl",
+        "surface": "zang",
+        "concept_ids": [
+          "wd:Q27939",
+          "wd:Q7366"
+        ]
+      },
+      {
+        "lang": "pl",
+        "surface": "dom",
+        "concept_ids": [
+          "wd:Q3947",
+          "wd:Q7743"
+        ]
+      },
+      {
+        "lang": "pl",
+        "surface": "dzień",
+        "concept_ids": [
+          "cldr:unit:duration-day",
+          "wd:Q573"
+        ]
+      },
+      {
+        "lang": "pl",
+        "surface": "język",
+        "concept_ids": [
+          "wd:Q315",
+          "wd:Q9614"
+        ]
+      },
+      {
+        "lang": "pl",
+        "surface": "ramię",
+        "concept_ids": [
+          "wd:Q16363",
+          "wd:Q43471"
+        ]
+      },
+      {
+        "lang": "pt",
+        "surface": "dias",
+        "concept_ids": [
+          "cldr:unit:duration-day",
+          "wd:Q573"
+        ]
+      },
+      {
+        "lang": "pt",
+        "surface": "laranja",
+        "concept_ids": [
+          "seed:color:orange",
+          "wd:Q13191"
+        ]
+      },
+      {
+        "lang": "pt",
+        "surface": "língua",
+        "concept_ids": [
+          "wd:Q315",
+          "wd:Q9614"
+        ]
+      },
+      {
+        "lang": "pt",
+        "surface": "templo",
+        "concept_ids": [
+          "wd:Q16970",
+          "wd:Q44539"
+        ]
+      },
+      {
+        "lang": "pt",
+        "surface": "terra",
+        "concept_ids": [
+          "wd:Q2",
+          "wd:Q36133"
+        ]
+      },
+      {
+        "lang": "ro",
+        "surface": "bicicletă",
+        "concept_ids": [
+          "wd:Q11442",
+          "wd:Q34493"
+        ]
+      },
+      {
+        "lang": "ro",
+        "surface": "casă",
+        "concept_ids": [
+          "wd:Q3947",
+          "wd:Q7743"
+        ]
+      },
+      {
+        "lang": "ro",
+        "surface": "limbă",
+        "concept_ids": [
+          "wd:Q315",
+          "wd:Q9614"
+        ]
+      },
+      {
+        "lang": "ro",
+        "surface": "locuință",
+        "concept_ids": [
+          "wd:Q3947",
+          "wd:Q7743"
+        ]
+      },
+      {
+        "lang": "ro",
+        "surface": "mașină",
+        "concept_ids": [
+          "wd:Q11019",
+          "wd:Q1420"
+        ]
+      },
+      {
+        "lang": "ro",
+        "surface": "motor",
+        "concept_ids": [
+          "wd:Q34493",
+          "wd:Q44167"
+        ]
+      },
+      {
+        "lang": "ro",
+        "surface": "picior",
+        "concept_ids": [
+          "wd:Q133105",
+          "wd:Q15807"
+        ]
+      },
+      {
+        "lang": "ro",
+        "surface": "pământ",
+        "concept_ids": [
+          "wd:Q2",
+          "wd:Q36133"
+        ]
+      },
+      {
+        "lang": "ro",
+        "surface": "secunde",
+        "concept_ids": [
+          "cldr:unit:duration-second",
+          "wd:Q11574"
+        ]
+      },
+      {
+        "lang": "ro",
+        "surface": "zile",
+        "concept_ids": [
+          "cldr:unit:duration-day",
+          "wd:Q573"
+        ]
+      },
+      {
+        "lang": "ru",
+        "surface": "грязь",
+        "concept_ids": [
+          "wd:Q170449",
+          "wd:Q36133"
+        ]
+      },
+      {
+        "lang": "ru",
+        "surface": "дом",
+        "concept_ids": [
+          "wd:Q3947",
+          "wd:Q7743"
+        ]
+      },
+      {
+        "lang": "ru",
+        "surface": "земля",
+        "concept_ids": [
+          "wd:Q2",
+          "wd:Q36133"
+        ]
+      },
+      {
+        "lang": "ru",
+        "surface": "корова",
+        "concept_ids": [
+          "wd:Q11748378",
+          "wd:Q830"
+        ]
+      },
+      {
+        "lang": "ru",
+        "surface": "кость",
+        "concept_ids": [
+          "wd:Q265868",
+          "wd:Q40763"
+        ]
+      },
+      {
+        "lang": "ru",
+        "surface": "машина",
+        "concept_ids": [
+          "wd:Q11019",
+          "wd:Q1420"
+        ]
+      },
+      {
+        "lang": "ru",
+        "surface": "месяц",
+        "concept_ids": [
+          "wd:Q405",
+          "wd:Q5151"
+        ]
+      },
+      {
+        "lang": "ru",
+        "surface": "обучение",
+        "concept_ids": [
+          "wd:Q133500",
+          "wd:Q8434"
+        ]
+      },
+      {
+        "lang": "ru",
+        "surface": "рука",
+        "concept_ids": [
+          "wd:Q33767",
+          "wd:Q43471"
+        ]
+      },
+      {
+        "lang": "ru",
+        "surface": "сон",
+        "concept_ids": [
+          "wd:Q35831",
+          "wd:Q36348"
+        ]
+      },
+      {
+        "lang": "ru",
+        "surface": "часы",
+        "concept_ids": [
+          "cldr:unit:duration-hour",
+          "wd:Q376"
+        ]
+      },
+      {
+        "lang": "ru",
+        "surface": "чувства",
+        "concept_ids": [
+          "wd:Q205555",
+          "wd:Q316"
+        ]
+      },
+      {
+        "lang": "ru",
+        "surface": "язык",
+        "concept_ids": [
+          "wd:Q315",
+          "wd:Q9614"
+        ]
+      },
+      {
+        "lang": "sv",
+        "surface": "ben",
+        "concept_ids": [
+          "wd:Q133105",
+          "wd:Q265868"
+        ]
+      },
+      {
+        "lang": "sv",
+        "surface": "dygn",
+        "concept_ids": [
+          "cldr:unit:duration-day",
+          "wd:Q573"
+        ]
+      },
+      {
+        "lang": "sv",
+        "surface": "jord",
+        "concept_ids": [
+          "wd:Q2",
+          "wd:Q36133"
+        ]
+      },
+      {
+        "lang": "sv",
+        "surface": "ko",
+        "concept_ids": [
+          "wd:Q11748378",
+          "wd:Q830"
+        ]
+      },
+      {
+        "lang": "sv",
+        "surface": "minuter",
+        "concept_ids": [
+          "cldr:unit:duration-minute",
+          "wd:Q7727"
+        ]
+      },
+      {
+        "lang": "sv",
+        "surface": "tal",
+        "concept_ids": [
+          "wd:Q11563",
+          "wd:Q52946"
+        ]
+      },
+      {
+        "lang": "sv",
+        "surface": "timmar",
+        "concept_ids": [
+          "cldr:unit:duration-hour",
+          "wd:Q25235"
+        ]
+      },
+      {
+        "lang": "th",
+        "surface": "ข้าวสาลี",
+        "concept_ids": [
+          "wd:Q11575",
+          "wd:Q15645384"
+        ]
+      },
+      {
+        "lang": "th",
+        "surface": "จีน",
+        "concept_ids": [
+          "cldr:language:zh",
+          "cldr:territory:CN"
+        ]
+      },
+      {
+        "lang": "th",
+        "surface": "ชั่วโมง",
+        "concept_ids": [
+          "cldr:unit:duration-hour",
+          "wd:Q25235"
+        ]
+      },
+      {
+        "lang": "th",
+        "surface": "ญี่ปุ่น",
+        "concept_ids": [
+          "cldr:language:ja",
+          "cldr:territory:JP"
+        ]
+      },
+      {
+        "lang": "th",
+        "surface": "ตา",
+        "concept_ids": [
+          "wd:Q7364",
+          "wd:Q9238344"
+        ]
+      },
+      {
+        "lang": "th",
+        "surface": "ตุรกี",
+        "concept_ids": [
+          "cldr:language:tr",
+          "cldr:territory:TR"
+        ]
+      },
+      {
+        "lang": "th",
+        "surface": "นาที",
+        "concept_ids": [
+          "cldr:unit:duration-minute",
+          "wd:Q7727"
+        ]
+      },
+      {
+        "lang": "th",
+        "surface": "ฝรั่งเศส",
+        "concept_ids": [
+          "cldr:language:fr",
+          "cldr:territory:FR"
+        ]
+      },
+      {
+        "lang": "th",
+        "surface": "ยูเครน",
+        "concept_ids": [
+          "cldr:language:uk",
+          "cldr:territory:UA"
+        ]
+      },
+      {
+        "lang": "th",
+        "surface": "รัสเซีย",
+        "concept_ids": [
+          "cldr:language:ru",
+          "cldr:territory:RU"
+        ]
+      },
+      {
+        "lang": "th",
+        "surface": "วัน",
+        "concept_ids": [
+          "cldr:unit:duration-day",
+          "wd:Q573"
+        ]
+      },
+      {
+        "lang": "th",
+        "surface": "วินาที",
+        "concept_ids": [
+          "cldr:unit:duration-second",
+          "wd:Q11574"
+        ]
+      },
+      {
+        "lang": "th",
+        "surface": "สวีเดน",
+        "concept_ids": [
+          "cldr:language:sv",
+          "cldr:territory:SE"
+        ]
+      },
+      {
+        "lang": "th",
+        "surface": "สเปน",
+        "concept_ids": [
+          "cldr:language:es",
+          "cldr:territory:ES"
+        ]
+      },
+      {
+        "lang": "th",
+        "surface": "หิน",
+        "concept_ids": [
+          "wd:Q22731",
+          "wd:Q8063"
+        ]
+      },
+      {
+        "lang": "th",
+        "surface": "อิตาลี",
+        "concept_ids": [
+          "cldr:language:it",
+          "cldr:territory:IT"
+        ]
+      },
+      {
+        "lang": "th",
+        "surface": "อินโดนีเซีย",
+        "concept_ids": [
+          "cldr:language:id",
+          "cldr:territory:ID"
+        ]
+      },
+      {
+        "lang": "th",
+        "surface": "เงิน",
+        "concept_ids": [
+          "wd:Q1090",
+          "wd:Q1368"
+        ]
+      },
+      {
+        "lang": "th",
+        "surface": "เดือน",
+        "concept_ids": [
+          "wd:Q405",
+          "wd:Q5151"
+        ]
+      },
+      {
+        "lang": "th",
+        "surface": "เวียดนาม",
+        "concept_ids": [
+          "cldr:language:vi",
+          "cldr:territory:VN"
+        ]
+      },
+      {
+        "lang": "th",
+        "surface": "โปรตุเกส",
+        "concept_ids": [
+          "cldr:language:pt",
+          "cldr:territory:PT"
+        ]
+      },
+      {
+        "lang": "th",
+        "surface": "โปแลนด์",
+        "concept_ids": [
+          "cldr:language:pl",
+          "cldr:territory:PL"
+        ]
+      },
+      {
+        "lang": "th",
+        "surface": "ไทย",
+        "concept_ids": [
+          "cldr:language:th",
+          "cldr:territory:TH"
+        ]
+      },
+      {
+        "lang": "tr",
+        "surface": "ay",
+        "concept_ids": [
+          "wd:Q405",
+          "wd:Q5151"
+        ]
+      },
+      {
+        "lang": "tr",
+        "surface": "dakika",
+        "concept_ids": [
+          "cldr:unit:duration-minute",
+          "wd:Q7727"
+        ]
+      },
+      {
+        "lang": "tr",
+        "surface": "deniz",
+        "concept_ids": [
+          "wd:Q165",
+          "wd:Q9430"
+        ]
+      },
+      {
+        "lang": "tr",
+        "surface": "dil",
+        "concept_ids": [
+          "wd:Q315",
+          "wd:Q9614"
+        ]
+      },
+      {
+        "lang": "tr",
+        "surface": "doğru",
+        "concept_ids": [
+          "wd:Q37105",
+          "wd:Q7949"
+        ]
+      },
+      {
+        "lang": "tr",
+        "surface": "düşünce",
+        "concept_ids": [
+          "wd:Q131841",
+          "wd:Q9420"
+        ]
+      },
+      {
+        "lang": "tr",
+        "surface": "fikir",
+        "concept_ids": [
+          "wd:Q131841",
+          "wd:Q9420"
+        ]
+      },
+      {
+        "lang": "tr",
+        "surface": "görüş",
+        "concept_ids": [
+          "wd:Q131841",
+          "wd:Q9420"
+        ]
+      },
+      {
+        "lang": "tr",
+        "surface": "gün",
+        "concept_ids": [
+          "cldr:unit:duration-day",
+          "wd:Q573"
+        ]
+      },
+      {
+        "lang": "tr",
+        "surface": "konut",
+        "concept_ids": [
+          "wd:Q3947",
+          "wd:Q7743"
+        ]
+      },
+      {
+        "lang": "tr",
+        "surface": "müzik",
+        "concept_ids": [
+          "wd:Q638",
+          "wd:Q7366"
+        ]
+      },
+      {
+        "lang": "tr",
+        "surface": "mısır",
+        "concept_ids": [
+          "cldr:territory:EG",
+          "wd:Q11575"
+        ]
+      },
+      {
+        "lang": "tr",
+        "surface": "pazar",
+        "concept_ids": [
+          "cldr:weekday:0",
+          "wd:Q330284"
+        ]
+      },
+      {
+        "lang": "tr",
+        "surface": "saat",
+        "concept_ids": [
+          "cldr:unit:duration-hour",
+          "wd:Q25235",
+          "wd:Q376"
+        ]
+      },
+      {
+        "lang": "tr",
+        "surface": "saniye",
+        "concept_ids": [
+          "cldr:unit:duration-second",
+          "wd:Q11574"
+        ]
+      },
+      {
+        "lang": "uk",
+        "surface": "байк",
+        "concept_ids": [
+          "wd:Q11442",
+          "wd:Q34493"
+        ]
+      },
+      {
+        "lang": "uk",
+        "surface": "вокал",
+        "concept_ids": [
+          "wd:Q27939",
+          "wd:Q7366"
+        ]
+      },
+      {
+        "lang": "uk",
+        "surface": "домівка",
+        "concept_ids": [
+          "wd:Q3947",
+          "wd:Q7743"
+        ]
+      },
+      {
+        "lang": "uk",
+        "surface": "дім",
+        "concept_ids": [
+          "wd:Q3947",
+          "wd:Q7743"
+        ]
+      },
+      {
+        "lang": "uk",
+        "surface": "земля",
+        "concept_ids": [
+          "wd:Q1107656",
+          "wd:Q2"
+        ]
+      },
+      {
+        "lang": "uk",
+        "surface": "корова",
+        "concept_ids": [
+          "wd:Q11748378",
+          "wd:Q830"
+        ]
+      },
+      {
+        "lang": "uk",
+        "surface": "мовлення",
+        "concept_ids": [
+          "wd:Q315",
+          "wd:Q52946"
+        ]
+      },
+      {
+        "lang": "uk",
+        "surface": "місяць",
+        "concept_ids": [
+          "wd:Q405",
+          "wd:Q5151"
+        ]
+      },
+      {
+        "lang": "uk",
+        "surface": "спів",
+        "concept_ids": [
+          "wd:Q27939",
+          "wd:Q7366"
+        ]
+      },
+      {
+        "lang": "ur",
+        "surface": "خواب",
+        "concept_ids": [
+          "wd:Q35831",
+          "wd:Q36348"
+        ]
+      },
+      {
+        "lang": "ur",
+        "surface": "دن",
+        "concept_ids": [
+          "cldr:unit:duration-day",
+          "wd:Q573"
+        ]
+      },
+      {
+        "lang": "ur",
+        "surface": "زبان",
+        "concept_ids": [
+          "wd:Q315",
+          "wd:Q9614"
+        ]
+      },
+      {
+        "lang": "ur",
+        "surface": "سیکنڈ",
+        "concept_ids": [
+          "cldr:unit:duration-second",
+          "wd:Q11574"
+        ]
+      },
+      {
+        "lang": "ur",
+        "surface": "منٹ",
+        "concept_ids": [
+          "cldr:unit:duration-minute",
+          "wd:Q7727"
+        ]
+      },
+      {
+        "lang": "ur",
+        "surface": "گھنٹے",
+        "concept_ids": [
+          "cldr:unit:duration-hour",
+          "wd:Q25235"
+        ]
+      },
+      {
+        "lang": "ur",
+        "surface": "ہفتہ",
+        "concept_ids": [
+          "cldr:weekday:6",
+          "wd:Q23387"
+        ]
+      },
+      {
+        "lang": "vi",
+        "surface": "chân",
+        "concept_ids": [
+          "wd:Q133105",
+          "wd:Q15807"
+        ]
+      },
+      {
+        "lang": "vi",
+        "surface": "chữ",
+        "concept_ids": [
+          "wd:Q37260",
+          "wd:Q8171"
+        ]
+      },
+      {
+        "lang": "vi",
+        "surface": "giây",
+        "concept_ids": [
+          "cldr:unit:duration-second",
+          "wd:Q11574"
+        ]
+      },
+      {
+        "lang": "vi",
+        "surface": "ngày",
+        "concept_ids": [
+          "cldr:unit:duration-day",
+          "wd:Q573"
+        ]
+      },
+      {
+        "lang": "vi",
+        "surface": "nước",
+        "concept_ids": [
+          "wd:Q283",
+          "wd:Q6256"
+        ]
+      },
+      {
+        "lang": "vi",
+        "surface": "phút",
+        "concept_ids": [
+          "cldr:unit:duration-minute",
+          "wd:Q7727"
+        ]
+      },
+      {
+        "lang": "vi",
+        "surface": "vàng",
+        "concept_ids": [
+          "seed:color:yellow",
+          "wd:Q897"
+        ]
+      },
+      {
+        "lang": "vi",
+        "surface": "đường",
+        "concept_ids": [
+          "wd:Q11002",
+          "wd:Q34442"
+        ]
+      },
+      {
+        "lang": "zh",
+        "surface": "分钟",
+        "concept_ids": [
+          "cldr:unit:duration-minute",
+          "wd:Q7727"
+        ]
+      },
+      {
+        "lang": "zh",
+        "surface": "天",
+        "concept_ids": [
+          "cldr:unit:duration-day",
+          "wd:Q573"
+        ]
+      },
+      {
+        "lang": "zh",
+        "surface": "小时",
+        "concept_ids": [
+          "cldr:unit:duration-hour",
+          "wd:Q25235"
+        ]
+      },
+      {
+        "lang": "zh",
+        "surface": "日",
+        "concept_ids": [
+          "wd:Q525",
+          "wd:Q573"
+        ]
+      },
+      {
+        "lang": "zh",
+        "surface": "月",
+        "concept_ids": [
+          "wd:Q405",
+          "wd:Q5151"
+        ]
+      },
+      {
+        "lang": "zh",
+        "surface": "石頭",
+        "concept_ids": [
+          "wd:Q22731",
+          "wd:Q8063"
+        ]
+      },
+      {
+        "lang": "zh",
+        "surface": "秒钟",
+        "concept_ids": [
+          "cldr:unit:duration-second",
+          "wd:Q11574"
+        ]
+      },
+      {
+        "lang": "zh",
+        "surface": "米",
+        "concept_ids": [
+          "cldr:unit:length-meter",
+          "wd:Q5090"
+        ]
+      },
+      {
+        "lang": "zh",
+        "surface": "羊",
+        "concept_ids": [
+          "wd:Q2934",
+          "wd:Q7368"
+        ]
+      },
+      {
+        "lang": "zh",
+        "surface": "金",
+        "concept_ids": [
+          "wd:Q11426",
+          "wd:Q897"
+        ]
+      }
+    ]
+  },
+  "warnings": [],
+  "unresolved": [],
+  "grammar": {
+    "id": "72a96b1eb226c70a235a6834e6dd1f78143bf89d201715bc545067bc5a321fcf",
+    "statistics": {
+      "en": {
+        "sentences": 12544,
+        "tokens": 204577
+      },
+      "zh": {
+        "sentences": 3997,
+        "tokens": 98614
+      },
+      "de": {
+        "sentences": 13813,
+        "tokens": 263777
+      }
+    },
+    "profiles": 8506,
+    "witnesses": 81931
+  }
+}

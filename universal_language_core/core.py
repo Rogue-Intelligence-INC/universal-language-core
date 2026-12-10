@@ -347,12 +347,24 @@ class LanguageCore:
     # ------------------------------------------------------------------
     # resolve / project
     # ------------------------------------------------------------------
-    def resolve(self, lang: str, surface: str) -> ConceptSet:
-        return ConceptSet(self.table.resolve(lang, surface))
+    def resolve(
+        self, lang: str, surface: str, min_confidence: float = 0.0
+    ) -> ConceptSet:
+        return ConceptSet(
+            self.table.resolve(lang, surface, min_confidence=min_confidence)
+        )
 
-    def resolve_one(self, lang: str, surface: str) -> str | None:
-        """Return the unique concept id, or ``None`` on miss/ambiguity."""
-        return self.table.resolve_one(lang, surface)
+    def resolve_one(
+        self, lang: str, surface: str, min_confidence: float = 0.0
+    ) -> str | None:
+        """Return the unique concept id, or ``None`` on miss/ambiguity.
+
+        ``min_confidence=1.0`` restricts resolution to primary labels and
+        excludes lower-confidence aliases.
+        """
+        return self.table.resolve_one(
+            lang, surface, min_confidence=min_confidence
+        )
 
     def project(self, concept_id: str, lang: str) -> tuple[str, ...]:
         return self.table.project(concept_id, lang)

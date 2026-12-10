@@ -1,10 +1,10 @@
 {
   "protocol": "langcore-selftest-v1",
-  "generated_at": "2026-12-06T02:30:27+00:00",
+  "generated_at": "2026-12-10T02:30:11+00:00",
   "fixture": "C:\\Users\\jouly\\Ai\\rogue-products\\universal-language-core\\fixtures\\langcore\\langcore-v1.json",
   "core": {
-    "concepts": 159,
-    "witnesses": 2716,
+    "concepts": 429,
+    "witnesses": 22670,
     "languages": [
       "en",
       "zh",
@@ -20,7 +20,22 @@
       "it",
       "nl",
       "pl",
-      "tr"
+      "tr",
+      "sv",
+      "da",
+      "fi",
+      "el",
+      "he",
+      "fa",
+      "ur",
+      "th",
+      "vi",
+      "id",
+      "ms",
+      "cs",
+      "ro",
+      "hu",
+      "uk"
     ],
     "sources": [
       "cldr",
@@ -31,8 +46,8 @@
   "checks": [
     {
       "name": "surface_round_trip",
-      "passed": 2332,
-      "total": 2332,
+      "passed": 12467,
+      "total": 12467,
       "ratio": 1.0,
       "ok": true,
       "details": {
@@ -41,16 +56,19 @@
     },
     {
       "name": "cross_language_projection",
-      "passed": 16056,
-      "total": 16056,
+      "passed": 177928,
+      "total": 177928,
       "ratio": 1.0,
       "ok": true,
-      "details": {}
+      "details": {
+        "unique_ratio": 0.9347,
+        "failures": []
+      }
     },
     {
       "name": "set_algebra_invariance",
-      "passed": 260,
-      "total": 260,
+      "passed": 500,
+      "total": 500,
       "ratio": 1.0,
       "ok": true,
       "details": {
@@ -59,11 +77,46 @@
     },
     {
       "name": "successor_invariance",
-      "passed": 375,
-      "total": 375,
+      "passed": 660,
+      "total": 660,
       "ratio": 1.0,
       "ok": true,
       "details": {
+        "unique_ratio": 0.9939,
+        "homonyms": [
+          {
+            "lang": "fa",
+            "surface": "مه",
+            "concept_id": "cldr:month:5",
+            "also": [
+              "wd:Q37477"
+            ]
+          },
+          {
+            "lang": "tr",
+            "surface": "Pazar",
+            "concept_id": "cldr:weekday:0",
+            "also": [
+              "wd:Q330284"
+            ]
+          },
+          {
+            "lang": "id",
+            "surface": "Minggu",
+            "concept_id": "cldr:weekday:0",
+            "also": [
+              "wd:Q23387"
+            ]
+          },
+          {
+            "lang": "ur",
+            "surface": "ہفتہ",
+            "concept_id": "cldr:weekday:6",
+            "also": [
+              "wd:Q23387"
+            ]
+          }
+        ],
         "cyclic_wrap": {
           "month_12_to_1": true,
           "weekday_6_to_0": true,
@@ -93,7 +146,22 @@
           "it",
           "nl",
           "pl",
-          "tr"
+          "tr",
+          "sv",
+          "da",
+          "fi",
+          "el",
+          "he",
+          "fa",
+          "ur",
+          "th",
+          "vi",
+          "id",
+          "ms",
+          "cs",
+          "ro",
+          "hu",
+          "uk"
         ]
       }
     },
@@ -113,8 +181,8 @@
       "ok": true,
       "details": {
         "hits": [
-          "a",
-          "b"
+          "b",
+          "a"
         ]
       }
     },
@@ -129,7 +197,8 @@
           "ok": true,
           "reason": "consistent",
           "question_ids": [
-            "seed:color:blue"
+            "seed:color:blue",
+            "wd:Q527"
           ],
           "answer_ids": [
             "seed:color:blue"
@@ -143,7 +212,8 @@
           "ok": false,
           "reason": "no_shared_concept",
           "question_ids": [
-            "seed:color:blue"
+            "seed:color:blue",
+            "wd:Q527"
           ],
           "answer_ids": [
             "seed:color:red"
@@ -153,11 +223,14 @@
         },
         "ungrounded": {
           "ok": false,
-          "reason": "answer_not_grounded",
+          "reason": "no_shared_concept",
           "question_ids": [
-            "seed:color:blue"
+            "seed:color:blue",
+            "wd:Q527"
           ],
-          "answer_ids": [],
+          "answer_ids": [
+            "wd:Q503"
+          ],
           "shared": [],
           "should_abstain": true
         }
@@ -165,8 +238,8 @@
     },
     {
       "name": "surface_lossless",
-      "passed": 2716,
-      "total": 2716,
+      "passed": 22670,
+      "total": 22670,
       "ratio": 1.0,
       "ok": true,
       "details": {
@@ -180,9 +253,9 @@
       "ratio": 1.0,
       "ok": true,
       "details": {
-        "concepts_with_multiple_sources": 384,
-        "same_surface": 326,
-        "synonym_or_variant": 58,
+        "concepts_with_multiple_sources": 669,
+        "same_surface": 542,
+        "synonym_or_variant": 127,
         "conflicts": []
       }
     },
@@ -220,19 +293,19 @@
       "ok": true,
       "details": {
         "strong": [
-          "seed:color:blue"
+          "seed:color:blue",
+          "wd:Q527"
         ],
         "weak": [
-          "cldr:unit:duration-day",
           "seed:number:3"
         ],
         "boundary": [
           {
             "text": "天空",
-            "strong": [],
-            "weak": [
-              "cldr:unit:duration-day"
-            ]
+            "strong": [
+              "wd:Q527"
+            ],
+            "weak": []
           },
           {
             "text": "三个",
@@ -244,7 +317,8 @@
           {
             "text": "天",
             "strong": [
-              "cldr:unit:duration-day"
+              "cldr:unit:duration-day",
+              "wd:Q573"
             ],
             "weak": []
           },
@@ -263,6 +337,14 @@
             "end": 2,
             "concept_ids": [
               "seed:color:blue"
+            ]
+          },
+          {
+            "surface": "天空",
+            "start": 3,
+            "end": 5,
+            "concept_ids": [
+              "wd:Q527"
             ]
           }
         ]

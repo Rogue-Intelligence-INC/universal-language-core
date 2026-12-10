@@ -1,0 +1,136 @@
+{
+  "protocol": "langcore-ud-eval-v1",
+  "generated_at": "2026-12-09T14:04:55+00:00",
+  "fixture": "C:\\Users\\jouly\\Ai\\rogue-products\\universal-language-core\\universal_language_core\\data\\langcore-v1.json",
+  "fixture_sha256": "e4488ce1be7bb6c9a5a098afc755931502e20387c63cbc91f39739ecdaafb893",
+  "materials": "D:\\inf-vein-editions\\language-materials-20261209",
+  "splits": [
+    "dev"
+  ],
+  "languages": [
+    "en",
+    "zh",
+    "de",
+    "hi"
+  ],
+  "per_language": {
+    "en": {
+      "dev": {
+        "language": "en",
+        "split": "dev",
+        "status": "ok",
+        "path": "D:\\inf-vein-editions\\language-materials-20261209\\en\\en_ewt-ud-dev.conllu",
+        "sha256": "de507882611c54f19934f9a65d654b37f55a5c315da1794b9f13348b28b39c12",
+        "treebank": "English-EWT",
+        "tokens": 25147,
+        "token_hits": 1161,
+        "token_hit_ratio": 0.0462,
+        "token_unique_ratio": 0.0452,
+        "token_ambiguous_ratio": 0.001,
+        "content_tokens": 12264,
+        "content_token_hits": 1135,
+        "content_token_hit_ratio": 0.0925,
+        "grammar_form_hits": 23438,
+        "grammar_form_hit_ratio": 0.932,
+        "unique_forms": 4813,
+        "unique_form_hits": 282,
+        "unique_form_hit_ratio": 0.0586,
+        "unique_form_ambiguous": 8,
+        "concepts_reached": 242,
+        "surface_lossless_ratio": 1.0
+      }
+    },
+    "zh": {
+      "dev": {
+        "language": "zh",
+        "split": "dev",
+        "status": "ok",
+        "path": "D:\\inf-vein-editions\\language-materials-20261209\\zh\\zh_gsd-ud-dev.conllu",
+        "sha256": "09374c8361400861a536ae94a1d7710e1cdd72285c32b9764d94d2d956b4ae02",
+        "treebank": "Chinese-GSD",
+        "tokens": 12665,
+        "token_hits": 738,
+        "token_hit_ratio": 0.0583,
+        "token_unique_ratio": 0.0491,
+        "token_ambiguous_ratio": 0.0092,
+        "content_tokens": 7834,
+        "content_token_hits": 692,
+        "content_token_hit_ratio": 0.0883,
+        "grammar_form_hits": 11130,
+        "grammar_form_hit_ratio": 0.8788,
+        "unique_forms": 4322,
+        "unique_form_hits": 146,
+        "unique_form_hit_ratio": 0.0338,
+        "unique_form_ambiguous": 5,
+        "concepts_reached": 135,
+        "surface_lossless_ratio": 1.0
+      }
+    },
+    "de": {
+      "dev": {
+        "language": "de",
+        "split": "dev",
+        "status": "ok",
+        "path": "D:\\inf-vein-editions\\language-materials-20261209\\de\\de_gsd-ud-dev.conllu",
+        "sha256": "39c7b34178ca9f339422640ca9373c88a1b7a94b0eacc7fa8ec247587550853b",
+        "treebank": "German-GSD",
+        "tokens": 12480,
+        "token_hits": 361,
+        "token_hit_ratio": 0.0289,
+        "token_unique_ratio": 0.0283,
+        "token_ambiguous_ratio": 0.0006,
+        "content_tokens": 5989,
+        "content_token_hits": 361,
+        "content_token_hit_ratio": 0.0603,
+        "grammar_form_hits": 11279,
+        "grammar_form_hit_ratio": 0.9038,
+        "unique_forms": 3806,
+        "unique_form_hits": 150,
+        "unique_form_hit_ratio": 0.0394,
+        "unique_form_ambiguous": 3,
+        "concepts_reached": 145,
+        "surface_lossless_ratio": 1.0
+      }
+    },
+    "hi": {
+      "dev": {
+        "language": "hi",
+        "split": "dev",
+        "status": "ok",
+        "path": "D:\\inf-vein-editions\\language-materials-20261209\\hi\\hi_hdtb-ud-dev.conllu",
+        "sha256": "639f0ace31dbbea778e068cb89c0beaa37d1bfc4ae645dd2cb701747253ab951",
+        "treebank": "Hindi-HDTB",
+        "tokens": 35217,
+        "token_hits": 1333,
+        "token_hit_ratio": 0.0379,
+        "token_unique_ratio": 0.037,
+        "token_ambiguous_ratio": 0.0008,
+        "content_tokens": 18883,
+        "content_token_hits": 1333,
+        "content_token_hit_ratio": 0.0706,
+        "grammar_form_hits": null,
+        "grammar_form_hit_ratio": null,
+        "unique_forms": 5339,
+        "unique_form_hits": 164,
+        "unique_form_hit_ratio": 0.0307,
+        "unique_form_ambiguous": 3,
+        "concepts_reached": 151,
+        "surface_lossless_ratio": 1.0
+      }
+    }
+  },
+  "summary": {
+    "languages_ok": 4,
+    "tokens": 85509,
+    "token_hits": 3593,
+    "token_hit_ratio": 0.042,
+    "content_tokens": 44970,
+    "content_token_hits": 3521,
+    "content_token_hit_ratio": 0.0783,
+    "grammar_languages": 3,
+    "grammar_form_hit_ratio": 0.9116,
+    "surface_lossless_ratio": 1.0
+  },
+  "authority": "surface_coverage_only_not_semantic_accuracy",
+  "limitations": "Token-level literal coverage only. Function words dominate, and a hit does not prove the correct concept in context. Content tokens exclude function-word UPOS tags. Grammar-form coverage is the frozen UD material layer (en/zh/de), not the concept table. Hindi-HDTB is CC BY-NC-SA 4.0 and is read from local material for evaluation only; it is not redistributed in the kernel."
+}

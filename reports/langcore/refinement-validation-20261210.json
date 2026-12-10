@@ -1,0 +1,2298 @@
+{
+  "protocol": "langcore-refinement-validation-v1",
+  "generated_at": "2026-12-10T02:33:08+00:00",
+  "package": "universal-language-core",
+  "version": "0.4.0",
+  "fixture": {
+    "path": "C:\\Users\\jouly\\Ai\\rogue-products\\universal-language-core\\fixtures\\langcore\\langcore-v1.json",
+    "bytes": 80994704,
+    "sha256": "e4488ce1be7bb6c9a5a098afc755931502e20387c63cbc91f39739ecdaafb893",
+    "protocol": "langcore-v1",
+    "concepts": 429,
+    "witnesses": 22670,
+    "languages": [
+      "en",
+      "zh",
+      "ja",
+      "de",
+      "fr",
+      "es",
+      "ru",
+      "ar",
+      "ko",
+      "hi",
+      "pt",
+      "it",
+      "nl",
+      "pl",
+      "tr",
+      "sv",
+      "da",
+      "fi",
+      "el",
+      "he",
+      "fa",
+      "ur",
+      "th",
+      "vi",
+      "id",
+      "ms",
+      "cs",
+      "ro",
+      "hu",
+      "uk"
+    ],
+    "language_count": 30,
+    "witness_sources": [
+      "cldr",
+      "seed",
+      "wikidata"
+    ],
+    "families": {
+      "abstract": {
+        "concepts": 39,
+        "languages": 30,
+        "witnesses": 2295
+      },
+      "actions": {
+        "concepts": 22,
+        "languages": 30,
+        "witnesses": 1460
+      },
+      "animals": {
+        "concepts": 29,
+        "languages": 30,
+        "witnesses": 1716
+      },
+      "basic": {
+        "concepts": 40,
+        "languages": 30,
+        "witnesses": 2353
+      },
+      "body": {
+        "concepts": 29,
+        "languages": 30,
+        "witnesses": 1356
+      },
+      "clothing": {
+        "concepts": 12,
+        "languages": 30,
+        "witnesses": 713
+      },
+      "colors": {
+        "concepts": 10,
+        "languages": 30,
+        "witnesses": 399
+      },
+      "food": {
+        "concepts": 27,
+        "languages": 30,
+        "witnesses": 1721
+      },
+      "kinship": {
+        "concepts": 16,
+        "languages": 30,
+        "witnesses": 1054
+      },
+      "languages": {
+        "concepts": 30,
+        "languages": 30,
+        "witnesses": 900
+      },
+      "months": {
+        "concepts": 12,
+        "languages": 30,
+        "witnesses": 720
+      },
+      "nature": {
+        "concepts": 21,
+        "languages": 30,
+        "witnesses": 1304
+      },
+      "numbers": {
+        "concepts": 10,
+        "languages": 10,
+        "witnesses": 100
+      },
+      "places": {
+        "concepts": 28,
+        "languages": 30,
+        "witnesses": 1866
+      },
+      "technology": {
+        "concepts": 21,
+        "languages": 30,
+        "witnesses": 1232
+      },
+      "territories": {
+        "concepts": 30,
+        "languages": 30,
+        "witnesses": 900
+      },
+      "time": {
+        "concepts": 17,
+        "languages": 30,
+        "witnesses": 948
+      },
+      "transport": {
+        "concepts": 9,
+        "languages": 30,
+        "witnesses": 613
+      },
+      "units": {
+        "concepts": 20,
+        "languages": 30,
+        "witnesses": 600
+      },
+      "weekdays": {
+        "concepts": 7,
+        "languages": 30,
+        "witnesses": 420
+      }
+    },
+    "coverage": {
+      "en": 1.0,
+      "zh": 0.9883,
+      "ja": 0.9953,
+      "de": 0.9953,
+      "fr": 0.993,
+      "es": 0.9977,
+      "ru": 0.9977,
+      "ar": 0.9907,
+      "ko": 0.986,
+      "hi": 0.958,
+      "pt": 0.9674,
+      "it": 0.9674,
+      "nl": 0.9744,
+      "pl": 0.9627,
+      "tr": 0.9604,
+      "sv": 0.9627,
+      "da": 0.965,
+      "fi": 0.9627,
+      "el": 0.9371,
+      "he": 0.9627,
+      "fa": 0.9674,
+      "ur": 0.9068,
+      "th": 0.9464,
+      "vi": 0.9627,
+      "id": 0.958,
+      "ms": 0.9441,
+      "cs": 0.972,
+      "ro": 0.9464,
+      "hu": 0.972,
+      "uk": 0.9604
+    }
+  },
+  "grammar": {
+    "id": "72a96b1eb226c70a235a6834e6dd1f78143bf89d201715bc545067bc5a321fcf",
+    "unchanged_from_0_3_0": true,
+    "profiles": 8506,
+    "witness_count": 81931,
+    "statistics": {
+      "en": {
+        "sentences": 12544,
+        "tokens": 204577
+      },
+      "zh": {
+        "sentences": 3997,
+        "tokens": 98614
+      },
+      "de": {
+        "sentences": 13813,
+        "tokens": 263777
+      }
+    },
+    "included_languages": [
+      "de",
+      "en",
+      "zh"
+    ]
+  },
+  "unit_tests": {
+    "passed": 37,
+    "failed": 0,
+    "run": 37,
+    "seconds": 12.94,
+    "runner": "unittest discover universal_language_core/tests"
+  },
+  "selftest": {
+    "protocol": "langcore-selftest-v1",
+    "checks": 12,
+    "passed": 12,
+    "failed": 0,
+    "ok": true,
+    "checks_detail": [
+      {
+        "name": "surface_round_trip",
+        "passed": 12467,
+        "total": 12467,
+        "details": {}
+      },
+      {
+        "name": "cross_language_projection",
+        "passed": 177928,
+        "total": 177928,
+        "details": {
+          "unique_ratio": 0.9347
+        }
+      },
+      {
+        "name": "set_algebra_invariance",
+        "passed": 500,
+        "total": 500,
+        "details": {}
+      },
+      {
+        "name": "successor_invariance",
+        "passed": 660,
+        "total": 660,
+        "details": {
+          "unique_ratio": 0.9939
+        }
+      },
+      {
+        "name": "delete_all_languages",
+        "passed": 2,
+        "total": 2,
+        "details": {}
+      },
+      {
+        "name": "abstain_unknown_surface",
+        "passed": 20,
+        "total": 20,
+        "details": {}
+      },
+      {
+        "name": "abstain_ambiguous_surface",
+        "passed": 2,
+        "total": 2,
+        "details": {}
+      },
+      {
+        "name": "cross_language_consistency_gate",
+        "passed": 3,
+        "total": 3,
+        "details": {}
+      },
+      {
+        "name": "surface_lossless",
+        "passed": 22670,
+        "total": 22670,
+        "details": {}
+      },
+      {
+        "name": "cross_source_agreement",
+        "passed": 1,
+        "total": 1,
+        "details": {}
+      },
+      {
+        "name": "wrong_witness_needs_verifier",
+        "passed": 3,
+        "total": 3,
+        "details": {}
+      },
+      {
+        "name": "cjk_single_han_weak_match",
+        "passed": 4,
+        "total": 4,
+        "details": {}
+      }
+    ]
+  },
+  "refinement": {
+    "extended_from": "fixtures/langcore/langcore-v1.json (0.3.0, tag v0.3.0)",
+    "concepts_added": 270,
+    "witnesses_added": 19955,
+    "languages_added": [
+      "sv",
+      "da",
+      "fi",
+      "el",
+      "he",
+      "fa",
+      "ur",
+      "th",
+      "vi",
+      "id",
+      "ms",
+      "cs",
+      "ro",
+      "hu",
+      "uk"
+    ],
+    "wikidata_bulk": {
+      "license": "CC0 1.0",
+      "method": "wbgetentities by enwiki title; exact sitelink/label match; labels + bounded aliases",
+      "requested": 307,
+      "resolved": 307,
+      "unique_entities": 307,
+      "aliases": 9540,
+      "max_aliases_per_language": 4,
+      "alias_confidence": 0.75,
+      "groups": {
+        "body": 29,
+        "kinship": 16,
+        "animals": 35,
+        "nature": 43,
+        "food": 36,
+        "time": 17,
+        "places": 28,
+        "transport": 9,
+        "technology": 21,
+        "clothing": 12,
+        "abstract": 39,
+        "actions": 22
+      }
+    }
+  },
+  "ambiguities": {
+    "total": 324,
+    "primary_label_only": 162,
+    "policy": "reported_by_table.ambiguities; resolve_one abstains; no source dropped"
+  },
+  "agreement": {
+    "concepts_with_multiple_sources": 669,
+    "same_surface": 542,
+    "synonym_or_variant": 127,
+    "conflicts": [],
+    "details": [
+      {
+        "concept_id": "cldr:month:1",
+        "lang": "ar",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:1",
+        "lang": "cs",
+        "kind": "synonym_or_variant",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:1",
+        "lang": "da",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:1",
+        "lang": "de",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:1",
+        "lang": "el",
+        "kind": "synonym_or_variant",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:1",
+        "lang": "en",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:1",
+        "lang": "es",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:1",
+        "lang": "fa",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:1",
+        "lang": "fi",
+        "kind": "synonym_or_variant",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:1",
+        "lang": "fr",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:1",
+        "lang": "he",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:1",
+        "lang": "hi",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:1",
+        "lang": "hu",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:1",
+        "lang": "id",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:1",
+        "lang": "it",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:1",
+        "lang": "ja",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:1",
+        "lang": "ko",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:1",
+        "lang": "ms",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:1",
+        "lang": "nl",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:1",
+        "lang": "pl",
+        "kind": "synonym_or_variant",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:1",
+        "lang": "pt",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:1",
+        "lang": "ro",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:1",
+        "lang": "ru",
+        "kind": "synonym_or_variant",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:1",
+        "lang": "sv",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:1",
+        "lang": "th",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:1",
+        "lang": "tr",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:1",
+        "lang": "uk",
+        "kind": "synonym_or_variant",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:1",
+        "lang": "ur",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:1",
+        "lang": "vi",
+        "kind": "synonym_or_variant",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:1",
+        "lang": "zh",
+        "kind": "synonym_or_variant",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:10",
+        "lang": "ar",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:10",
+        "lang": "cs",
+        "kind": "synonym_or_variant",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:10",
+        "lang": "da",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:10",
+        "lang": "de",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:10",
+        "lang": "el",
+        "kind": "synonym_or_variant",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:10",
+        "lang": "en",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:10",
+        "lang": "es",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:10",
+        "lang": "fa",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:10",
+        "lang": "fi",
+        "kind": "synonym_or_variant",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:10",
+        "lang": "fr",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:10",
+        "lang": "he",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:10",
+        "lang": "hi",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:10",
+        "lang": "hu",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:10",
+        "lang": "id",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:10",
+        "lang": "it",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:10",
+        "lang": "ja",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:10",
+        "lang": "ko",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:10",
+        "lang": "ms",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:10",
+        "lang": "nl",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:10",
+        "lang": "pl",
+        "kind": "synonym_or_variant",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:10",
+        "lang": "pt",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:10",
+        "lang": "ro",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:10",
+        "lang": "ru",
+        "kind": "synonym_or_variant",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:10",
+        "lang": "sv",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:10",
+        "lang": "th",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:10",
+        "lang": "tr",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:10",
+        "lang": "uk",
+        "kind": "synonym_or_variant",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:10",
+        "lang": "ur",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:10",
+        "lang": "vi",
+        "kind": "synonym_or_variant",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:10",
+        "lang": "zh",
+        "kind": "synonym_or_variant",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:11",
+        "lang": "ar",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:11",
+        "lang": "cs",
+        "kind": "synonym_or_variant",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:11",
+        "lang": "da",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:11",
+        "lang": "de",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:11",
+        "lang": "el",
+        "kind": "synonym_or_variant",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:11",
+        "lang": "en",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:11",
+        "lang": "es",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:11",
+        "lang": "fa",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:11",
+        "lang": "fi",
+        "kind": "synonym_or_variant",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:11",
+        "lang": "fr",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:11",
+        "lang": "he",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:11",
+        "lang": "hi",
+        "kind": "synonym_or_variant",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:11",
+        "lang": "hu",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:11",
+        "lang": "id",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:11",
+        "lang": "it",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:11",
+        "lang": "ja",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:11",
+        "lang": "ko",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:11",
+        "lang": "ms",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:11",
+        "lang": "nl",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:11",
+        "lang": "pl",
+        "kind": "synonym_or_variant",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:11",
+        "lang": "pt",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:11",
+        "lang": "ro",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:11",
+        "lang": "ru",
+        "kind": "synonym_or_variant",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:11",
+        "lang": "sv",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:11",
+        "lang": "th",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:11",
+        "lang": "tr",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:11",
+        "lang": "uk",
+        "kind": "synonym_or_variant",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:11",
+        "lang": "ur",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:11",
+        "lang": "vi",
+        "kind": "synonym_or_variant",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:11",
+        "lang": "zh",
+        "kind": "synonym_or_variant",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:12",
+        "lang": "ar",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:12",
+        "lang": "cs",
+        "kind": "synonym_or_variant",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:12",
+        "lang": "da",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:12",
+        "lang": "de",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:12",
+        "lang": "el",
+        "kind": "synonym_or_variant",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:12",
+        "lang": "en",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:12",
+        "lang": "es",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:12",
+        "lang": "fa",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:12",
+        "lang": "fi",
+        "kind": "synonym_or_variant",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:12",
+        "lang": "fr",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:12",
+        "lang": "he",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:12",
+        "lang": "hi",
+        "kind": "synonym_or_variant",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:12",
+        "lang": "hu",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:12",
+        "lang": "id",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:12",
+        "lang": "it",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:12",
+        "lang": "ja",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:12",
+        "lang": "ko",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:12",
+        "lang": "ms",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:12",
+        "lang": "nl",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:12",
+        "lang": "pl",
+        "kind": "synonym_or_variant",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:12",
+        "lang": "pt",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:12",
+        "lang": "ro",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:12",
+        "lang": "ru",
+        "kind": "synonym_or_variant",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:12",
+        "lang": "sv",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:12",
+        "lang": "th",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:12",
+        "lang": "tr",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:12",
+        "lang": "uk",
+        "kind": "synonym_or_variant",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:12",
+        "lang": "ur",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:12",
+        "lang": "vi",
+        "kind": "synonym_or_variant",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:12",
+        "lang": "zh",
+        "kind": "synonym_or_variant",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:2",
+        "lang": "ar",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:2",
+        "lang": "cs",
+        "kind": "synonym_or_variant",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:2",
+        "lang": "da",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:2",
+        "lang": "de",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:2",
+        "lang": "el",
+        "kind": "synonym_or_variant",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:2",
+        "lang": "en",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:2",
+        "lang": "es",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:2",
+        "lang": "fa",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:2",
+        "lang": "fi",
+        "kind": "synonym_or_variant",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:2",
+        "lang": "fr",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:2",
+        "lang": "he",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:2",
+        "lang": "hi",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:2",
+        "lang": "hu",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:2",
+        "lang": "id",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:2",
+        "lang": "it",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:2",
+        "lang": "ja",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:2",
+        "lang": "ko",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:2",
+        "lang": "ms",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:2",
+        "lang": "nl",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:2",
+        "lang": "pl",
+        "kind": "synonym_or_variant",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:2",
+        "lang": "pt",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:2",
+        "lang": "ro",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:2",
+        "lang": "ru",
+        "kind": "synonym_or_variant",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:2",
+        "lang": "sv",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:2",
+        "lang": "th",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:2",
+        "lang": "tr",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:2",
+        "lang": "uk",
+        "kind": "synonym_or_variant",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:2",
+        "lang": "ur",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:2",
+        "lang": "vi",
+        "kind": "synonym_or_variant",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:2",
+        "lang": "zh",
+        "kind": "synonym_or_variant",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:3",
+        "lang": "ar",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:3",
+        "lang": "cs",
+        "kind": "synonym_or_variant",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:3",
+        "lang": "da",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:3",
+        "lang": "de",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:3",
+        "lang": "el",
+        "kind": "synonym_or_variant",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:3",
+        "lang": "en",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:3",
+        "lang": "es",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:3",
+        "lang": "fa",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:3",
+        "lang": "fi",
+        "kind": "synonym_or_variant",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:3",
+        "lang": "fr",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:3",
+        "lang": "he",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:3",
+        "lang": "hi",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:3",
+        "lang": "hu",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:3",
+        "lang": "id",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:3",
+        "lang": "it",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:3",
+        "lang": "ja",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:3",
+        "lang": "ko",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:3",
+        "lang": "ms",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:3",
+        "lang": "nl",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:3",
+        "lang": "pl",
+        "kind": "synonym_or_variant",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:3",
+        "lang": "pt",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:3",
+        "lang": "ro",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:3",
+        "lang": "ru",
+        "kind": "synonym_or_variant",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:3",
+        "lang": "sv",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:3",
+        "lang": "th",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:3",
+        "lang": "tr",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:3",
+        "lang": "uk",
+        "kind": "synonym_or_variant",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:3",
+        "lang": "ur",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:3",
+        "lang": "vi",
+        "kind": "synonym_or_variant",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:3",
+        "lang": "zh",
+        "kind": "synonym_or_variant",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:4",
+        "lang": "ar",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:4",
+        "lang": "cs",
+        "kind": "synonym_or_variant",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:4",
+        "lang": "da",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:4",
+        "lang": "de",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:4",
+        "lang": "el",
+        "kind": "synonym_or_variant",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:4",
+        "lang": "en",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:4",
+        "lang": "es",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:4",
+        "lang": "fa",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:4",
+        "lang": "fi",
+        "kind": "synonym_or_variant",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:4",
+        "lang": "fr",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:4",
+        "lang": "he",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:4",
+        "lang": "hi",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:4",
+        "lang": "hu",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:4",
+        "lang": "id",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:4",
+        "lang": "it",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:4",
+        "lang": "ja",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:4",
+        "lang": "ko",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:4",
+        "lang": "ms",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:4",
+        "lang": "nl",
+        "kind": "same_surface",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      },
+      {
+        "concept_id": "cldr:month:4",
+        "lang": "pl",
+        "kind": "synonym_or_variant",
+        "sources": [
+          "cldr",
+          "wikidata"
+        ]
+      }
+    ]
+  },
+  "ud_dev_eval": {
+    "fixture_sha256": "e4488ce1be7bb6c9a5a098afc755931502e20387c63cbc91f39739ecdaafb893",
+    "summary": {
+      "languages_ok": 4,
+      "tokens": 85509,
+      "token_hits": 3593,
+      "token_hit_ratio": 0.042,
+      "content_tokens": 44970,
+      "content_token_hits": 3521,
+      "content_token_hit_ratio": 0.0783,
+      "grammar_languages": 3,
+      "grammar_form_hit_ratio": 0.9116,
+      "surface_lossless_ratio": 1.0
+    },
+    "per_language": {
+      "en": {
+        "language": "en",
+        "split": "dev",
+        "status": "ok",
+        "path": "D:\\inf-vein-editions\\language-materials-20261209\\en\\en_ewt-ud-dev.conllu",
+        "sha256": "de507882611c54f19934f9a65d654b37f55a5c315da1794b9f13348b28b39c12",
+        "treebank": "English-EWT",
+        "tokens": 25147,
+        "token_hits": 1161,
+        "token_hit_ratio": 0.0462,
+        "token_unique_ratio": 0.0452,
+        "token_ambiguous_ratio": 0.001,
+        "content_tokens": 12264,
+        "content_token_hits": 1135,
+        "content_token_hit_ratio": 0.0925,
+        "grammar_form_hits": 23438,
+        "grammar_form_hit_ratio": 0.932,
+        "unique_forms": 4813,
+        "unique_form_hits": 282,
+        "unique_form_hit_ratio": 0.0586,
+        "unique_form_ambiguous": 8,
+        "concepts_reached": 242,
+        "surface_lossless_ratio": 1.0
+      },
+      "zh": {
+        "language": "zh",
+        "split": "dev",
+        "status": "ok",
+        "path": "D:\\inf-vein-editions\\language-materials-20261209\\zh\\zh_gsd-ud-dev.conllu",
+        "sha256": "09374c8361400861a536ae94a1d7710e1cdd72285c32b9764d94d2d956b4ae02",
+        "treebank": "Chinese-GSD",
+        "tokens": 12665,
+        "token_hits": 738,
+        "token_hit_ratio": 0.0583,
+        "token_unique_ratio": 0.0491,
+        "token_ambiguous_ratio": 0.0092,
+        "content_tokens": 7834,
+        "content_token_hits": 692,
+        "content_token_hit_ratio": 0.0883,
+        "grammar_form_hits": 11130,
+        "grammar_form_hit_ratio": 0.8788,
+        "unique_forms": 4322,
+        "unique_form_hits": 146,
+        "unique_form_hit_ratio": 0.0338,
+        "unique_form_ambiguous": 5,
+        "concepts_reached": 135,
+        "surface_lossless_ratio": 1.0
+      },
+      "de": {
+        "language": "de",
+        "split": "dev",
+        "status": "ok",
+        "path": "D:\\inf-vein-editions\\language-materials-20261209\\de\\de_gsd-ud-dev.conllu",
+        "sha256": "39c7b34178ca9f339422640ca9373c88a1b7a94b0eacc7fa8ec247587550853b",
+        "treebank": "German-GSD",
+        "tokens": 12480,
+        "token_hits": 361,
+        "token_hit_ratio": 0.0289,
+        "token_unique_ratio": 0.0283,
+        "token_ambiguous_ratio": 0.0006,
+        "content_tokens": 5989,
+        "content_token_hits": 361,
+        "content_token_hit_ratio": 0.0603,
+        "grammar_form_hits": 11279,
+        "grammar_form_hit_ratio": 0.9038,
+        "unique_forms": 3806,
+        "unique_form_hits": 150,
+        "unique_form_hit_ratio": 0.0394,
+        "unique_form_ambiguous": 3,
+        "concepts_reached": 145,
+        "surface_lossless_ratio": 1.0
+      },
+      "hi": {
+        "language": "hi",
+        "split": "dev",
+        "status": "ok",
+        "path": "D:\\inf-vein-editions\\language-materials-20261209\\hi\\hi_hdtb-ud-dev.conllu",
+        "sha256": "639f0ace31dbbea778e068cb89c0beaa37d1bfc4ae645dd2cb701747253ab951",
+        "treebank": "Hindi-HDTB",
+        "tokens": 35217,
+        "token_hits": 1333,
+        "token_hit_ratio": 0.0379,
+        "token_unique_ratio": 0.037,
+        "token_ambiguous_ratio": 0.0008,
+        "content_tokens": 18883,
+        "content_token_hits": 1333,
+        "content_token_hit_ratio": 0.0706,
+        "grammar_form_hits": null,
+        "grammar_form_hit_ratio": null,
+        "unique_forms": 5339,
+        "unique_form_hits": 164,
+        "unique_form_hit_ratio": 0.0307,
+        "unique_form_ambiguous": 3,
+        "concepts_reached": 151,
+        "surface_lossless_ratio": 1.0
+      }
+    },
+    "authority": "surface_coverage_only_not_semantic_accuracy"
+  },
+  "quarantine": {
+    "records": 1,
+    "authority": "reviewed_source_disagreement_not_runtime_word_rules"
+  },
+  "verified_here": [
+    "local unit tests on the working tree",
+    "selftest on the built fixture",
+    "local UD dev surface audit",
+    "fixture hash and grammar id"
+  ],
+  "not_verified_here": [
+    "installed wheel import",
+    "real 14B model runtime",
+    "macOS / Windows packaging",
+    "Rust hub-f64 port"
+  ],
+  "limitations": [
+    "Surface addressability only; no semantic-accuracy or parser claim.",
+    "numbers family is seed-only and covers 10/30 languages.",
+    "Wikidata aliases are upstream statements at confidence 0.75, not a curated thesaurus.",
+    "Hindi-HDTB is CC BY-NC-SA 4.0 and was read locally for evaluation only; it is not bundled."
+  ]
+}

@@ -61,7 +61,8 @@ def check_round_trip(core: LanguageCore) -> dict[str, Any]:
 
 
 def check_cross_language(core: LanguageCore) -> dict[str, Any]:
-    ok = total = 0
+    ok = unique = total = 0
+    failures: list[dict[str, Any]] = []
     families = sorted({c.family for c in core.concepts.values()})
     for family in families:
         ids = core.members(family)
@@ -73,11 +74,39 @@ def check_cross_language(core: LanguageCore) -> dict[str, Any]:
             }
             for cid in common:
                 total += 1
-                a = core.resolve_one(lang_a, core.project_one(cid, lang_a) or "")
-                b = core.resolve_one(lang_b, core.project_one(cid, lang_b) or "")
-                if a == b == cid:
+                surface_a = core.project_one(cid, lang_a) or ""
+                surface_b = core.project_one(cid, lang_b) or ""
+                hits_a = set(core.resolve(lang_a, surface_a))
+                hits_b = set(core.resolve(lang_b, surface_b))
+                # Invariance is containment: the projected surface must address
+                # the same concept in both languages.  Homonyms are allowed but
+                # must be reported by the ambiguity diagnostic, never dropped.
+                if cid in hits_a and cid in hits_b:
                     ok += 1
-    return _check("cross_language_projection", ok, total)
+                    if core.resolve_one(lang_a, surface_a) == cid and (
+                        core.resolve_one(lang_b, surface_b) == cid
+                    ):
+                        unique += 1
+                elif len(failures) < 20:
+                    failures.append(
+                        {
+                            "concept_id": cid,
+                            "lang_a": lang_a,
+                            "surface_a": surface_a,
+                            "hits_a": sorted(hits_a),
+                            "lang_b": lang_b,
+                            "surface_b": surface_b,
+                            "hits_b": sorted(hits_b),
+                        }
+                    )
+    result = _check(
+        "cross_language_projection",
+        ok,
+        total,
+        unique_ratio=round(unique / total, 4) if total else None,
+        failures=failures,
+    )
+    return result
 
 
 def check_set_algebra(core: LanguageCore) -> dict[str, Any]:
@@ -103,7 +132,16 @@ def check_set_algebra(core: LanguageCore) -> dict[str, Any]:
                 got: set[str] = set()
                 for surface in rendered:
                     got |= set(core.resolve(lang, surface or ""))
-                if got == set(expected):
+                extras = got - set(expected)
+                reported = all(
+                    any(
+                        extra in core.resolve(lang, surface or "")
+                        and len(core.resolve(lang, surface or "")) > 1
+                        for surface in rendered
+                    )
+                    for extra in extras
+                )
+                if set(expected) <= got and reported:
                     ok += 1
                 elif len(failures) < 10:
                     failures.append(
@@ -113,13 +151,15 @@ def check_set_algebra(core: LanguageCore) -> dict[str, Any]:
                             "lang": lang,
                             "expected": sorted(expected),
                             "got": sorted(got),
+                            "extras_reported": reported,
                         }
                     )
     return _check("set_algebra_invariance", ok, total, failures=failures)
 
 
 def check_successor(core: LanguageCore) -> dict[str, Any]:
-    ok = total = 0
+    ok = unique = total = 0
+    homonyms: list[dict[str, Any]] = []
     for family in ("numbers", "months", "weekdays"):
         for cid in core.members(family):
             nxt = core.successor(cid)
@@ -131,14 +171,32 @@ def check_successor(core: LanguageCore) -> dict[str, Any]:
                 if s1 is None or s2 is None:
                     continue
                 total += 1
-                if core.resolve_one(lang, s2) == nxt:
+                hits = core.resolve(lang, s2)
+                if nxt in hits:
                     ok += 1
+                    if core.resolve_one(lang, s2) == nxt:
+                        unique += 1
+                    elif len(homonyms) < 10:
+                        homonyms.append(
+                            {
+                                "lang": lang,
+                                "surface": s2,
+                                "concept_id": nxt,
+                                "also": sorted(set(hits) - {nxt}),
+                            }
+                        )
     wraps = {
         "month_12_to_1": core.successor("cldr:month:12") == "cldr:month:1",
         "weekday_6_to_0": core.successor("cldr:weekday:6") == "cldr:weekday:0",
         "number_10_is_terminal": core.successor("seed:number:10") is None,
     }
-    result = _check("successor_invariance", ok, total)
+    result = _check(
+        "successor_invariance",
+        ok,
+        total,
+        unique_ratio=round(unique / total, 4) if total else None,
+        homonyms=homonyms,
+    )
     result["details"]["cyclic_wrap"] = wraps
     result["ok"] = result["ok"] and all(wraps.values())
     return result

@@ -41,6 +41,21 @@ DEFAULT_LANGUAGES = (
     "nl",
     "pl",
     "tr",
+    "sv",
+    "da",
+    "fi",
+    "el",
+    "he",
+    "fa",
+    "ur",
+    "th",
+    "vi",
+    "id",
+    "ms",
+    "cs",
+    "ro",
+    "hu",
+    "uk",
 )
 
 MONTH_TITLES = tuple(calendar.month_name[1:])
