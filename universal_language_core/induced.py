@@ -82,12 +82,21 @@ class InducedCore:
         self.concepts: dict[str, dict[str, Any]] = concepts or {}
         self._membership: dict[tuple[str, str], list[Degree]] = membership or {}
         self._out: dict[str, dict[str, dict[str, float]]] = out_relations or {}
-        self._by_concept: dict[str, list[SurfaceHit]] = {}
-        for (lang, surface), degrees in self._membership.items():
-            for row in degrees:
-                self._by_concept.setdefault(row.concept_id, []).append(
-                    SurfaceHit(lang, surface, row.degree, row.support)
-                )
+        # The reverse index duplicates every membership row as a SurfaceHit.
+        # It is built on first use: read-only membership/relation consumers
+        # should not pay that memory cost.
+        self._by_concept: dict[str, list[SurfaceHit]] | None = None
+
+    def _index_surfaces(self) -> dict[str, list[SurfaceHit]]:
+        if self._by_concept is None:
+            index: dict[str, list[SurfaceHit]] = {}
+            for (lang, surface), degrees in self._membership.items():
+                for row in degrees:
+                    index.setdefault(row.concept_id, []).append(
+                        SurfaceHit(lang, surface, row.degree, row.support)
+                    )
+            self._by_concept = index
+        return self._by_concept
 
     # ------------------------------------------------------------------
     # loading
@@ -104,6 +113,13 @@ class InducedCore:
         concepts: dict[str, dict[str, Any]] = {}
         membership: dict[tuple[str, str], list[Degree]] = {}
         out: dict[str, dict[str, dict[str, float]]] = {}
+        # Membership rows repeat the same ~118k concept ids millions of times.
+        # Interning collapses those to one string object per id.
+        pool: dict[str, str] = {}
+
+        def intern(value: str) -> str:
+            return pool.setdefault(value, value)
+
         for line in lines:
             line = line.strip()
             if not line:
@@ -111,8 +127,9 @@ class InducedCore:
             row = json.loads(line)
             kind = row.get("t")
             if kind == "c":
-                concepts[str(row["id"])] = {
-                    "id": str(row["id"]),
+                cid = intern(str(row["id"]))
+                concepts[cid] = {
+                    "id": cid,
                     "ili": str(row.get("i") or ""),
                     "pos": str(row.get("p") or ""),
                     "lexfile": str(row.get("x") or ""),
@@ -120,9 +137,9 @@ class InducedCore:
                     "lemmas": [str(x) for x in row.get("l") or ()],
                 }
             elif kind == "r":
-                src = str(row["s"])
+                src = intern(str(row["s"]))
                 rel = str(row["p"])
-                dst = str(row["o"])
+                dst = intern(str(row["o"]))
                 weight = float(row.get("w", 1.0))
                 out.setdefault(src, {}).setdefault(rel, {})[dst] = max(
                     weight, out.setdefault(src, {}).setdefault(rel, {}).get(dst, 0.0)
@@ -130,7 +147,7 @@ class InducedCore:
             elif kind == "m":
                 key = (str(row["l"]), normalize_key(row["x"]))
                 degrees = [
-                    Degree(str(cid), float(degree), float(support))
+                    Degree(intern(str(cid)), float(degree), float(support))
                     for cid, degree, support in row.get("m") or ()
                 ]
                 degrees.sort(key=lambda d: (-d.degree, -d.support, d.concept_id))
@@ -173,7 +190,7 @@ class InducedCore:
         lang: str | None = None,
         top_k: int | None = None,
     ) -> list[SurfaceHit]:
-        rows = self._by_concept.get(concept_id, ())
+        rows = self._index_surfaces().get(concept_id, ())
         if lang is not None:
             rows = [row for row in rows if row.lang == lang]
         rows = sorted(rows, key=lambda row: (-row.degree, -row.support, row.surface))

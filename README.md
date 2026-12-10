@@ -145,6 +145,9 @@ and stores no rows from the held-out wordnets:
   (`fr` 93.9%, `ja` 90.8%, `zh` 27.6%, `ar` 18.7%).
 * Fuzzy-algebra checks pass on the shipped graph: associative max-product
   composition, reflexive closure in `[0,1]`, monotone relation image.
+* Reference runtime: ~18 s to load, 1.82 GB RSS (2.43 GB with the lazy
+  reverse index); `membership()` is a sub-microsecond lookup. The artifact is
+  a read-only structure layer, loaded once per worker.
 * Artifact: 57,606,543 bytes,
   `sha256=ac51a44bad54cb3f08f2381d4f2149a721ea9dac48109226bba964a1c8a73887`.
 
