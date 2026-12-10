@@ -4,13 +4,13 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "universal-language-core"
-version = "0.4.0"
-description = "Universal Language Core: language-invariant concept algebra with per-language surface witnesses"
+version = "0.5.0"
+description = "Universal Language Core: language-invariant concept algebra with per-language surface witnesses and an induced fuzzy graph"
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "Proprietary" }
 authors = [{ name = "Rogue Intelligence LNC" }]
-keywords = ["language", "concept", "algebra", "unicode", "cldr", "wikidata"]
+keywords = ["language", "concept", "algebra", "unicode", "cldr", "wikidata", "wordnet", "conceptnet", "fuzzy"]
 classifiers = [
   "Programming Language :: Python :: 3",
   "Operating System :: OS Independent",

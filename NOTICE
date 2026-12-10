@@ -26,5 +26,35 @@ Bundled third-party DATA (not code) keeps its upstream terms:
   Origin: Valhalla repository
   File: fixtures/langcore/seed_common_words.json
 
-The CLDR and Wikidata terms apply to the data, not to this repository's code.
-Do not remove this NOTICE when redistributing the fixture.
+- OMW English 2.0 / Princeton WordNet 3.0 (including index.sense sense counts)
+  Source: https://github.com/omwn/omw-data/releases/tag/v2.0
+          https://wordnet.princeton.edu/
+  License: WordNet 3.0 license (permissive)
+  Files affected: fixtures/induced/induced-v1.jsonl.gz (synsets, glosses,
+                  lemmas, lattice relations, sense priors),
+                  reports/langcore/induced-*.json (derived statistics)
+
+- ConceptNet 5.7 assertions
+  Source: https://conceptnet.io/
+  License: CC BY-SA 4.0
+  Files affected: fixtures/induced/induced-v1.jsonl.gz (induced memberships
+                  and semantic relations), reports/langcore/induced-*.json
+
+- kaikki.org English Wiktextract (Wiktionary)
+  Source: https://kaikki.org/dictionary/English/
+  License: CC BY-SA 3.0
+  Files affected: fixtures/induced/induced-v1.jsonl.gz (translation evidence),
+                  reports/langcore/induced-*.json
+
+- Other OMW wordnets (evaluation only, NOT bundled)
+  Source: https://github.com/omwn/omw-data/releases/tag/v2.0
+  License: mixed per wordnet; some restrict commercial use
+  Files affected: reports/langcore/induced-eval-v1.json (aggregate metrics only;
+                  no lemma rows are redistributed)
+
+- Hindi-HDTB (evaluation only, NOT bundled)
+  License: CC BY-NC-SA 4.0; excluded from redistributable artifacts
+
+The CLDR, Wikidata, WordNet, ConceptNet and Wiktionary terms apply to the data,
+not to this repository's code. Do not remove this NOTICE when redistributing a
+fixture.

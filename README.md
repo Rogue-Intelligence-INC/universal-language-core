@@ -1,5 +1,13 @@
 # Universal Language Core
 
+**0.5.0 induced fuzzy layer:** a second, additive graph learned from OMW
+English, ConceptNet 5.7 and Wiktionary: **117,659 ILI concepts, 2,052,304
+surfaces, 42 languages, 5,601,044 graded memberships and 893,065 typed
+relations**. Concepts are wordnet synsets, not hand-written labels; a surface
+carries a membership vector, and the operator layer is a real fuzzy relation
+algebra. On held-out OMW wordnets, top-1 is **80.0%** on covered lemmas.
+See [induced layer notes](docs/INDUCED_20261210.md).
+
 **0.4.0 refinement:** 30 CLDR languages, 429 concepts and 22,670 witnesses, of which 9,540 are lower-confidence Wikidata aliases. The build keeps 324 cross-concept homonyms and reports them instead of dropping a source. Surface coverage on local UD dev is stated honestly (4.2% of all tokens, 7.8% of content tokens). See [refinement notes](docs/REFINEMENT_20261210.md).
 
 **0.3.0 materials build:** source-bound grammar candidates from UD r2.17 English-EWT, Chinese-GSD and German-GSD training splits; package-resident fixture and inherited source data licenses. Runtime candidates are not a dependency parse or fact permission. See [materials, tests and limits](docs/GRAMMAR_MATERIALS_20261209.md). The older reference-build figures below are historical.
@@ -35,10 +43,12 @@ replaceable projection step.
 | `universal_language_core/witnesses.py` | `Witness` / `WitnessTable` — the only place text lives |
 | `universal_language_core/algebra.py` | `ConceptSet` — union / intersection / difference / symmetric difference |
 | `universal_language_core/core.py` | `LanguageCore` — resolve / project / successor / count / delete / scan / audit / verify |
-| `universal_language_core/sources/` | seed, CLDR, Wikidata builders + UD surface audit |
+| `universal_language_core/induced.py` | `InducedCore` — fuzzy membership vectors + max-t relation algebra |
+| `universal_language_core/sources/` | seed, CLDR, Wikidata and induced-graph builders + UD surface audit |
 | `universal_language_core/adapters/` | thin Boost-facing adapter + `langcore-v1` JSON protocol / sidecar |
-| `fixtures/langcore/` | built fixture + vendored seed |
-| `reports/langcore/` | generated build / selftest / surface-audit evidence |
+| `fixtures/langcore/` | built crisp fixture + vendored seed |
+| `fixtures/induced/` | induced fuzzy graph + manifest (57.6 MB, gzip) |
+| `reports/langcore/` | generated build / self-test / audit / induced-eval evidence |
 
 `universal_language_core` is the canonical package. A thin `langcore/` shim
 re-exports the old import path, and the `langcore-v1` protocol id plus the
@@ -92,10 +102,53 @@ python -m universal_language_core.adapters.protocol --serve --port 8790
 #   POST /langcore   {"op":"resolve","lang":"zh","surface":"蓝色"}
 ```
 
+Induced fuzzy layer:
+
+```python
+from universal_language_core import InducedCore
+
+Graph = InducedCore.from_path("fixtures/induced/induced-v1.jsonl.gz")
+
+Graph.membership("ja", "犬", top_k=3)
+# [Degree('ili:i46360', 1.0, 3.41), Degree('ili:i13851', 0.587, 2.0), ...]
+
+Graph.membership("xx", "unknown")          # []  (abstain)
+Graph.surfaces("ili:i46360", top_k=5)      # inverse index with degrees
+Graph.relations("ili:i46360", rel="hypernym")
+
+hypernym = Graph.relation_matrix("hypernym")
+Graph.compose(a, b)                        # max-product composition
+Graph.closure(hypernym)                    # reflexive-transitive closure
+Graph.image(vector, hypernym)              # apply relation to a fuzzy vector
+Graph.path_degree("ili:i46360", "ili:i35545", rel="hypernym")
+```
+
 See `docs/LANGUAGE_CORE_ALGEBRA.md` for the full protocol table, the design
-rationale, and the Boost integration proposal.
+rationale, and the Boost integration proposal, and
+`docs/INDUCED_20261210.md` for the induced layer's method, evaluation and
+licensing boundaries.
 
 ---
+
+## Measured state (0.5.0 induced layer)
+
+The induced artifact is built only from OMW English, ConceptNet and kaikki,
+and stores no rows from the held-out wordnets:
+
+* **117,659 ILI concepts**, **2,052,304 surfaces**, **42 languages**,
+  **5,601,044 graded memberships**, **893,065 typed relations**
+  (285,348 WordNet lattice edges plus ConceptNet semantic projections).
+* Membership is a vector, not a label: mean entropy 0.701, mean top share
+  0.708, support p50 = 2 / p90 = 6 on a 200k sample.
+* Held-out OMW evaluation: coverage 66.4%, top-1 **80.0%** on covered lemmas,
+  top-5 above 95% for most high-coverage languages. Coverage varies honestly
+  (`fr` 93.9%, `ja` 90.8%, `zh` 27.6%, `ar` 18.7%).
+* Fuzzy-algebra checks pass on the shipped graph: associative max-product
+  composition, reflexive closure in `[0,1]`, monotone relation image.
+* Artifact: 57,606,543 bytes,
+  `sha256=ac51a44bad54cb3f08f2381d4f2149a721ea9dac48109226bba964a1c8a73887`.
+
+The 0.4.0 crisp fixture is not modified by this layer. Its counts follow.
 
 ## Measured state (0.4.0 refinement)
 
@@ -184,16 +237,26 @@ own upstream terms; see `NOTICE`:
 * CLDR JSON — Unicode License v3
 * Wikidata — CC0 1.0
 * Universal Dependencies — CC BY-SA 4.0 / per-treebank
+* OMW English / Princeton WordNet 3.0 (including `index.sense` sense counts) —
+  WordNet 3.0 license
+* ConceptNet 5.7 — CC BY-SA 4.0
+* kaikki.org / Wiktionary — CC BY-SA 3.0
 * Seed vocabulary — originated from the Valhalla repository
 
-The built fixture bundles CLDR and Wikidata labels, so `NOTICE` must travel
-with it.
+Both fixtures bundle derived labels/translations, so `NOTICE` must travel with
+them. Other OMW wordnets are used for local evaluation only and are not
+redistributed; Hindi-HDTB (CC BY-NC-SA 4.0) is excluded from any
+redistributable artifact.
 
 ---
 
 ## Status
 
 Reference Python implementation. The inf-vein consumer integrates concept
-evidence and scoped distinctions through its shared SDK/HTTP runtime. Live-model
-quality has not been remeasured. The Rust (`hub-f64`) port has not been started;
-the older sidecar/closed-policy options remain proposals, not the deployed shape.
+evidence and scoped distinctions through its shared SDK/HTTP runtime. The
+induced layer is a deterministic structure/middleware layer, not a small-model
+API and not an answer authority. Live-model quality has not been remeasured.
+The Rust (`hub-f64`) port has not been started; the older sidecar/closed-policy
+options remain proposals, not the deployed shape. Not yet verified on this
+machine: installed-wheel import, a live 14B runtime, macOS packaging, and the
+Rust port.
